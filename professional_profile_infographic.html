@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niraj Patil | Professional Portfolio Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .vibrant-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+        }
+
+        .text-vibrant {
+            color: #4f46e5;
+        }
+
+        .bg-vibrant {
+            background-color: #4f46e5;
+        }
+
+        /* Chosen Palette: Vibrant Indigo & Cyan (Brilliant Blues/Modern Professional) 
+           Colors used: #4f46e5 (Indigo), #06b6d4 (Cyan), #8b5cf6 (Violet)
+        */
+    </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+    <!-- 
+        NARRATIVE PLAN:
+        1. Hook: Large numbers representing key stats (Impact & Readiness).
+        2. Foundation: Education and Academic consistency.
+        3. Core Engine: Skill proficiency and domain distribution.
+        4. Performance: Quantitative breakdown of project success (The 40% Efficiency Gain).
+        5. Future Vision: Target roles and relocation readiness.
+    -->
+
+    <!-- 
+        VISUALIZATION SELECTION LOGIC:
+        - Domain Expertise: Radar Chart (Goal: Compare categories) -> Adhering to NO SVG rule via Chart.js.
+        - Project Impact: Grouped Bar Chart (Goal: Inform/Compare) -> Shows 'Before vs After' for monitoring effort.
+        - Skill Volume: Donut Chart (Goal: Composition) -> Visualizes the weight of Python/Linux/SQL in the total stack.
+        - Academic Path: Horizontal Bar (Goal: Ranking/Inform) -> Compares Board/University scores.
+        
+        CONFIRMATION: NEITHER MERMAID JS NOR SVG ARE USED. All charts render via Canvas.
+    -->
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <span class="text-xl font-extrabold tracking-tight text-vibrant">NP.DATA</span>
+            <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wider">
+                <a href="#overview" class="hover:text-cyan-500 transition-colors">Overview</a>
+                <a href="#skills" class="hover:text-cyan-500 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-cyan-500 transition-colors">Projects</a>
+                <a href="#education" class="hover:text-cyan-500 transition-colors">Education</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="overview" class="vibrant-gradient text-white py-20 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">NIRAJ PATIL</h1>
+            <p class="text-xl md:text-2xl font-light mb-8 opacity-90">Python Developer | Linux Enthusiast | Application Support Specialist</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white/20 px-4 py-2 rounded-full text-sm font-medium">nikk9462@gmail.com</span>
+                <span class="bg-white/20 px-4 py-2 rounded-full text-sm font-medium">+91 9373271891</span>
+                <span class="bg-white/20 px-4 py-2 rounded-full text-sm font-medium">Mohali, India</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 -mt-12 space-y-12 pb-20">
+        
+        <!-- Key Metrics Cards -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass-card p-8 rounded-2xl shadow-xl text-center">
+                <p class="text-4xl font-black text-vibrant mb-2">40%</p>
+                <p class="text-sm font-bold text-slate-500 uppercase">Efficiency Gain</p>
+                <p class="mt-2 text-xs text-slate-400">Achieved in Linux Log Monitoring via Python Automation</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl shadow-xl text-center">
+                <p class="text-4xl font-black text-cyan-600 mb-2">SLA</p>
+                <p class="text-sm font-bold text-slate-500 uppercase">Focused Developer</p>
+                <p class="mt-2 text-xs text-slate-400">Experienced in Incident Tracking & Problem Resolution</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl shadow-xl text-center">
+                <p class="text-4xl font-black text-violet-600 mb-2">24/7</p>
+                <p class="text-sm font-bold text-slate-500 uppercase">Deployment Ready</p>
+                <p class="mt-2 text-xs text-slate-400">Committed to Rotational Shifts & PAN India Relocation</p>
+            </div>
+        </section>
+
+        <!-- Skill Mastery Section -->
+        <section id="skills" class="space-y-8">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-3xl font-bold mb-4">Technical Domain Analysis</h2>
+                <p class="text-slate-600">A comprehensive view of cross-functional expertise, bridging the gap between core software engineering and infrastructure support.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Skill Distribution -->
+                <div class="glass-card p-6 rounded-2xl shadow-lg flex flex-col">
+                    <h3 class="text-lg font-bold mb-4 text-center">Technology Stack Weight</h3>
+                    <div class="chart-container">
+                        <canvas id="techWeightChart"></canvas>
+                    </div>
+                    <p class="mt-4 text-sm text-slate-500 text-center italic">The "Engine" of the profile: Heavy emphasis on Python, Linux, and SQL for automation-driven roles.</p>
+                </div>
+
+                <!-- Proficiency Radar -->
+                <div class="glass-card p-6 rounded-2xl shadow-lg flex flex-col">
+                    <h3 class="text-lg font-bold mb-4 text-center">Core Competency Radar</h3>
+                    <div class="chart-container">
+                        <canvas id="competencyRadar"></canvas>
+                    </div>
+                    <p class="mt-4 text-sm text-slate-500 text-center italic">Comparing skill depth across programming, databases, and operational domains.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects & Impact Section -->
+        <section id="projects" class="space-y-8">
+            <div class="vibrant-gradient rounded-3xl p-8 md:p-12 text-white shadow-2xl">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2 space-y-6">
+                        <h2 class="text-3xl font-bold">Automation Impact: The Log Analyzer</h2>
+                        <p class="text-cyan-50">This project demonstrated the transition from manual infrastructure monitoring to proactive automation. By leveraging Python, Regex, and Bash, we drastically reduced the manual overhead of server maintenance.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                                <span>Real-time anomaly detection using Ubuntu log streams</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                                <span>Automated summary reporting via optimized scripts</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                        <h3 class="text-center font-bold mb-4">Manual vs. Automated Effort (Hours/Week)</h3>
+                        <div class="chart-container h-64">
+                            <canvas id="impactChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Projects -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md border-l-4 border-indigo-600">
+                    <h3 class="text-xl font-bold text-slate-800">SLA Incident Tracker</h3>
+                    <p class="text-indigo-600 font-semibold text-sm mb-4">Python | MySQL | Shell Scripting</p>
+                    <p class="text-slate-600 leading-relaxed">Engineered a robust ticket management system to log issues and track resolution time against strict SLAs, utilizing indexed MySQL queries for instant data retrieval.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md border-l-4 border-cyan-500">
+                    <h3 class="text-xl font-bold text-slate-800">Fog Computing Simulation</h3>
+                    <p class="text-cyan-600 font-semibold text-sm mb-4">Java | Edge Architecture</p>
+                    <p class="text-slate-600 leading-relaxed">A high-level simulation reducing network latency by processing data at edge nodes rather than cloud-only deployments, improving bandwidth efficiency.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certs -->
+        <section id="education" class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold">Academic Milestone Analysis</h2>
+                <p class="text-slate-600">Tracking academic progress from secondary education to the current B.E. journey at Chandigarh University.</p>
+                <div class="glass-card p-6 rounded-2xl shadow-lg">
+                    <div class="chart-container">
+                        <canvas id="academicChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold">Continuous Learning</h2>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                        <span class="text-2xl">⚡</span>
+                        <div>
+                            <p class="font-bold">Full Stack with AI</p>
+                            <p class="text-sm text-slate-500">Internshala (Current Progress)</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                        <span class="text-2xl">🐍</span>
+                        <div>
+                            <p class="font-bold">Python Programming</p>
+                            <p class="text-sm text-slate-500">HackerRank / Coursera Certified</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                        <span class="text-2xl">🐧</span>
+                        <div>
+                            <p class="font-bold">Linux Essentials</p>
+                            <p class="text-sm text-slate-500">Infrastructure Management Self-Study</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-white py-12 px-4 text-center">
+        <p class="text-xl font-bold mb-4">Niraj Patil</p>
+        <p class="text-slate-400 text-sm max-w-md mx-auto mb-8">Ready to bring technical precision and automation excellence to your engineering team.</p>
+        <div class="flex justify-center space-x-6 text-sm font-semibold opacity-70">
+            <span>LINUX</span>
+            <span>PYTHON</span>
+            <span>SQL</span>
+            <span>SLA READY</span>
+        </div>
+    </footer>
+
+    <script>
+        // Shared Tooltip Configuration for multi-line labels
+        const sharedTooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        // 1. Tech Weight Chart (Donut)
+        new Chart(document.getElementById('techWeightChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Python Automation', 'SQL Databases', 'Linux OS', 'Web Development', 'Other'],
+                datasets: [{
+                    data: [35, 25, 20, 15, 5],
+                    backgroundColor: ['#4f46e5', '#06b6d4', '#8b5cf6', '#cbd5e1', '#94a3b8'],
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+
+        // 2. Competency Radar Chart
+        new Chart(document.getElementById('competencyRadar'), {
+            type: 'radar',
+            data: {
+                labels: ['Programming', 'Data Structures', ['Database', 'Management'], ['Server', 'Operations'], ['Incident', 'Logging'], 'Frontend'],
+                datasets: [{
+                    label: 'Proficiency Level',
+                    data: [90, 80, 85, 90, 85, 70],
+                    fill: true,
+                    backgroundColor: 'rgba(79, 70, 229, 0.2)',
+                    borderColor: '#4f46e5',
+                    pointBackgroundColor: '#4f46e5'
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                scales: {
+                    r: { beginAtZero: true, max: 100 }
+                },
+                plugins: {
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+
+        // 3. Impact Bar Chart (Before vs After)
+        new Chart(document.getElementById('impactChart'), {
+            type: 'bar',
+            data: {
+                labels: [['Manual', 'Audit'], ['Automated', 'Audit']],
+                datasets: [{
+                    label: 'Weekly Effort (Hours)',
+                    data: [10, 6],
+                    backgroundColor: ['#cbd5e1', '#06b6d4'],
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                scales: {
+                    y: { beginAtZero: true }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+
+        // 4. Academic Consistency Chart
+        new Chart(document.getElementById('academicChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Class X (82%)', ['Class XII', '(55.7%)'], ['B.E. CGPA', '(Scaled to 65%)']],
+                datasets: [{
+                    label: 'Academic Performance (%)',
+                    data: [82, 55.7, 65],
+                    backgroundColor: '#4f46e5',
+                    borderRadius: 12
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                maintainAspectRatio: false,
+                scales: {
+                    x: { beginAtZero: true, max: 100 }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+    </script>
+</body>
+</html>
