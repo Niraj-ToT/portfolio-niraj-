@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Niraj Patil | Software Engineer &amp; Full-Stack Developer</title>
-    <meta name="description" content="Portfolio of Niraj Patil - Software Engineer &amp; Full-Stack Developer (Chandigarh University). Featuring Pinlo Software Engineer Internship, CampusFlow, C++ Algorithms, and High-Performance Engineering.">
+    <meta name="description" content="Portfolio of Niraj Patil - Software Engineer &amp; Full-Stack Developer at Chandigarh University. Featuring Pinlo Software Engineer Internship, Khujgaon Social Internship, CampusFlow, and C++ Algorithms.">
     <meta name="author" content="Niraj Patil">
     
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://niraj-tot.github.io/portfolio-niraj-/">
     <meta property="og:title" content="Niraj Patil | Software Engineer &amp; Full-Stack Developer">
-    <meta property="og:description" content="Software Engineer (Chandigarh University). Pinlo Backend Intern, CampusFlow, C++ Graph Algorithms, and Modern Web Systems.">
+    <meta property="og:description" content="Software Engineer (Chandigarh University). Pinlo Backend Intern, Khujgaon Community Development Intern, CampusFlow, C++ Graph Algorithms, and Modern Web Systems.">
 
     <!-- Fonts & CDNs -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -26,20 +26,19 @@
                         racing: {
                             red: '#ef4444',
                             crimson: '#dc2626',
-                            fire: '#b91c1c',
+                            brightred: '#ff2b2b',
                             yellow: '#facc15',
+                            brightyellow: '#fef08a',
                             gold: '#eab308',
-                            amber: '#f59e0b',
-                            dark: '#0a0b10',
-                            asphalt: '#12141c',
-                            card: '#161924',
-                            border: 'rgba(255, 255, 255, 0.1)'
+                            dark: '#07080c',
+                            asphalt: '#0f1118',
+                            card: '#151824',
+                            border: 'rgba(255, 255, 255, 0.18)'
                         }
                     },
                     fontFamily: {
                         sans: ['Inter', 'system-ui', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                        display: ['Impact', 'Teko', 'sans-serif']
+                        mono: ['JetBrains Mono', 'monospace']
                     }
                 }
             }
@@ -47,51 +46,51 @@
     </script>
 
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&family=Teko:wght@600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
 
-        /* Custom Scrollbar - Racing Livery */
+        /* Custom Scrollbar - High-Speed Racing Livery */
         ::-webkit-scrollbar {
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #0a0b10;
+            background: #07080c;
         }
         ::-webkit-scrollbar-thumb {
             background: linear-gradient(180deg, #ef4444 0%, #facc15 100%);
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #ef4444;
+            background: #ff2b2b;
         }
 
         /* Carbon Fiber / Asphalt Grid Background */
         .carbon-bg {
-            background-color: #0a0b10;
+            background-color: #07080c;
             background-image: 
-                radial-gradient(circle at 10% 20%, rgba(239, 68, 68, 0.08) 0%, transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(250, 204, 21, 0.06) 0%, transparent 40%),
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+                radial-gradient(circle at 15% 20%, rgba(239, 68, 68, 0.15) 0%, transparent 45%),
+                radial-gradient(circle at 85% 75%, rgba(250, 204, 21, 0.12) 0%, transparent 45%),
+                linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
         }
 
-        /* Sports Car Glass Panels with Aerodynamic Angled Cuts */
+        /* High-Contrast Sports Car Panels */
         .race-card {
-            background: rgba(22, 25, 36, 0.85);
+            background: rgba(18, 21, 32, 0.96);
             backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1.5px solid rgba(255, 255, 255, 0.18);
             position: relative;
             overflow: hidden;
-            transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+            transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
         }
 
         .race-card:hover {
-            border-color: rgba(239, 68, 68, 0.7);
-            box-shadow: 0 15px 35px -10px rgba(239, 68, 68, 0.35);
-            transform: translateY(-4px);
+            border-color: #ef4444;
+            box-shadow: 0 15px 35px -5px rgba(239, 68, 68, 0.45);
+            transform: translateY(-5px);
         }
 
-        /* Racing Stripes */
+        /* Racing Stripes Accent */
         .stripe-racing {
             background: repeating-linear-gradient(
                 -45deg,
@@ -104,39 +103,65 @@
             );
         }
 
+        /* Red & Yellow Accent Borders */
         .aero-border-red {
-            border-left: 4px solid #ef4444;
+            border-left: 5px solid #ef4444;
         }
 
         .aero-border-yellow {
-            border-left: 4px solid #facc15;
+            border-left: 5px solid #facc15;
         }
 
-        /* Scroll Morph Swap Animation */
+        /* Background Speed Streak Canvas */
+        #speedCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* SCROLL SWAP & MORPH ANIMATION */
         .scroll-swap-section {
-            transition: opacity 0.7s cubic-bezier(0.25, 1, 0.5, 1), transform 0.7s cubic-bezier(0.25, 1, 0.5, 1), clip-path 0.7s cubic-bezier(0.25, 1, 0.5, 1);
-            will-change: opacity, transform, clip-path;
+            opacity: 0.2;
+            transform: scale(0.96) translateY(28px);
+            filter: blur(1.5px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), 
+                        transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), 
+                        clip-path 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+                        filter 0.7s ease;
+            will-change: opacity, transform, clip-path, filter;
+            transform-origin: center center;
         }
 
-        .scroll-swap-section.is-scrolled-out {
-            opacity: 0.08;
-            transform: scale(0.94) translateY(-30px);
-            clip-path: polygon(0 4%, 100% 0%, 96% 96%, 4% 100%);
-        }
-
+        /* When snapped into active view */
         .scroll-swap-section.is-scrolled-in {
-            opacity: 1;
-            transform: scale(1) translateY(0);
-            clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+            opacity: 1 !important;
+            transform: scale(1) translateY(0) !important;
+            filter: blur(0px) !important;
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%) !important;
+        }
+
+        /* When scrolled out of focus */
+        .scroll-swap-section.is-scrolled-out {
+            opacity: 0.15;
+            transform: scale(0.94) translateY(-32px);
+            filter: blur(2px);
+            clip-path: polygon(0 4%, 100% 0%, 97% 96%, 3% 100%);
         }
     </style>
 </head>
 <body class="carbon-bg text-white font-sans selection:bg-red-600 selection:text-white relative overflow-x-hidden min-h-screen">
 
-    <!-- Top Speed Navigation Bar -->
-    <header class="sticky top-0 z-50 bg-[#0a0b10]/90 backdrop-blur-md border-b border-white/10 transition-all">
+    <!-- High-Speed Racing Particles (Red, Yellow & White Light Trails) -->
+    <canvas id="speedCanvas"></canvas>
+
+    <!-- Top Speed Navigation Bar (Pure Clean Typography - No Box, No Image) -->
+    <header class="sticky top-0 z-50 bg-[#07080c]/95 backdrop-blur-md border-b border-white/20 transition-all">
         <!-- Racing Tri-Color Top Accent Line -->
-        <div class="h-1 w-full flex">
+        <div class="h-1.5 w-full flex">
             <div class="w-1/2 bg-red-600"></div>
             <div class="w-1/3 bg-yellow-400"></div>
             <div class="w-1/6 bg-white"></div>
@@ -144,28 +169,25 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             
-            <!-- Brand Logo (Sports Car Shield / Typography) -->
-            <a href="#hero" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-red-600 to-yellow-500 flex items-center justify-center font-black text-black text-lg shadow-lg shadow-red-600/30 group-hover:scale-105 transition-transform font-mono">
-                    NP
-                </div>
+            <!-- Brand Logo: Clean Clear Typography (No Box In Front) -->
+            <a href="#hero" class="flex items-center gap-2 group">
                 <div>
-                    <span class="font-extrabold tracking-tight text-white flex items-center gap-2 text-base">
+                    <span class="font-black tracking-tight text-white flex items-center gap-2 text-base sm:text-lg">
                         NIRAJ PATIL
-                        <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-yellow-400 text-black uppercase tracking-wider">
+                        <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-black bg-yellow-400 text-black uppercase tracking-wider">
                             Software Engineer
                         </span>
                     </span>
-                    <span class="block text-xs text-slate-400 font-mono -mt-0.5">Chandigarh University</span>
+                    <span class="block text-xs text-yellow-300 font-mono font-bold -mt-0.5">Chandigarh University</span>
                 </div>
             </a>
 
             <!-- Navigation Links -->
-            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold uppercase tracking-wider text-slate-300 font-mono">
+            <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider text-white font-mono">
                 <a href="#hero" class="hover:text-yellow-400 transition-colors">Overview</a>
-                <a href="#pinlo" class="hover:text-red-400 transition-colors flex items-center gap-1.5 text-yellow-400">
+                <a href="#internships" class="hover:text-yellow-400 transition-colors flex items-center gap-1.5 text-red-400 font-extrabold">
                     <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
-                    Pinlo Internship
+                    Both Internships (2)
                 </a>
                 <a href="#projects" class="hover:text-yellow-400 transition-colors">Projects</a>
                 <a href="#skills" class="hover:text-yellow-400 transition-colors">C++ &amp; Stack</a>
@@ -174,126 +196,136 @@
             </nav>
 
             <!-- CTA Button -->
-            <a href="#contact" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-yellow-500 hover:from-red-500 hover:to-yellow-400 text-black font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-red-600/25 transition-all flex items-center gap-2">
+            <a href="#contact" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-yellow-500 hover:from-red-500 hover:to-yellow-400 text-black font-black text-xs uppercase tracking-wider shadow-lg shadow-red-600/30 transition-all flex items-center gap-2 font-mono">
                 <span>Hire / Contact</span>
                 <span>→</span>
             </a>
         </div>
     </header>
 
-    <main class="space-y-28 pb-32">
+    <!-- Floating Gear/Section HUD -->
+    <aside class="fixed right-4 top-1/2 -translate-y-1/2 z-40 hidden xl:flex flex-col gap-2 font-mono text-[11px] p-2 rounded-2xl bg-black/85 border border-white/20 backdrop-blur-md">
+        <a href="#hero" class="px-2.5 py-1.5 rounded-lg text-white hover:text-white hover:bg-red-600 transition-all text-center font-bold" title="Section 1: Overview">01</a>
+        <a href="#internships" class="px-2.5 py-1.5 rounded-lg text-white hover:text-black hover:bg-yellow-400 transition-all text-center font-bold" title="Section 2: Both Internships">02</a>
+        <a href="#projects" class="px-2.5 py-1.5 rounded-lg text-white hover:text-white hover:bg-red-600 transition-all text-center font-bold" title="Section 3: Projects">03</a>
+        <a href="#skills" class="px-2.5 py-1.5 rounded-lg text-white hover:text-black hover:bg-yellow-400 transition-all text-center font-bold" title="Section 4: C++ Stack">04</a>
+        <a href="#terminal" class="px-2.5 py-1.5 rounded-lg text-white hover:text-white hover:bg-red-600 transition-all text-center font-bold" title="Section 5: Terminal">05</a>
+        <a href="#education" class="px-2.5 py-1.5 rounded-lg text-white hover:text-black hover:bg-yellow-400 transition-all text-center font-bold" title="Section 6: University">06</a>
+        <a href="#contact" class="px-2.5 py-1.5 rounded-lg text-white hover:text-white hover:bg-red-600 transition-all text-center font-bold" title="Section 7: Contact">07</a>
+    </aside>
+
+    <main class="space-y-28 pb-32 relative z-10">
 
         <!-- ======================================================== -->
-        <!-- 1. HERO SECTION (SPORTS CAR COCKPIT & PERFORMANCE STATS)  -->
+        <!-- 1. HERO SECTION (HIGH VELOCITY COCKPIT & PERFORMANCE)     -->
         <!-- ======================================================== -->
         <section id="hero" class="scroll-swap-section pt-14 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 
-                <!-- Left Column (Bio & Academic Pedigree) -->
+                <!-- Left Column (Bio & Academic Credentials) -->
                 <div class="lg:col-span-7 space-y-6">
                     
                     <div class="flex flex-wrap items-center gap-3">
-                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600/15 border border-red-500/30 text-red-400 text-xs font-mono font-bold">
-                            <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600 text-white text-xs font-mono font-extrabold shadow-md shadow-red-600/30">
+                            <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
                             B.E. Computer Science &amp; Engineering
                         </span>
-                        <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-yellow-400/10 border border-yellow-400/30 text-yellow-400 text-xs font-mono font-bold">
+                        <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-yellow-400 text-black text-xs font-mono font-black shadow-md shadow-yellow-400/30">
                             Chandigarh University
                         </span>
                     </div>
 
                     <h1 class="text-4xl sm:text-6xl font-black tracking-tight text-white leading-none">
-                        ENGINEERED FOR <br>
+                        HIGH VELOCITY <br>
                         <span class="bg-clip-text text-transparent bg-gradient-to-r from-red-500 via-yellow-400 to-white">
-                            HIGH SPEED &amp; POWER.
+                            SOFTWARE ENGINEERING.
                         </span>
                     </h1>
 
-                    <p class="text-base sm:text-lg text-slate-300 font-light leading-relaxed max-w-2xl">
-                        I am <strong class="text-white font-semibold">Niraj Patil</strong>, a Software Engineer trained in <span class="text-yellow-400 font-medium">C++ Algorithms</span>, <span class="text-red-400 font-medium">Node.js &amp; MongoDB REST APIs</span>, and <span class="text-white font-medium">Full-Stack Web Systems</span> at <strong class="text-white">Chandigarh University</strong>. Experienced as a Software Engineer Intern at <strong class="text-red-400">Pinlo</strong> (Bengaluru) architecting business management dashboards.
+                    <p class="text-base sm:text-lg text-white font-normal leading-relaxed max-w-2xl">
+                        I am <strong class="text-yellow-400 font-extrabold">Niraj Patil</strong>, a Software Engineer trained in <span class="text-white font-bold underline decoration-yellow-400 decoration-2">C++ Graph Algorithms</span>, <span class="text-white font-bold underline decoration-red-500 decoration-2">Node.js &amp; MongoDB REST APIs</span>, and <span class="text-white font-bold">Full-Stack Web Systems</span> at <strong class="text-white font-bold">Chandigarh University</strong>. Completed 2 verified internships across enterprise software engineering at <strong class="text-red-400 font-bold">Pinlo (Bengaluru)</strong> and grassroots social technology in <strong class="text-yellow-400 font-bold">Khujgaon</strong>.
                     </p>
 
-                    <!-- Core Weaponry Badges -->
-                    <div class="flex flex-wrap gap-2 pt-1 font-mono text-xs">
-                        <span class="px-3.5 py-1.5 rounded-lg bg-red-950/60 border border-red-500/30 text-red-300 font-bold">C++ (STL / Dijkstra / Graphs)</span>
-                        <span class="px-3.5 py-1.5 rounded-lg bg-yellow-950/60 border border-yellow-500/30 text-yellow-300 font-bold">Node.js &amp; Express APIs</span>
-                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-900 border border-white/20 text-white font-bold">MongoDB &amp; PostgreSQL</span>
-                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-900 border border-white/20 text-slate-300 font-bold">React &amp; Vite</span>
+                    <!-- Core Weaponry Badges (Ultra High Contrast) -->
+                    <div class="flex flex-wrap gap-2.5 pt-1 font-mono text-xs">
+                        <span class="px-3.5 py-1.5 rounded-lg bg-black text-yellow-400 border-2 border-yellow-400 font-extrabold">C++ (STL / Dijkstra / Graphs)</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-black text-red-400 border-2 border-red-500 font-extrabold">Node.js &amp; Express APIs</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-black text-white border-2 border-white font-extrabold">MongoDB &amp; PostgreSQL</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-black text-yellow-300 border-2 border-yellow-300 font-extrabold">React &amp; Vite</span>
                     </div>
 
-                    <!-- Telemetry Metric Cards -->
+                    <!-- Telemetry Metric Cards (Clean Stats) -->
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3">
                         <div class="race-card p-4 rounded-2xl aero-border-red text-center">
                             <span class="text-2xl font-black text-red-500 block font-mono">PINLO</span>
-                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Software Intern</span>
+                            <span class="text-xs text-white font-black uppercase tracking-wider">Software Intern</span>
                         </div>
                         <div class="race-card p-4 rounded-2xl aero-border-yellow text-center">
-                            <span class="text-2xl font-black text-yellow-400 block font-mono">C++ DSA</span>
-                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Graph Algorithms</span>
+                            <span class="text-2xl font-black text-yellow-400 block font-mono">KHUJGAON</span>
+                            <span class="text-xs text-white font-black uppercase tracking-wider">Social Intern</span>
                         </div>
                         <div class="race-card p-4 rounded-2xl aero-border-red text-center">
-                            <span class="text-2xl font-black text-white block font-mono">0 DAYS</span>
-                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Immediate Joiner</span>
+                            <span class="text-2xl font-black text-red-500 block font-mono">C++ DSA</span>
+                            <span class="text-xs text-yellow-400 font-black uppercase tracking-wider">Graph Theory</span>
                         </div>
                         <div class="race-card p-4 rounded-2xl aero-border-yellow text-center">
-                            <span class="text-2xl font-black text-yellow-400 block font-mono">31+</span>
-                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Certified Skills</span>
+                            <span class="text-2xl font-black text-yellow-400 block font-mono">FULL-STACK</span>
+                            <span class="text-xs text-white font-black uppercase tracking-wider">Node &amp; React</span>
                         </div>
                     </div>
 
                     <!-- Action Buttons -->
-                    <div class="flex flex-wrap items-center gap-4 pt-3">
-                        <a href="#pinlo" class="px-7 py-4 rounded-xl bg-gradient-to-r from-red-600 to-yellow-500 hover:from-red-500 hover:to-yellow-400 text-black font-extrabold text-sm uppercase tracking-wider shadow-xl shadow-red-600/30 transition-all flex items-center gap-2">
-                            <span>Inspect Pinlo Internship</span>
+                    <div class="flex flex-wrap items-center gap-4 pt-3 font-mono">
+                        <a href="#internships" class="px-7 py-4 rounded-xl bg-gradient-to-r from-red-600 to-yellow-500 hover:from-red-500 hover:to-yellow-400 text-black font-black text-sm uppercase tracking-wider shadow-xl shadow-red-600/40 transition-all flex items-center gap-2">
+                            <span>Explore Both Internships</span>
                             <span>⚡</span>
                         </a>
-                        <a href="#projects" class="px-7 py-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm border border-white/20 transition-all flex items-center gap-2">
+                        <a href="#projects" class="px-7 py-4 rounded-xl bg-black hover:bg-slate-900 text-white font-bold text-sm border-2 border-white transition-all flex items-center gap-2">
                             <span>View All Projects</span>
                             <span>→</span>
                         </a>
                     </div>
                 </div>
 
-                <!-- Right Column: Supercar Telemetry Cluster & University Card -->
+                <!-- Right Column: Supercar Dashboard & University Pedigree Card -->
                 <div class="lg:col-span-5 space-y-5">
                     
-                    <!-- University Pedigree Badge -->
-                    <div class="race-card p-6 rounded-3xl border-2 border-red-500/30 shadow-2xl space-y-4">
-                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                    <div class="race-card p-6 rounded-3xl border-2 border-red-500/50 shadow-2xl space-y-4">
+                        <div class="flex items-center justify-between border-b border-white/20 pb-4">
                             <div>
-                                <span class="text-[10px] font-mono font-bold uppercase text-yellow-400 tracking-wider">ACADEMIC INSTITUTION</span>
-                                <h3 class="text-xl font-extrabold text-white">Chandigarh University</h3>
+                                <span class="text-xs font-mono font-black uppercase text-yellow-400 tracking-wider">ACADEMIC INSTITUTION</span>
+                                <h3 class="text-2xl font-black text-white">Chandigarh University</h3>
                             </div>
-                            <span class="px-3 py-1 rounded bg-red-600/20 text-red-400 font-mono text-xs font-bold border border-red-500/30">
+                            <span class="px-3 py-1 rounded bg-red-600 text-white font-mono text-xs font-black">
                                 NAAC A+
                             </span>
                         </div>
 
                         <div class="space-y-3 font-mono text-xs">
-                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/60 border border-white/5">
-                                <span class="text-slate-400">Department:</span>
-                                <span class="text-white font-bold">School of Engineering</span>
+                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/90 border border-white/15">
+                                <span class="text-yellow-400 font-bold">University:</span>
+                                <span class="text-white font-black">Chandigarh University</span>
                             </div>
-                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/60 border border-white/5">
-                                <span class="text-slate-400">Degree:</span>
-                                <span class="text-yellow-400 font-bold">B.E. Computer Science</span>
+                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/90 border border-white/15">
+                                <span class="text-yellow-400 font-bold">School:</span>
+                                <span class="text-white font-black">School of Engineering</span>
                             </div>
-                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/60 border border-white/5">
-                                <span class="text-slate-400">University Roll (UID):</span>
-                                <span class="text-red-400 font-bold">24BET10098</span>
+                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/90 border border-white/15">
+                                <span class="text-yellow-400 font-bold">Department:</span>
+                                <span class="text-white font-black">Computer Science &amp; Engineering</span>
                             </div>
-                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/60 border border-white/5">
-                                <span class="text-slate-400">Location Availability:</span>
-                                <span class="text-emerald-400 font-bold">Mohali / PAN India Ready</span>
+                            <div class="flex justify-between items-center p-3 rounded-xl bg-black/90 border border-white/15">
+                                <span class="text-yellow-400 font-bold">Location Availability:</span>
+                                <span class="text-emerald-400 font-black">Mohali / PAN India Relocate</span>
                             </div>
                         </div>
 
-                        <div class="p-4 rounded-2xl bg-gradient-to-r from-red-950/40 via-yellow-950/30 to-black border border-red-500/30 flex items-center justify-between">
+                        <div class="p-4 rounded-2xl bg-gradient-to-r from-red-950/90 via-black to-yellow-950/90 border border-yellow-400/50 flex items-center justify-between">
                             <div>
-                                <span class="text-[10px] text-yellow-400 font-mono uppercase font-bold">Current Status</span>
-                                <p class="text-sm font-extrabold text-white">Ready for Onboarding</p>
+                                <span class="text-xs text-yellow-400 font-mono uppercase font-black">Engineering Readiness</span>
+                                <p class="text-sm font-black text-white">Full-Time Software Engineer Roles</p>
                             </div>
-                            <span class="text-2xl">🏁</span>
+                            <span class="text-2xl">⚡</span>
                         </div>
                     </div>
 
@@ -303,13 +335,26 @@
         </section>
 
         <!-- ======================================================== -->
-        <!-- 2. PINLO INTERNSHIP (FLAGSHIP SHOWCASE)                  -->
+        <!-- 2. BOTH INTERNSHIPS (PINLO & KHUJGAON SOCIAL FIELDWORK)   -->
         <!-- ======================================================== -->
-        <section id="pinlo" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20">
-            <div class="race-card p-8 sm:p-12 rounded-3xl border-2 border-red-500/40 shadow-2xl relative overflow-hidden">
-                
-                <!-- Background Accent Glow -->
-                <div class="absolute -top-20 -right-20 w-96 h-96 bg-red-600/10 rounded-full blur-3xl pointer-events-none"></div>
+        <section id="internships" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-12">
+            
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-600 text-white font-mono text-xs font-black uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-yellow-400 animate-ping"></span>
+                    Verified Practical Experience
+                </div>
+                <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
+                    DUAL VERIFIED INTERNSHIPS
+                </h2>
+                <p class="text-white text-sm sm:text-base leading-relaxed font-normal">
+                    Proven capability across both enterprise backend architecture at <strong class="text-red-400 font-bold">Pinlo</strong> and grassroots data analytics &amp; digital inclusion in <strong class="text-yellow-400 font-bold">Khujgaon</strong> under Chandigarh University guidelines.
+                </p>
+            </div>
+
+            <!-- INTERNSHIP 1: PINLO SOFTWARE ENGINEER INTERNSHIP -->
+            <div class="race-card p-8 sm:p-12 rounded-3xl border-2 border-red-500 shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 stripe-racing"></div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                     
@@ -318,122 +363,233 @@
                         
                         <div class="flex flex-wrap items-center gap-3">
                             <span class="px-3.5 py-1.5 rounded-lg bg-red-600 text-white font-mono text-xs font-black uppercase tracking-wider">
-                                Software Engineer Intern
+                                Internship 01 • Software Engineer
                             </span>
                             <span class="px-3.5 py-1.5 rounded-lg bg-yellow-400 text-black font-mono text-xs font-black uppercase tracking-wider">
-                                Pinlo • Bengaluru
+                                Pinlo • Bengaluru &amp; Vaniyambadi
                             </span>
                         </div>
 
-                        <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight leading-tight">
-                            Design and Development of a Business Management Dashboard &amp; REST APIs
-                        </h2>
+                        <h3 class="text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
+                            Business Management Dashboard &amp; Standardized REST APIs
+                        </h3>
 
-                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                            Completed a core software engineering internship at <strong>Pinlo</strong> (Bengaluru). Architected the backend REST API communication layer and administrative dashboard using <strong>Node.js, Express.js, and MongoDB</strong> to decouple presentation logic from persistent application storage.
+                        <p class="text-white text-sm sm:text-base leading-relaxed font-normal">
+                            Engineered a centralized administrative platform and backend RESTful API services for <strong class="text-yellow-400 font-extrabold">Pinlo</strong> using <strong class="text-red-400 font-extrabold">Node.js, Express.js, and MongoDB (Mongoose)</strong>. Built to streamline merchant onboarding, category catalogs, customer lead management, and operational oversight.
                         </p>
 
                         <!-- Key Architecture Deliverables -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-xs">
-                            <div class="p-4 rounded-2xl bg-black/60 border border-white/10 aero-border-red space-y-1">
-                                <span class="text-[10px] uppercase text-red-400 font-bold block">Backend Runtime &amp; APIs</span>
-                                <h4 class="text-white font-bold text-sm">Node.js + Express.js</h4>
-                                <p class="text-slate-400 text-[11px]">Engineered modular routes, business controllers, and centralized middleware validation.</p>
+                            <div class="p-4 rounded-2xl bg-black/90 border border-white/20 aero-border-red space-y-1.5">
+                                <span class="text-xs uppercase text-red-400 font-black block">Modular REST API Engine</span>
+                                <h4 class="text-white font-extrabold text-sm">Node.js + Express.js</h4>
+                                <p class="text-white/90 text-xs font-medium">Engineered modular controllers, centralized request validation, and error shielding middleware.</p>
                             </div>
-                            <div class="p-4 rounded-2xl bg-black/60 border border-white/10 aero-border-yellow space-y-1">
-                                <span class="text-[10px] uppercase text-yellow-400 font-bold block">NoSQL Database Persistence</span>
-                                <h4 class="text-white font-bold text-sm">MongoDB Collections</h4>
-                                <p class="text-slate-400 text-[11px]">Modeled schemas for businesses, listings, customer requests, reviews, and categories.</p>
+                            <div class="p-4 rounded-2xl bg-black/90 border border-white/20 aero-border-yellow space-y-1.5">
+                                <span class="text-xs uppercase text-yellow-400 font-black block">Dual-Engine Persistence</span>
+                                <h4 class="text-white font-extrabold text-sm">MongoDB Collections</h4>
+                                <p class="text-white/90 text-xs font-medium">Designed schemas for merchants, lead tracker, reviews, and categories with fail-safe JSON backup.</p>
                             </div>
                         </div>
 
                         <!-- Technical Highlights -->
-                        <div class="p-4 rounded-2xl bg-black/50 border border-white/10 space-y-2">
-                            <span class="text-xs font-mono font-bold text-yellow-400 uppercase block">Engineering Highlights at Pinlo:</span>
-                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-300 font-mono">
+                        <div class="p-5 rounded-2xl bg-black/80 border border-white/20 space-y-3">
+                            <span class="text-xs font-mono font-black text-yellow-400 uppercase block">Key Technical Deliverables at Pinlo:</span>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-white font-mono font-semibold">
                                 <li class="flex items-center gap-2">
-                                    <span class="text-red-500 font-bold">✔</span>
-                                    <span>Structured REST HTTP endpoints</span>
+                                    <span class="text-red-500 font-black">✔</span>
+                                    <span>Real-time Lead Lifecycle Tracker</span>
                                 </li>
                                 <li class="flex items-center gap-2">
-                                    <span class="text-red-500 font-bold">✔</span>
-                                    <span>Input validation &amp; error shielding</span>
+                                    <span class="text-red-500 font-black">✔</span>
+                                    <span>Review &amp; Rating Moderation Pipeline</span>
                                 </li>
                                 <li class="flex items-center gap-2">
-                                    <span class="text-red-500 font-bold">✔</span>
-                                    <span>MongoDB CRUD operations</span>
+                                    <span class="text-red-500 font-black">✔</span>
+                                    <span>11 Automated Integration Tests (100% Pass)</span>
                                 </li>
                                 <li class="flex items-center gap-2">
-                                    <span class="text-red-500 font-bold">✔</span>
-                                    <span>GitHub version control workflow</span>
+                                    <span class="text-red-500 font-black">✔</span>
+                                    <span>Sub-15ms Endpoint Response Latency</span>
                                 </li>
                             </ul>
                         </div>
                     </div>
 
-                    <!-- Right: Technical Specification & Verified Report -->
+                    <!-- Right: Verified Specs -->
                     <div class="lg:col-span-5 space-y-5">
-                        
-                        <div class="p-6 rounded-3xl bg-black/80 border border-white/15 space-y-4">
-                            <div class="flex items-center justify-between border-b border-white/10 pb-3">
-                                <span class="text-xs font-mono font-bold text-slate-400 uppercase">Internship Verification</span>
-                                <span class="text-xs font-mono font-bold text-emerald-400">Approved by CU</span>
+                        <div class="p-6 rounded-3xl bg-black/95 border-2 border-red-500/60 space-y-4">
+                            <div class="flex items-center justify-between border-b border-white/20 pb-3">
+                                <span class="text-xs font-mono font-black text-white uppercase">Pinlo Internship Record</span>
+                                <span class="text-xs font-mono font-black text-yellow-400">Approved by CU CSE</span>
                             </div>
 
                             <div class="space-y-3 font-mono text-xs">
-                                <div class="flex justify-between p-2.5 rounded-lg bg-slate-900 border border-white/5">
-                                    <span class="text-slate-400">Candidate:</span>
-                                    <span class="text-white font-bold">Niraj Rajaram Patil</span>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Candidate:</span>
+                                    <span class="text-white font-black">Niraj Rajaram Patil</span>
                                 </div>
-                                <div class="flex justify-between p-2.5 rounded-lg bg-slate-900 border border-white/5">
-                                    <span class="text-slate-400">Organization:</span>
-                                    <span class="text-red-400 font-bold">Pinlo</span>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Organization:</span>
+                                    <span class="text-red-400 font-black">Pinlo</span>
                                 </div>
-                                <div class="flex justify-between p-2.5 rounded-lg bg-slate-900 border border-white/5">
-                                    <span class="text-slate-400">Location:</span>
-                                    <span class="text-white font-bold">Bengaluru, India</span>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Role:</span>
+                                    <span class="text-white font-black">Software Engineer Intern</span>
                                 </div>
-                                <div class="flex justify-between p-2.5 rounded-lg bg-slate-900 border border-white/5">
-                                    <span class="text-slate-400">Institution:</span>
-                                    <span class="text-yellow-400 font-bold">Chandigarh University</span>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Location:</span>
+                                    <span class="text-white font-black">Bengaluru &amp; Vaniyambadi</span>
                                 </div>
-                                <div class="flex justify-between p-2.5 rounded-lg bg-slate-900 border border-white/5">
-                                    <span class="text-slate-400">Academic Term:</span>
-                                    <span class="text-white font-bold">5th Semester (2026)</span>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">University:</span>
+                                    <span class="text-yellow-400 font-black">Chandigarh University</span>
+                                </div>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Duration:</span>
+                                    <span class="text-white font-black">June 2026</span>
                                 </div>
                             </div>
 
-                            <div class="p-4 rounded-2xl bg-red-600/10 border border-red-500/30 text-center space-y-1">
-                                <span class="text-[11px] font-mono text-red-400 font-bold block uppercase">Internship Report Title</span>
-                                <p class="text-xs font-bold text-white">Design &amp; Development of Business Management Dashboard and REST APIs for Pinlo</p>
+                            <div class="p-4 rounded-2xl bg-red-600/20 border border-red-500 text-center space-y-1">
+                                <span class="text-xs font-mono text-yellow-400 font-black block uppercase">Evaluated Project</span>
+                                <p class="text-xs font-extrabold text-white">Business Management Dashboard and REST APIs for Pinlo</p>
                             </div>
                         </div>
-
                     </div>
 
                 </div>
-
             </div>
+
+            <!-- INTERNSHIP 2: KHUJGAON SOCIAL & COMMUNITY DEVELOPMENT INTERNSHIP -->
+            <div class="race-card p-8 sm:p-12 rounded-3xl border-2 border-yellow-400 shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 stripe-racing"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Left: Details -->
+                    <div class="lg:col-span-7 space-y-6">
+                        
+                        <div class="flex flex-wrap items-center gap-3">
+                            <span class="px-3.5 py-1.5 rounded-lg bg-yellow-400 text-black font-mono text-xs font-black uppercase tracking-wider">
+                                Internship 02 • Social Development
+                            </span>
+                            <span class="px-3.5 py-1.5 rounded-lg bg-red-600 text-white font-mono text-xs font-black uppercase tracking-wider">
+                                Shri Ganesh Foundation &amp; Gram Panchayat Khujgaon
+                            </span>
+                        </div>
+
+                        <h3 class="text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
+                            Rural Field Analytics, Public Welfare Tech &amp; Digital Inclusion
+                        </h3>
+
+                        <p class="text-white text-sm sm:text-base leading-relaxed font-normal">
+                            Executed an intensive 4-week field internship in rural Khujgaon (Sangli, Maharashtra) under <strong class="text-yellow-400 font-extrabold">Chandigarh University</strong> guidelines. Collaborated with local NGOs, Panchayat leadership, Anganwadi staff, and community members to bridge rural public welfare delivery and digital enablement.
+                        </p>
+
+                        <!-- Key Fieldwork Deliverables -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-xs">
+                            <div class="p-4 rounded-2xl bg-black/90 border border-white/20 aero-border-yellow space-y-1.5">
+                                <span class="text-xs uppercase text-yellow-400 font-black block">Healthcare Access Facilitation</span>
+                                <h4 class="text-white font-extrabold text-sm">Ayushman Bharat (PM-JAY)</h4>
+                                <p class="text-white/90 text-xs font-medium">Spearheaded health scheme awareness drives and assisted rural families with documentation prerequisites.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-black/90 border border-white/20 aero-border-red space-y-1.5">
+                                <span class="text-xs uppercase text-red-400 font-black block">Grassroots Data Analysis</span>
+                                <h4 class="text-white font-extrabold text-sm">80+ Household Surveys</h4>
+                                <p class="text-white/90 text-xs font-medium">Surveyed 80+ families to evaluate healthcare access, digital literacy, and socio-economic hurdles.</p>
+                            </div>
+                        </div>
+
+                        <!-- Highlights -->
+                        <div class="p-5 rounded-2xl bg-black/80 border border-white/20 space-y-3">
+                            <span class="text-xs font-mono font-black text-yellow-400 uppercase block">Key Fieldwork Deliverables in Khujgaon:</span>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-white font-mono font-semibold">
+                                <li class="flex items-center gap-2">
+                                    <span class="text-yellow-400 font-black">✔</span>
+                                    <span>Door-to-door survey across 80+ rural households</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="text-yellow-400 font-black">✔</span>
+                                    <span>Supported Women-led Self-Help Groups (SHGs)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="text-yellow-400 font-black">✔</span>
+                                    <span>Digital Inclusion Workshops for rural youth</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="text-yellow-400 font-black">✔</span>
+                                    <span>Authored 21-Page Analytical Field Report</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right: Verified Specs -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <div class="p-6 rounded-3xl bg-black/95 border-2 border-yellow-400/60 space-y-4">
+                            <div class="flex items-center justify-between border-b border-white/20 pb-3">
+                                <span class="text-xs font-mono font-black text-white uppercase">Fieldwork Verification</span>
+                                <span class="text-xs font-mono font-black text-yellow-400">Evaluated &amp; Commended</span>
+                            </div>
+
+                            <div class="space-y-3 font-mono text-xs">
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Candidate:</span>
+                                    <span class="text-white font-black">Niraj Rajaram Patil</span>
+                                </div>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Organization:</span>
+                                    <span class="text-yellow-400 font-black">Shri Ganesh NGO &amp; Gram Panchayat</span>
+                                </div>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Role:</span>
+                                    <span class="text-white font-black">Social &amp; Community Intern</span>
+                                </div>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Location:</span>
+                                    <span class="text-white font-black">Khujgaon, Sangli, Maharashtra</span>
+                                </div>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">University:</span>
+                                    <span class="text-yellow-400 font-black">Chandigarh University</span>
+                                </div>
+                                <div class="flex justify-between p-3 rounded-xl bg-slate-900 border border-white/15">
+                                    <span class="text-yellow-400 font-bold">Duration:</span>
+                                    <span class="text-white font-black">02 June 2025 – 27 July 2025</span>
+                                </div>
+                            </div>
+
+                            <div class="p-4 rounded-2xl bg-yellow-400/20 border border-yellow-400 text-center space-y-1">
+                                <span class="text-xs font-mono text-yellow-300 font-black block uppercase">Evaluated Report</span>
+                                <p class="text-xs font-extrabold text-white">21-Page Social Fieldwork Report (Chandigarh University CSE)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
         </section>
 
         <!-- ======================================================== -->
-        <!-- 3. PROJECT SHOWCASE (DYNAMIC COLORFUL RACING CARDS)      -->
+        <!-- 3. PROJECT SHOWCASE (HIGH-CONTRAST SPORTS CAR CARDS)     -->
         <!-- ======================================================== -->
         <section id="projects" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/10 pb-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/20 pb-6">
                 <div>
-                    <span class="text-xs font-mono text-yellow-400 uppercase tracking-wider font-bold">Engineering Portfolio</span>
+                    <span class="text-xs font-mono text-yellow-400 uppercase tracking-wider font-black">Engineering Track Record</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">
                         Featured Software Projects
                     </h2>
                 </div>
-                <p class="text-xs text-slate-400 font-mono">
+                <p class="text-xs text-yellow-300 font-mono font-bold">
                     Full-Stack • C++ Algorithms • Databases • Distributed Systems
                 </p>
             </div>
 
-            <!-- Project Cards Grid (High-Energy Racing Livery Cards) -->
+            <!-- Project Cards Grid (High Contrast & Distinct Colors) -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 
                 <!-- 1. CampusFlow -->
@@ -441,23 +597,23 @@
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🎓</span>
-                            <span class="px-2.5 py-1 rounded bg-red-600 text-white font-mono text-[10px] font-extrabold uppercase">
+                            <span class="px-2.5 py-1 rounded bg-red-600 text-white font-mono text-xs font-black uppercase">
                                 Capstone Project
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-white">CampusFlow: Student Management System</h3>
-                        <p class="text-slate-300 text-xs leading-relaxed">
-                            Web portal in <strong>React, Vite, Node.js &amp; PostgreSQL</strong>. Centralizes complete student record lifecycles, attendance logging (Present, Absent, Late), and assessment grading with automated mark validation.
+                        <p class="text-white text-xs leading-relaxed font-normal">
+                            Full-stack portal in <strong class="text-yellow-400">React, Vite, Node.js &amp; PostgreSQL</strong>. Centralizes complete student record lifecycles, attendance logging (Present, Absent, Late), and assessment grading with automated mark validation.
                         </p>
                     </div>
 
-                    <div class="pt-4 border-t border-white/10 space-y-2">
-                        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-red-400 border border-red-500/30">React</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-yellow-400 border border-yellow-500/30">PostgreSQL</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-white border border-white/20">Express REST</span>
+                    <div class="pt-4 border-t border-white/20 space-y-2">
+                        <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                            <span class="px-2.5 py-1 rounded bg-black text-yellow-400 border border-yellow-400 font-bold">React</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-red-400 border border-red-500 font-bold">PostgreSQL</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-white border border-white font-bold">Express REST</span>
                         </div>
-                        <span class="text-[11px] font-mono text-slate-400 block">UID: 24BET10098 • Chandigarh University</span>
+                        <span class="text-xs font-mono text-yellow-300 font-bold block">Chandigarh University</span>
                     </div>
                 </div>
 
@@ -466,23 +622,23 @@
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">⚡</span>
-                            <span class="px-2.5 py-1 rounded bg-yellow-400 text-black font-mono text-[10px] font-extrabold uppercase">
+                            <span class="px-2.5 py-1 rounded bg-yellow-400 text-black font-mono text-xs font-black uppercase">
                                 Core Systems
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-white">C++ Graph &amp; Algorithmic Optimization Suite</h3>
-                        <p class="text-slate-300 text-xs leading-relaxed">
-                            High-performance algorithmic implementations in <strong>C++ (STL)</strong> focusing on weighted graphs, shortest paths (Dijkstra, Bellman-Ford, Floyd-Warshall), Sollin's algorithm, and computational complexity analysis (P vs NP).
+                        <p class="text-white text-xs leading-relaxed font-normal">
+                            High-performance algorithmic implementations in <strong class="text-yellow-400">C++ (STL)</strong> focusing on weighted graphs, shortest paths (Dijkstra, Bellman-Ford, Floyd-Warshall), Sollin's algorithm, and computational complexity analysis (P vs NP).
                         </p>
                     </div>
 
-                    <div class="pt-4 border-t border-white/10 space-y-2">
-                        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-yellow-400 border border-yellow-500/30">C++17 / 20</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-red-400 border border-red-500/30">Dijkstra O(E log V)</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-white border border-white/20">Graph Theory</span>
+                    <div class="pt-4 border-t border-white/20 space-y-2">
+                        <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                            <span class="px-2.5 py-1 rounded bg-black text-yellow-400 border border-yellow-400 font-bold">C++17 / 20</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-red-400 border border-red-500 font-bold">Dijkstra O(E log V)</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-white border border-white font-bold">Graph Theory</span>
                         </div>
-                        <span class="text-[11px] font-mono text-slate-400 block">Design &amp; Analysis of Algorithms (DAA)</span>
+                        <span class="text-xs font-mono text-yellow-300 font-bold block">Design &amp; Analysis of Algorithms (DAA)</span>
                     </div>
                 </div>
 
@@ -491,23 +647,23 @@
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🚗</span>
-                            <span class="px-2.5 py-1 rounded bg-white text-black font-mono text-[10px] font-extrabold uppercase">
+                            <span class="px-2.5 py-1 rounded bg-white text-black font-mono text-xs font-black uppercase">
                                 System Architecture
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-white">Smart Parking Management System</h3>
-                        <p class="text-slate-300 text-xs leading-relaxed">
-                            Automated vehicle allocation and parking management platform in <strong>Java, Spring Boot &amp; MySQL</strong>. Handles real-time slot telemetry, sensor-based reservation, and automated duration billing.
+                        <p class="text-white text-xs leading-relaxed font-normal">
+                            Automated vehicle allocation and parking management platform in <strong class="text-yellow-400">Java, Spring Boot &amp; MySQL</strong>. Handles real-time slot telemetry, sensor-based reservation, and automated duration billing.
                         </p>
                     </div>
 
-                    <div class="pt-4 border-t border-white/10 space-y-2">
-                        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-yellow-400 border border-yellow-500/30">Java</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-white border border-white/20">Spring Boot</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-red-400 border border-red-500/30">MySQL</span>
+                    <div class="pt-4 border-t border-white/20 space-y-2">
+                        <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                            <span class="px-2.5 py-1 rounded bg-black text-yellow-400 border border-yellow-400 font-bold">Java</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-white border border-white font-bold">Spring Boot</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-red-400 border border-red-500 font-bold">MySQL</span>
                         </div>
-                        <span class="text-[11px] font-mono text-slate-400 block">Dynamic Slot Allocation</span>
+                        <span class="text-xs font-mono text-yellow-300 font-bold block">Dynamic Slot Allocation</span>
                     </div>
                 </div>
 
@@ -516,73 +672,73 @@
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">📚</span>
-                            <span class="px-2.5 py-1 rounded bg-yellow-400 text-black font-mono text-[10px] font-extrabold uppercase">
+                            <span class="px-2.5 py-1 rounded bg-yellow-400 text-black font-mono text-xs font-black uppercase">
                                 Python &amp; SQL
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-white">Library Management System (LMS)</h3>
-                        <p class="text-slate-300 text-xs leading-relaxed">
-                            Engineered an interactive inventory and loan tracking system using <strong>Python &amp; MySQL</strong>. Features automated book issue/return tracking, overdue fine calculation, and indexed database searches.
+                        <p class="text-white text-xs leading-relaxed font-normal">
+                            Engineered an interactive inventory and loan tracking system using <strong class="text-yellow-400">Python &amp; MySQL</strong>. Features automated book issue/return tracking, overdue fine calculation, and indexed database searches.
                         </p>
                     </div>
 
-                    <div class="pt-4 border-t border-white/10 space-y-2">
-                        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-yellow-400 border border-yellow-500/30">Python 3</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-red-400 border border-red-500/30">MySQL Schema</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-white border border-white/20">CRUD</span>
+                    <div class="pt-4 border-t border-white/20 space-y-2">
+                        <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                            <span class="px-2.5 py-1 rounded bg-black text-yellow-400 border border-yellow-400 font-bold">Python 3</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-red-400 border border-red-500 font-bold">MySQL Schema</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-white border border-white font-bold">CRUD</span>
                         </div>
-                        <span class="text-[11px] font-mono text-slate-400 block">High School Coding Winner Project</span>
+                        <span class="text-xs font-mono text-yellow-300 font-bold block">Coding Competition Winner Project</span>
                     </div>
                 </div>
 
-                <!-- 5. Khujgaon Social Fieldwork -->
+                <!-- 5. Fog Computing Network Latency Simulation -->
                 <div class="race-card p-7 rounded-3xl aero-border-red flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl">🤝</span>
-                            <span class="px-2.5 py-1 rounded bg-red-600 text-white font-mono text-[10px] font-extrabold uppercase">
-                                Social Fieldwork
-                            </span>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-white">Rural Digital Governance &amp; Welfare Drive</h3>
-                        <p class="text-slate-300 text-xs leading-relaxed">
-                            4-week grassroots internship with <strong>Shri Ganesh NGO &amp; Gram Panchayat Khujgaon</strong> (Sangli, Maharashtra). Conducted Ayushman Bharat card drives and digital literacy workshops for rural youth.
-                        </p>
-                    </div>
-
-                    <div class="pt-4 border-t border-white/10 space-y-2">
-                        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-red-400 border border-red-500/30">Ayushman Bharat</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-yellow-400 border border-yellow-500/30">Digital Literacy</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-white border border-white/20">Survey Analytics</span>
-                        </div>
-                        <span class="text-[11px] font-mono text-slate-400 block">Certified ★★★★★ Final Rating</span>
-                    </div>
-                </div>
-
-                <!-- 6. Fog Computing Latency Simulation -->
-                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
                             <span class="text-2xl">☁️</span>
-                            <span class="px-2.5 py-1 rounded bg-yellow-400 text-black font-mono text-[10px] font-extrabold uppercase">
-                                Distributed
+                            <span class="px-2.5 py-1 rounded bg-red-600 text-white font-mono text-xs font-black uppercase">
+                                Distributed Edge
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-white">Fog Computing Network Latency Simulation</h3>
-                        <p class="text-slate-300 text-xs leading-relaxed">
-                            High-level simulation in <strong>Java</strong> demonstrating edge-node data processing versus cloud-only deployments to drastically reduce communication latency and bandwidth overhead.
+                        <p class="text-white text-xs leading-relaxed font-normal">
+                            Simulation in <strong class="text-yellow-400">Java</strong> demonstrating edge-node data processing versus cloud-only deployments to drastically reduce communication latency and bandwidth overhead.
                         </p>
                     </div>
 
-                    <div class="pt-4 border-t border-white/10 space-y-2">
-                        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-yellow-400 border border-yellow-500/30">Java</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-white border border-white/20">Edge Computing</span>
-                            <span class="px-2 py-0.5 rounded bg-black/60 text-red-400 border border-red-500/30">Latency Ops</span>
+                    <div class="pt-4 border-t border-white/20 space-y-2">
+                        <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                            <span class="px-2.5 py-1 rounded bg-black text-yellow-400 border border-yellow-400 font-bold">Java</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-white border border-white font-bold">Edge Computing</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-red-400 border border-red-500 font-bold">Latency Ops</span>
                         </div>
-                        <span class="text-[11px] font-mono text-slate-400 block">Bandwidth Optimization</span>
+                        <span class="text-xs font-mono text-yellow-300 font-bold block">Bandwidth Optimization</span>
+                    </div>
+                </div>
+
+                <!-- 6. DSA Problem Solver & Practice Suite -->
+                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl">🎯</span>
+                            <span class="px-2.5 py-1 rounded bg-yellow-400 text-black font-mono text-xs font-black uppercase">
+                                Problem Solving
+                            </span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white">DSA Tracker &amp; Problem Solver</h3>
+                        <p class="text-white text-xs leading-relaxed font-normal">
+                            Full-stack analytical tracker for competitive coding problems across LeetCode, HackerRank, and GeeksforGeeks with categorized difficulty and time complexity tagging.
+                        </p>
+                    </div>
+
+                    <div class="pt-4 border-t border-white/20 space-y-2">
+                        <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                            <span class="px-2.5 py-1 rounded bg-black text-yellow-400 border border-yellow-400 font-bold">C++ / JS</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-red-400 border border-red-500 font-bold">Algorithms</span>
+                            <span class="px-2.5 py-1 rounded bg-black text-white border border-white font-bold">Data Structures</span>
+                        </div>
+                        <span class="text-xs font-mono text-yellow-300 font-bold block">HackerRank &amp; LeetCode</span>
                     </div>
                 </div>
 
@@ -590,12 +746,12 @@
         </section>
 
         <!-- ======================================================== -->
-        <!-- 4. TECHNICAL DOMAIN & C++ COMPETENCY MATRIX              -->
+        <!-- 4. TECHNICAL DOMAIN: C++, FULL-STACK & COMPETENCY RADAR  -->
         <!-- ======================================================== -->
         <section id="skills" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
             <div class="text-center max-w-2xl mx-auto space-y-2">
-                <span class="text-xs font-mono text-red-500 uppercase tracking-wider font-extrabold">Full Technical Spectrum</span>
+                <span class="text-xs font-mono text-red-500 uppercase tracking-wider font-black">Full Technical Stack</span>
                 <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">C++, Full-Stack &amp; Database Stack</h2>
             </div>
 
@@ -605,10 +761,10 @@
                 <!-- Stack Weight (Doughnut) -->
                 <div class="race-card p-6 sm:p-8 rounded-3xl">
                     <div class="flex items-center justify-between mb-6">
-                        <h3 class="text-lg font-extrabold text-white flex items-center gap-2">
+                        <h3 class="text-lg font-black text-white flex items-center gap-2">
                             <span>🏎️ Technology Weight Distribution</span>
                         </h3>
-                        <span class="text-xs font-mono text-yellow-400 bg-yellow-400/10 px-2.5 py-1 rounded font-bold border border-yellow-400/30">Production Ready</span>
+                        <span class="text-xs font-mono text-black bg-yellow-400 px-3 py-1 rounded font-black">Production Ready</span>
                     </div>
                     <div class="h-64 sm:h-72 relative">
                         <canvas id="techWeightChart"></canvas>
@@ -618,123 +774,96 @@
                 <!-- Competency Radar -->
                 <div class="race-card p-6 sm:p-8 rounded-3xl">
                     <div class="flex items-center justify-between mb-6">
-                        <h3 class="text-lg font-extrabold text-white flex items-center gap-2">
-                            <span>🎯 Engineering Competency Radar</span>
+                        <h3 class="text-lg font-black text-white flex items-center gap-2">
+                            <span>⚡ Engineering Competency Matrix</span>
                         </h3>
-                        <span class="text-xs font-mono text-red-400 bg-red-500/10 px-2.5 py-1 rounded font-bold border border-red-500/30">Cross-Disciplinary</span>
+                        <span class="text-xs font-mono text-white bg-red-600 px-3 py-1 rounded font-black">High Velocity</span>
                     </div>
                     <div class="h-64 sm:h-72 relative">
                         <canvas id="competencyRadar"></canvas>
                     </div>
                 </div>
+
             </div>
 
-            <!-- Detailed Grid of Skills -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                
-                <div class="race-card p-4 rounded-2xl aero-border-red space-y-1">
-                    <span class="text-xs font-mono text-red-400 font-bold block">C++ &amp; STL</span>
-                    <h4 class="text-white font-extrabold text-sm">C++17 / 20</h4>
-                    <p class="text-slate-400 text-xs">Pointers, OOP, Memory, Graphs, Shortest Path</p>
+            <!-- Detailed Competency Pills (High Contrast) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 font-mono text-xs">
+                <div class="race-card p-5 rounded-2xl aero-border-red space-y-2">
+                    <span class="text-red-400 font-extrabold uppercase text-xs block">Systems &amp; Algorithms</span>
+                    <h4 class="text-white font-extrabold text-sm">C++ &amp; Data Structures</h4>
+                    <p class="text-white/90 text-xs font-medium">Vectors, Maps, Heaps, Dijkstra, Bellman-Ford, Floyd-Warshall, Memory Safety.</p>
                 </div>
-
-                <div class="race-card p-4 rounded-2xl aero-border-yellow space-y-1">
-                    <span class="text-xs font-mono text-yellow-400 font-bold block">Node.js / APIs</span>
-                    <h4 class="text-white font-extrabold text-sm">Express.js REST</h4>
-                    <p class="text-slate-400 text-xs">Controllers, Middleware, Validation, Error Handling</p>
+                <div class="race-card p-5 rounded-2xl aero-border-yellow space-y-2">
+                    <span class="text-yellow-400 font-extrabold uppercase text-xs block">Backend &amp; APIs</span>
+                    <h4 class="text-white font-extrabold text-sm">Node.js &amp; Express.js</h4>
+                    <p class="text-white/90 text-xs font-medium">RESTful Architecture, Middleware, Error Handling, Lead Tracker, JWT Auth.</p>
                 </div>
-
-                <div class="race-card p-4 rounded-2xl aero-border-red space-y-1">
-                    <span class="text-xs font-mono text-red-400 font-bold block">NoSQL Database</span>
-                    <h4 class="text-white font-extrabold text-sm">MongoDB</h4>
-                    <p class="text-slate-400 text-xs">Document collections, CRUD schemas, Pinlo data layer</p>
+                <div class="race-card p-5 rounded-2xl aero-border-red space-y-2">
+                    <span class="text-red-400 font-extrabold uppercase text-xs block">Data Persistence</span>
+                    <h4 class="text-white font-extrabold text-sm">MongoDB &amp; PostgreSQL</h4>
+                    <p class="text-white/90 text-xs font-medium">Mongoose Schemas, Relational Normalization, Indexing, MySQL Transactions.</p>
                 </div>
-
-                <div class="race-card p-4 rounded-2xl aero-border-yellow space-y-1">
-                    <span class="text-xs font-mono text-yellow-400 font-bold block">SQL Relational</span>
-                    <h4 class="text-white font-extrabold text-sm">PostgreSQL / MySQL</h4>
-                    <p class="text-slate-400 text-xs">Indexed queries, ACID transactions, Foreign keys</p>
-                </div>
-
-                <div class="race-card p-4 rounded-2xl aero-border-yellow space-y-1">
-                    <span class="text-xs font-mono text-yellow-400 font-bold block">Web Frontend</span>
+                <div class="race-card p-5 rounded-2xl aero-border-yellow space-y-2">
+                    <span class="text-yellow-400 font-extrabold uppercase text-xs block">Modern UI &amp; Web</span>
                     <h4 class="text-white font-extrabold text-sm">React &amp; Vite</h4>
-                    <p class="text-slate-400 text-xs">Component architecture, Tailwind CSS, Responsive UI</p>
+                    <p class="text-white/90 text-xs font-medium">Component Architecture, State Hooks, Tailwind CSS, Responsive Design.</p>
                 </div>
-
-                <div class="race-card p-4 rounded-2xl aero-border-red space-y-1">
-                    <span class="text-xs font-mono text-red-400 font-bold block">Object-Oriented</span>
-                    <h4 class="text-white font-extrabold text-sm">Java (Spring)</h4>
-                    <p class="text-slate-400 text-xs">Smart Parking architecture, Latency simulation</p>
-                </div>
-
-                <div class="race-card p-4 rounded-2xl aero-border-yellow space-y-1">
-                    <span class="text-xs font-mono text-yellow-400 font-bold block">Scripting</span>
-                    <h4 class="text-white font-extrabold text-sm">Python 3</h4>
-                    <p class="text-slate-400 text-xs">Data handling, Library Management System backend</p>
-                </div>
-
-                <div class="race-card p-4 rounded-2xl aero-border-red space-y-1">
-                    <span class="text-xs font-mono text-red-400 font-bold block">Methodologies</span>
-                    <h4 class="text-white font-extrabold text-sm">Agile &amp; Scrum</h4>
-                    <p class="text-slate-400 text-xs">31+ LinkedIn certs, Design Thinking, Prototyping</p>
-                </div>
-
             </div>
         </section>
 
         <!-- ======================================================== -->
-        <!-- 5. NIRAJOS CLI TERMINAL (SPORTS CAR TELEMETRY CONSOLE)   -->
+        <!-- 5. INTERACTIVE TERMINAL ("NirajOS CLI")                   -->
         <!-- ======================================================== -->
-        <section id="terminal" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-6">
+        <section id="terminal" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto scroll-mt-20 space-y-6">
             
-            <div class="text-center max-w-2xl mx-auto space-y-2">
-                <span class="text-xs font-mono text-yellow-400 uppercase tracking-wider font-extrabold">Interactive CLI</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">NirajOS Console</h2>
-                <p class="text-slate-400 text-sm">
-                    Execute queries for Pinlo internship, C++ algorithms, CampusFlow, or trigger candidate hiring.
-                </p>
+            <div class="text-center space-y-2">
+                <span class="text-xs font-mono text-yellow-400 uppercase tracking-wider font-black">Direct Shell Access</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">Interactive Terminal CLI</h2>
+                <p class="text-white text-xs font-mono">Run interactive commands to inspect internships, projects, and trigger candidate onboarding.</p>
             </div>
 
-            <div class="race-card rounded-3xl border-2 border-red-500/30 shadow-2xl overflow-hidden max-w-4xl mx-auto font-mono text-sm">
-                <!-- Header -->
-                <div class="bg-black/90 px-4 py-3 border-b border-white/10 flex items-center justify-between">
+            <!-- Terminal Window (High Contrast Motorsport Style) -->
+            <div class="race-card rounded-3xl border-2 border-yellow-400 shadow-2xl overflow-hidden font-mono">
+                
+                <!-- Terminal Header Bar -->
+                <div class="px-4 py-3 bg-[#0a0c14] border-b border-white/20 flex items-center justify-between">
                     <div class="flex items-center gap-2">
-                        <div class="w-3 h-3 rounded-full bg-red-600"></div>
-                        <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
-                        <div class="w-3 h-3 rounded-full bg-white"></div>
-                        <span class="text-xs text-slate-400 ml-2">niraj@chandigarh-univ:~ (bash)</span>
+                        <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                        <span class="w-3 h-3 rounded-full bg-yellow-400 inline-block"></span>
+                        <span class="w-3 h-3 rounded-full bg-emerald-400 inline-block"></span>
+                        <span class="text-xs text-white ml-2 font-bold">niraj@speed-terminal: ~ (bash)</span>
                     </div>
-                    <span class="text-[11px] text-yellow-400">Type 'pinlo' or 'sudo hire niraj'</span>
+                    <span class="text-[11px] text-yellow-400 font-extrabold">v3.0.0-PROD</span>
                 </div>
 
-                <!-- Terminal Body -->
-                <div id="terminalBody" class="p-6 bg-black/95 min-h-[280px] max-h-[420px] overflow-y-auto space-y-3 text-slate-200">
-                    <div class="text-red-400 font-bold">
-                        Welcome to NirajOS CLI. Software Engineer Profile Loaded (Chandigarh University).
-                    </div>
-                    <div class="text-slate-400 text-xs">
-                        Type <span class="text-yellow-400 font-bold">'help'</span> or click the buttons below to inspect the profile.
+                <!-- Console Stream Body -->
+                <div id="terminalBody" class="p-6 min-h-[260px] max-h-[360px] overflow-y-auto space-y-3 text-xs bg-black/95 text-white">
+                    <div class="text-emerald-400 font-bold">
+                        [SYSTEM]: High-speed telemetry terminal initialized.<br>
+                        [TARGET]: Niraj Patil &bull; Software Engineer &bull; Chandigarh University.<br>
+                        Type <span class="text-yellow-400 underline">'help'</span> to view available system commands or click quick actions below.
                     </div>
                 </div>
 
                 <!-- Quick Run Buttons -->
-                <div class="p-3 bg-slate-900/80 border-t border-white/10 flex flex-wrap gap-2 text-xs">
-                    <span class="text-slate-400 text-[11px] self-center mr-1">Quick:</span>
-                    <button class="term-chip px-2.5 py-1 rounded bg-red-600/20 text-red-400 border border-red-500/30 hover:bg-red-600 hover:text-white transition-colors" data-cmd="pinlo">pinlo</button>
-                    <button class="term-chip px-2.5 py-1 rounded bg-yellow-400/20 text-yellow-300 border border-yellow-500/30 hover:bg-yellow-400 hover:text-black transition-colors" data-cmd="campusflow">campusflow</button>
-                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 text-white border border-white/20 hover:bg-slate-700 transition-colors" data-cmd="cpp">cpp</button>
-                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 text-white border border-white/20 hover:bg-slate-700 transition-colors" data-cmd="skills">skills</button>
-                    <button class="term-chip px-2.5 py-1 rounded bg-gradient-to-r from-red-600 to-yellow-500 text-black font-extrabold transition-colors" data-cmd="sudo hire niraj">sudo hire niraj</button>
-                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 text-slate-400 hover:bg-slate-700 transition-colors" data-cmd="clear">clear</button>
+                <div class="p-3 bg-[#11141e] border-t border-white/20 flex flex-wrap gap-2 text-xs">
+                    <span class="text-yellow-400 text-xs self-center mr-1 font-bold">Quick:</span>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-red-600 text-white font-black hover:bg-red-500 transition-colors" data-cmd="internships">internships</button>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-red-600 text-white font-black hover:bg-red-500 transition-colors" data-cmd="pinlo">pinlo</button>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-yellow-400 text-black font-black hover:bg-yellow-300 transition-colors" data-cmd="khujgaon">khujgaon</button>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-yellow-400 text-black font-black hover:bg-yellow-300 transition-colors" data-cmd="campusflow">campusflow</button>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-black text-white border border-white font-black hover:bg-slate-800 transition-colors" data-cmd="cpp">cpp</button>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-black text-white border border-white font-black hover:bg-slate-800 transition-colors" data-cmd="skills">skills</button>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-gradient-to-r from-red-600 to-yellow-500 text-black font-black transition-colors" data-cmd="sudo hire niraj">sudo hire niraj</button>
+                    <button class="term-chip px-3 py-1.5 rounded-lg bg-slate-800 text-white font-bold hover:bg-slate-700 transition-colors" data-cmd="clear">clear</button>
                 </div>
 
                 <!-- Input -->
-                <div class="p-4 bg-black border-t border-white/10 flex items-center gap-3">
-                    <span class="text-yellow-400 font-bold flex items-center gap-1">
+                <div class="p-4 bg-black border-t border-white/20 flex items-center gap-3">
+                    <span class="text-yellow-400 font-black flex items-center gap-1">
                         niraj@speed:~$
                     </span>
-                    <input id="termInput" type="text" placeholder="type 'help', 'pinlo', 'campusflow', or 'sudo hire niraj'..." class="w-full bg-transparent text-white focus:outline-none font-mono text-sm" autocomplete="off" spellcheck="false">
+                    <input id="termInput" type="text" placeholder="type 'internships', 'pinlo', 'khujgaon', 'campusflow', or 'sudo hire niraj'..." class="w-full bg-transparent text-white focus:outline-none font-mono text-sm font-bold" autocomplete="off" spellcheck="false">
                 </div>
             </div>
         </section>
@@ -745,37 +874,37 @@
         <section id="education" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
             <div class="text-center max-w-2xl mx-auto space-y-2">
-                <span class="text-xs font-mono text-red-500 uppercase tracking-wider font-extrabold">Academic Foundation</span>
+                <span class="text-xs font-mono text-red-500 uppercase tracking-wider font-black">Academic Pedigree</span>
                 <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">Chandigarh University &amp; Credentials</h2>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
                 
                 <div class="race-card p-6 sm:p-8 rounded-3xl space-y-4">
-                    <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                    <div class="flex items-center justify-between border-b border-white/20 pb-4">
                         <div>
-                            <span class="text-xs font-mono text-yellow-400 uppercase font-bold">Degree Program</span>
+                            <span class="text-xs font-mono text-yellow-400 uppercase font-black">Degree Program</span>
                             <h3 class="text-2xl font-black text-white">Bachelor of Engineering (B.E.)</h3>
                         </div>
                         <span class="text-2xl">🎓</span>
                     </div>
 
                     <div class="space-y-3 font-mono text-sm">
-                        <div class="flex justify-between p-3 rounded-xl bg-black/60 border border-white/5">
-                            <span class="text-slate-400">Full University Name:</span>
-                            <span class="text-white font-bold">Chandigarh University</span>
+                        <div class="flex justify-between p-3.5 rounded-xl bg-black border border-white/15">
+                            <span class="text-yellow-400 font-bold">University:</span>
+                            <span class="text-white font-black">Chandigarh University</span>
                         </div>
-                        <div class="flex justify-between p-3 rounded-xl bg-black/60 border border-white/5">
-                            <span class="text-slate-400">School &amp; Department:</span>
-                            <span class="text-yellow-400 font-bold">School of Engineering (CSE)</span>
+                        <div class="flex justify-between p-3.5 rounded-xl bg-black border border-white/15">
+                            <span class="text-yellow-400 font-bold">School:</span>
+                            <span class="text-white font-black">School of Engineering</span>
                         </div>
-                        <div class="flex justify-between p-3 rounded-xl bg-black/60 border border-white/5">
-                            <span class="text-slate-400">Student UID:</span>
-                            <span class="text-red-400 font-bold">24BET10098</span>
+                        <div class="flex justify-between p-3.5 rounded-xl bg-black border border-white/15">
+                            <span class="text-yellow-400 font-bold">Major:</span>
+                            <span class="text-white font-black">Computer Science &amp; Engineering</span>
                         </div>
-                        <div class="flex justify-between p-3 rounded-xl bg-black/60 border border-white/5">
-                            <span class="text-slate-400">High School Coding Winner:</span>
-                            <span class="text-white font-bold">Kasegaon High School (1st Place)</span>
+                        <div class="flex justify-between p-3.5 rounded-xl bg-black border border-white/15">
+                            <span class="text-yellow-400 font-bold">School Award:</span>
+                            <span class="text-yellow-400 font-black">Coding Competition Winner</span>
                         </div>
                     </div>
                 </div>
@@ -784,18 +913,18 @@
                     <div class="race-card p-5 rounded-2xl aero-border-yellow flex items-start gap-4">
                         <span class="text-2xl">📜</span>
                         <div class="space-y-1">
-                            <h4 class="font-bold text-white text-base">31+ LinkedIn Learning Verified Certifications</h4>
-                            <p class="text-xs text-yellow-400 font-mono">Agile Leadership, Design Thinking, Rapid Prototyping</p>
-                            <p class="text-xs text-slate-300">Verified credentials in Agile Methodologies, Scrum, Problem Solving, and Creative Ideation.</p>
+                            <h4 class="font-black text-white text-base">31+ LinkedIn Learning Verified Certifications</h4>
+                            <p class="text-xs text-yellow-400 font-mono font-bold">Agile Leadership, Design Thinking, Rapid Prototyping</p>
+                            <p class="text-white text-xs leading-relaxed">Verified credentials in Agile Methodologies, Scrum, Problem Solving, and Creative Ideation.</p>
                         </div>
                     </div>
 
                     <div class="race-card p-5 rounded-2xl aero-border-red flex items-start gap-4">
                         <span class="text-2xl">⚡</span>
                         <div class="space-y-1">
-                            <h4 class="font-bold text-white text-base">Full Stack with AI Course</h4>
-                            <p class="text-xs text-red-400 font-mono">Internshala Certified</p>
-                            <p class="text-xs text-slate-300">Modern full-stack web development with React, API integration, and AI logic workflows.</p>
+                            <h4 class="font-black text-white text-base">Full Stack with AI Course</h4>
+                            <p class="text-xs text-red-400 font-mono font-bold">Internshala Certified</p>
+                            <p class="text-white text-xs leading-relaxed">Modern full-stack web development with React, API integration, and AI logic workflows.</p>
                         </div>
                     </div>
                 </div>
@@ -807,78 +936,139 @@
         <!-- 7. CONTACT & CANDIDATE ONBOARDING                        -->
         <!-- ======================================================== -->
         <section id="contact" class="scroll-swap-section px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20">
-            <div class="race-card p-8 sm:p-14 rounded-3xl border-2 border-red-500/50 text-center space-y-6 shadow-2xl relative overflow-hidden">
+            <div class="race-card p-8 sm:p-14 rounded-3xl border-2 border-red-500 text-center space-y-6 shadow-2xl relative overflow-hidden">
                 
                 <!-- Speed Stripes Top -->
-                <div class="absolute top-0 left-0 right-0 h-1 stripe-racing"></div>
+                <div class="absolute top-0 left-0 right-0 h-1.5 stripe-racing"></div>
 
-                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/20 text-red-400 border border-red-500/30 text-xs font-mono font-bold">
-                    <span>● READY FOR IMMEDIATE ONBOARDING</span>
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600 text-white text-xs font-mono font-black shadow-md shadow-red-600/30">
+                    <span>● READY FOR ONBOARDING</span>
                 </span>
 
                 <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
                     READY TO BRING HIGH-VELOCITY RESULTS.
                 </h2>
 
-                <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-                    Available for Software Engineer, Full-Stack Developer, and C++/Backend roles. Ready for immediate joining (0 Days) and open to relocate across India.
+                <p class="text-white text-sm sm:text-base max-w-2xl mx-auto leading-relaxed font-normal">
+                    Available for Software Engineer, Full-Stack Developer, and C++/Backend roles. Open to relocate across India.
                 </p>
 
                 <!-- Direct Badges -->
                 <div class="flex flex-wrap justify-center gap-4 pt-4 font-mono text-sm">
-                    <a href="mailto:nikk9462@gmail.com" class="px-6 py-3.5 rounded-xl bg-black border border-red-500/40 text-white flex items-center gap-2 hover:bg-red-600 transition-all font-bold">
+                    <a href="mailto:nikk9462@gmail.com" class="px-6 py-3.5 rounded-xl bg-black border-2 border-red-500 text-white flex items-center gap-2 hover:bg-red-600 transition-all font-black">
                         <span>✉️ nikk9462@gmail.com</span>
                     </a>
-                    <a href="tel:+919373271891" class="px-6 py-3.5 rounded-xl bg-black border border-yellow-400/40 text-white flex items-center gap-2 hover:bg-yellow-400 hover:text-black transition-all font-bold">
+                    <a href="tel:+919373271891" class="px-6 py-3.5 rounded-xl bg-black border-2 border-yellow-400 text-white flex items-center gap-2 hover:bg-yellow-400 hover:text-black transition-all font-black">
                         <span>📞 +91 9373271891</span>
                     </a>
-                    <div class="px-6 py-3.5 rounded-xl bg-black border border-white/20 text-slate-300 flex items-center gap-2">
+                    <div class="px-6 py-3.5 rounded-xl bg-black border-2 border-white text-white flex items-center gap-2 font-bold">
                         <span>📍 Mohali / PAN India Open</span>
                     </div>
                 </div>
 
                 <div class="pt-6">
-                    <button onclick="triggerHireConfetti()" class="px-9 py-4 rounded-2xl bg-gradient-to-r from-red-600 via-yellow-400 to-white text-black font-black text-sm uppercase tracking-wider shadow-2xl shadow-red-600/40 transition-all transform hover:scale-105 font-mono">
-                        🏁 Send Offer / Connect with Niraj
-                    </button>
+                    <a href="#terminal" class="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-red-600 to-yellow-500 hover:from-red-500 hover:to-yellow-400 text-black font-black text-sm uppercase tracking-wider font-mono shadow-xl shadow-red-600/40 transition-all">
+                        <span>Run sudo hire niraj</span>
+                        <span>⚡</span>
+                    </a>
                 </div>
+
             </div>
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-white/10 py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center space-y-3 text-xs text-slate-400 font-mono">
-        <div class="flex justify-center items-center gap-6 text-slate-300">
+    <footer class="border-t border-white/20 py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center space-y-3 text-xs text-white font-mono">
+        <div class="flex justify-center items-center gap-6 text-white font-bold">
             <a href="https://github.com/Niraj-ToT/portfolio-niraj-" target="_blank" rel="noopener" class="hover:text-yellow-400 transition-colors">GitHub Repository</a>
             <span>•</span>
             <a href="https://niraj-tot.github.io/portfolio-niraj-/" class="hover:text-red-400 transition-colors">Live GitHub Pages</a>
             <span>•</span>
             <a href="#hero" class="hover:text-yellow-400 transition-colors">Back to Top ↑</a>
         </div>
-        <p>© 2026 Niraj Patil (UID: 24BET10098). Chandigarh University.</p>
+        <p class="text-white font-bold">© 2026 Niraj Patil. Chandigarh University.</p>
     </footer>
 
     <!-- ======================================================== -->
-    <!-- JAVASCRIPT: SCROLL MORPH SWAP & CHARTS & TERMINAL        -->
+    <!-- JAVASCRIPT: SPEED PARTICLES, SCROLL SWAP & TERMINAL      -->
     <!-- ======================================================== -->
     <script>
         // -----------------------------------------------------------
-        // 1. SCROLL MORPH SWAP ANIMATION WITH RANDOMIZED SHAPES
+        // 1. HIGH-SPEED RACING LIGHT TRAILS PARTICLES (CANVAS)
+        // -----------------------------------------------------------
+        const speedCanvas = document.getElementById('speedCanvas');
+        const sCtx = speedCanvas.getContext('2d');
+        let sWidth = speedCanvas.width = window.innerWidth;
+        let sHeight = speedCanvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            sWidth = speedCanvas.width = window.innerWidth;
+            sHeight = speedCanvas.height = window.innerHeight;
+        });
+
+        const streaks = [];
+        const streakCount = 35;
+        const streakColors = ['#ef4444', '#facc15', '#ffffff'];
+
+        for (let i = 0; i < streakCount; i++) {
+            streaks.push({
+                x: Math.random() * sWidth,
+                y: Math.random() * sHeight,
+                length: Math.random() * 80 + 30,
+                speed: Math.random() * 3 + 1.5,
+                color: streakColors[Math.floor(Math.random() * streakColors.length)],
+                alpha: Math.random() * 0.4 + 0.1,
+                thickness: Math.random() * 2 + 1
+            });
+        }
+
+        function animateSpeedStreaks() {
+            sCtx.clearRect(0, 0, sWidth, sHeight);
+
+            for (let i = 0; i < streaks.length; i++) {
+                const s = streaks[i];
+                s.y += s.speed;
+                s.x += s.speed * 0.4;
+
+                if (s.y > sHeight) {
+                    s.y = -s.length;
+                    s.x = Math.random() * sWidth;
+                }
+                if (s.x > sWidth) {
+                    s.x = -s.length;
+                }
+
+                sCtx.beginPath();
+                sCtx.moveTo(s.x, s.y);
+                sCtx.lineTo(s.x - s.length * 0.4, s.y - s.length);
+                sCtx.strokeStyle = s.color;
+                sCtx.globalAlpha = s.alpha;
+                sCtx.lineWidth = s.thickness;
+                sCtx.lineCap = 'round';
+                sCtx.stroke();
+            }
+            sCtx.globalAlpha = 1;
+            requestAnimationFrame(animateSpeedStreaks);
+        }
+        requestAnimationFrame(animateSpeedStreaks);
+
+        // -----------------------------------------------------------
+        // 2. SCROLL MORPH SWAP ANIMATION WITH RANDOMIZED SHAPES
         // -----------------------------------------------------------
         const sections = document.querySelectorAll('.scroll-swap-section');
 
         const clipShapes = [
             'polygon(0 0, 100% 0, 100% 100%, 0 100%)',
-            'polygon(0 3%, 100% 0, 98% 97%, 2% 100%)',
-            'polygon(2% 0, 98% 4%, 100% 98%, 0 96%)',
-            'polygon(0 5%, 97% 0, 100% 95%, 3% 100%)'
+            'polygon(0 2%, 100% 0, 98% 98%, 2% 100%)',
+            'polygon(2% 0, 98% 2%, 100% 98%, 0 98%)',
+            'polygon(0 3%, 98% 0, 100% 97%, 2% 100%)'
         ];
 
         const observerOptions = {
             root: null,
-            threshold: 0.15,
-            rootMargin: '0px 0px -50px 0px'
+            threshold: 0.12,
+            rootMargin: '0px 0px -40px 0px'
         };
 
         const sectionObserver = new IntersectionObserver((entries) => {
@@ -886,12 +1076,10 @@
                 if (entry.isIntersecting) {
                     entry.target.classList.remove('is-scrolled-out');
                     entry.target.classList.add('is-scrolled-in');
-                    // Pick a random clip shape for subtle energetic pop
                     const randomShape = clipShapes[Math.floor(Math.random() * clipShapes.length)];
                     entry.target.style.clipPath = randomShape;
                 } else {
                     if (entry.boundingClientRect.top < 0) {
-                        // Scrolled past top
                         entry.target.classList.add('is-scrolled-out');
                         entry.target.classList.remove('is-scrolled-in');
                     }
@@ -899,28 +1087,53 @@
             });
         }, observerOptions);
 
-        sections.forEach(sec => sectionObserver.observe(sec));
+        sections.forEach((sec, idx) => {
+            if (idx === 0) {
+                sec.classList.add('is-scrolled-in');
+            }
+            sectionObserver.observe(sec);
+        });
 
         // -----------------------------------------------------------
-        // 2. INTERACTIVE TERMINAL ("NirajOS CLI")
+        // 3. INTERACTIVE TERMINAL ("NirajOS CLI")
         // -----------------------------------------------------------
         const termInput = document.getElementById('termInput');
         const terminalBody = document.getElementById('terminalBody');
 
         const commands = {
             help: `Available commands:
-  - <span class="text-red-400 font-bold">pinlo</span>: Software Engineer Internship details (Node.js & MongoDB)
+  - <span class="text-red-400 font-bold">internships</span>: Overview of both verified internships
+  - <span class="text-red-400 font-bold">pinlo</span>: Software Engineer Internship (Node.js, Express & MongoDB)
+  - <span class="text-yellow-400 font-bold">khujgaon</span>: Social Development Internship (Field Analytics & Digital Inclusion)
   - <span class="text-yellow-400 font-bold">campusflow</span>: Full-Stack Capstone Project (React + PostgreSQL)
   - <span class="text-white font-bold">cpp</span>: C++ Algorithms, Shortest Paths & Graph Theory
-  - <span class="text-slate-300">skills</span>: Complete technical stack breakdown
-  - <span class="text-yellow-400 font-bold">sudo hire niraj</span>: Trigger immediate candidate onboarding
-  - <span class="text-slate-400">clear</span>: Clear console screen`,
+  - <span class="text-yellow-300 font-bold">skills</span>: Complete technical stack breakdown
+  - <span class="text-yellow-400 font-bold">sudo hire niraj</span>: Trigger candidate onboarding
+  - <span class="text-white/70">clear</span>: Clear console screen`,
 
-            pinlo: `PINLO SOFTWARE ENGINEER INTERNSHIP (Bengaluru):
-  - Role: Software Engineer Intern (01 June 2026 – 30 June 2026)
-  - Deliverable: Business Management Dashboard and REST APIs
+            internships: `BOTH VERIFIED INTERNSHIPS (CHANDIGARH UNIVERSITY):
+1. [INDUSTRY SOFTWARE INTERNSHIP]: Pinlo (Bengaluru & Vaniyambadi)
+   - Role: Software Engineer Intern
+   - Focus: Business Management Dashboard & Standardized RESTful APIs
+   - Tech: Node.js, Express.js, MongoDB Collections, Mongoose, Postman
+   - Testing: 11 Automated Integration Tests with 100% Pass Rate (<15ms latency)
+
+2. [SOCIAL DEVELOPMENT INTERNSHIP]: Shri Ganesh NGO & Gram Panchayat Khujgaon
+   - Role: Social & Community Development Intern (Sangli, Maharashtra)
+   - Focus: Rural Welfare Tech, Ayushman Bharat Drives, 80+ Household Surveys
+   - Deliverables: Digital Inclusion Workshops, 21-page Analytical Field Report`,
+
+            pinlo: `PINLO SOFTWARE ENGINEER INTERNSHIP (Bengaluru & Vaniyambadi):
+  - Role: Software Engineer Intern (June 2026)
+  - Project: Business Management Dashboard and Standardized REST APIs
   - Stack: Node.js, Express.js, MongoDB, GitHub
-  - Responsibilities: REST API endpoints, business CRUD operations, MongoDB collection schemas, input validation.`,
+  - Responsibilities: Modular REST APIs, business profile CRUD, request validation, error handling, MongoDB collections.`,
+
+            khujgaon: `KHUJGAON SOCIAL & COMMUNITY INTERNSHIP (Sangli, Maharashtra):
+  - Role: Social & Community Development Intern (June - July 2025)
+  - Organization: Shri Ganesh Foundation & Gram Panchayat Khujgaon
+  - Guidelines: Chandigarh University Department of CSE
+  - Fieldwork: 80+ Household surveys, Ayushman Bharat health card drives, digital literacy workshops, 21-page verified report.`,
 
             campusflow: `CAMPUSFLOW (Student Management System):
   - Stack: React, Vite, Node.js, Express.js, PostgreSQL
@@ -962,7 +1175,7 @@
             if (cmd === 'sudo hire niraj') {
                 triggerHireConfetti();
                 printToTerminal(`<span class="text-yellow-400 font-bold">🏁 [SUCCESS]: CANDIDATE ONBOARDED!</span><br>
-Niraj Patil (B.E. Computer Science, Chandigarh University) is ready for immediate deployment.<br>
+Niraj Patil (B.E. Computer Science, Chandigarh University) is ready for deployment.<br>
 Direct contact: nikk9462@gmail.com / +91 9373271891.`);
                 return;
             }
@@ -992,8 +1205,8 @@ Direct contact: nikk9462@gmail.com / +91 9373271891.`);
         function triggerHireConfetti() {
             if (typeof confetti === 'function') {
                 confetti({
-                    particleCount: 150,
-                    spread: 85,
+                    particleCount: 160,
+                    spread: 90,
                     colors: ['#ef4444', '#facc15', '#ffffff'],
                     origin: { y: 0.6 }
                 });
@@ -1001,14 +1214,14 @@ Direct contact: nikk9462@gmail.com / +91 9373271891.`);
         }
 
         // -----------------------------------------------------------
-        // 3. CHART.JS RACING VISUALIZATIONS
+        // 4. CHART.JS RACING VISUALIZATIONS (HIGH CONTRAST)
         // -----------------------------------------------------------
         const tooltipConfig = {
-            backgroundColor: '#0a0b10',
+            backgroundColor: '#07080c',
             titleColor: '#facc15',
             bodyColor: '#ffffff',
             borderColor: '#ef4444',
-            borderWidth: 1,
+            borderWidth: 1.5,
             padding: 10
         };
 
@@ -1020,9 +1233,9 @@ Direct contact: nikk9462@gmail.com / +91 9373271891.`);
                 datasets: [{
                     data: [28, 26, 20, 16, 10],
                     backgroundColor: ['#ef4444', '#facc15', '#ffffff', '#b91c1c', '#eab308'],
-                    borderColor: '#0a0b10',
+                    borderColor: '#07080c',
                     borderWidth: 3,
-                    hoverOffset: 10
+                    hoverOffset: 12
                 }]
             },
             options: {
@@ -1030,7 +1243,7 @@ Direct contact: nikk9462@gmail.com / +91 9373271891.`);
                 plugins: {
                     legend: {
                         position: 'bottom',
-                        labels: { color: '#cbd5e1', font: { family: 'Inter', size: 11 } }
+                        labels: { color: '#ffffff', font: { family: 'Inter', size: 11, weight: 'bold' } }
                     },
                     tooltip: tooltipConfig
                 }
@@ -1046,11 +1259,12 @@ Direct contact: nikk9462@gmail.com / +91 9373271891.`);
                     label: 'Proficiency Level (%)',
                     data: [90, 88, 86, 84, 90, 85],
                     fill: true,
-                    backgroundColor: 'rgba(239, 68, 68, 0.25)',
+                    backgroundColor: 'rgba(239, 68, 68, 0.3)',
                     borderColor: '#ef4444',
+                    borderWidth: 2,
                     pointBackgroundColor: '#facc15',
                     pointBorderColor: '#ffffff',
-                    pointHoverRadius: 6
+                    pointHoverRadius: 7
                 }]
             },
             options: {
@@ -1059,9 +1273,9 @@ Direct contact: nikk9462@gmail.com / +91 9373271891.`);
                     r: {
                         beginAtZero: true,
                         max: 100,
-                        ticks: { color: '#94a3b8', backdropColor: 'transparent', stepSize: 25 },
-                        grid: { color: 'rgba(255, 255, 255, 0.1)' },
-                        angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
+                        ticks: { color: '#ffffff', backdropColor: 'transparent', stepSize: 25 },
+                        grid: { color: 'rgba(255, 255, 255, 0.15)' },
+                        angleLines: { color: 'rgba(255, 255, 255, 0.15)' },
                         pointLabels: { color: '#ffffff', font: { family: 'Inter', size: 11, weight: 'bold' } }
                     }
                 },

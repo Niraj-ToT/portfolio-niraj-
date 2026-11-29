@@ -6,7 +6,7 @@
 
 > **🚀 Live Website Link:** **[https://niraj-tot.github.io/portfolio-niraj-/](https://niraj-tot.github.io/portfolio-niraj-/)**
 
-Welcome to my software engineering portfolio, redesigned with a high-performance **Racing Red, Speed Yellow & Pure White** sports car aesthetic! Built to showcase my software internships, C++ algorithmic rigor, full-stack systems, and academic pedigree at **Chandigarh University**.
+Welcome to my software engineering portfolio, built with a high-performance **Racing Red, Speed Yellow & Pure White** sports car aesthetic! Built to showcase my verified dual internships, C++ algorithmic rigor, full-stack systems, and academic pedigree at **Chandigarh University**.
 
 ---
 
@@ -14,11 +14,11 @@ Welcome to my software engineering portfolio, redesigned with a high-performance
 
 - **Name:** Niraj Patil
 - **Role:** Software Engineer | Full-Stack & C++ Developer
-- **University:** **Chandigarh University** (School of Engineering, UID: 24BET10098)
-- **Location:** Mohali, India
+- **University:** **Chandigarh University** (School of Engineering, Computer Science & Engineering)
+- **Location:** Mohali, India (Open to Relocate Across India)
 - **Email:** [nikk9462@gmail.com](mailto:nikk9462@gmail.com)
 - **Phone:** +91 9373271891
-- **Availability:** Immediate Joiner (0 Days) | Open to Relocate across India
+- **Availability:** Ready for Full-Time Software Engineer Roles
 
 ---
 
@@ -26,10 +26,10 @@ Welcome to my software engineering portfolio, redesigned with a high-performance
 
 | Metric | Focus Area | Description |
 | :--- | :--- | :--- |
-| **Pinlo Internship** | Software Engineer Intern | Business Management Dashboard & REST APIs (Node.js, Express, MongoDB) in Bengaluru |
-| **CampusFlow** | Full-Stack Capstone | Student Management System (React, Vite, Node, Express, PostgreSQL) |
-| **C++ & Algorithms** | Systems & DAA | Shortest path graph algorithms (Dijkstra, Bellman-Ford) & complexity analysis |
-| **4-Week Fieldwork** | Social Internship | Khujgaon Village & Shri Ganesh NGO: Ayushman Bharat & Digital Inclusion (★★★★★) |
+| **Pinlo Internship** | Software Engineer Intern | Business Management Dashboard & REST APIs (Node.js, Express, MongoDB) in Bengaluru & Vaniyambadi |
+| **Khujgaon Internship** | Social Development Intern | Shri Ganesh NGO & Gram Panchayat Khujgaon: Ayushman Bharat & Digital Inclusion under Chandigarh University guidelines |
+| **CampusFlow** | Full-Stack Capstone | Student Management System (React, Vite, Node.js, Express, PostgreSQL) |
+| **C++ & Algorithms** | Systems & DAA | Shortest path graph algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall) & complexity analysis |
 | **31+ Certifications** | Industry Training | LinkedIn Learning certified in Agile, Scrum, Design Thinking & Prototyping |
 
 ---
@@ -44,34 +44,55 @@ Welcome to my software engineering portfolio, redesigned with a high-performance
 
 ---
 
-## 📂 Featured Projects & Internships
+## 💼 Both Verified Internships
 
 ### 1. 💼 Pinlo: Business Management Dashboard & REST APIs (Software Engineer Internship)
-* **Organization:** Pinlo (Bengaluru)
-* **Stack:** Node.js, Express.js, MongoDB, REST APIs, GitHub
-* **Features:** Engineered the backend REST API communication layer and administrative dashboard. Implemented modular routes, business controllers, input validation, and MongoDB collections for business listings, customer requests, and reviews.
+* **Organization:** Pinlo (Bengaluru & Vaniyambadi)
+* **Duration:** June 2026
+* **Stack:** Node.js, Express.js, MongoDB (Mongoose), REST APIs, GitHub
+* **Key Deliverables:** 
+  - Engineered the backend REST API communication layer and administrative dashboard.
+  - Implemented modular routes, business controllers, input validation, and MongoDB collections for business listings, customer requests, and reviews.
+  - Developed real-time lead tracking (`New` -> `In Progress` -> `Completed`) and review rating moderation pipelines.
+  - Built 11 automated integration tests achieving a 100% pass rate with sub-15ms response latency.
+  - Evaluated and approved by Chandigarh University Department of Computer Science & Engineering.
 
-### 2. 🎓 CampusFlow: Student Management System (Capstone Project)
+### 2. 🤝 Khujgaon: Social & Community Development Internship
+* **Organization:** Shri Ganesh Foundation & Gram Panchayat Khujgaon (Sangli, Maharashtra)
+* **Duration:** 02 June 2025 – 27 July 2025 (4-Week Intensive Fieldwork under Chandigarh University guidelines)
+* **Focus:** Grassroots Field Analytics, Rural Welfare Tech, Digital India Literacy
+* **Key Deliverables:**
+  - Conducted door-to-door surveys across 80+ rural households analyzing healthcare access and digital literacy.
+  - Spearheaded public health awareness drives for Ayushman Bharat (PM-JAY), assisting eligible families with documentation prerequisites.
+  - Supported women-led Self-Help Groups (SHGs) and observed participatory governance, rural social audits, and local livelihood models.
+  - Facilitated digital inclusion workshops for rural youth and homemakers.
+  - Authored a 21-page analytical field report evaluated and commended by department DSICC and Panchayat authorities.
+
+---
+
+## 📂 Featured Software Projects
+
+### 1. 🎓 CampusFlow: Student Management System (Capstone Project)
 * **Institution:** Chandigarh University
 * **Stack:** React, Vite, Node.js, Express.js, PostgreSQL, REST APIs
 * **Features:** Centralized student record lifecycle, multi-status attendance tracking (Present, Absent, Late), dynamic assessment grading with automated mark validation and percentage calculations.
 
-### 3. ⚡ C++ Graph & Algorithmic Optimization Suite
+### 2. ⚡ C++ Graph & Algorithmic Optimization Suite
 * **Coursework:** Design and Analysis of Algorithms (DAA, Chandigarh University)
 * **Stack:** C++ (Modern STL), Graph Theory, Tree Traversals
 * **Algorithms:** Shortest pathfinding (Dijkstra O(E log V), Bellman-Ford, Floyd-Warshall), Topological Sort, and algorithmic complexity benchmarking.
 
-### 4. 🚗 Smart Parking Management System
+### 3. 🚗 Smart Parking Management System
 * **Stack:** Java, Spring Boot, MySQL, REST APIs
 * **Features:** Dynamic slot allocation, real-time vehicle entry/exit tracking, automated duration parking fee calculations.
 
-### 5. 📚 Library Management System (LMS)
+### 4. 📚 Library Management System (LMS)
 * **Stack:** Python, MySQL
 * **Features:** Complete book inventory cataloging, member issue/return transactions, and sub-millisecond indexed SQL search.
 
-### 6. 🤝 4-Week Social & Digital Governance Internship
-* **Partner:** Khujgaon Gram Panchayat & Shri Ganesh NGO (Sangli, Maharashtra)
-* **Deliverables:** Facilitated Ayushman Bharat health card awareness and registrations, conducted digital literacy sessions for rural youth, and performed socio-economic community surveys. Certified with ★★★★★ rating.
+### 5. ☁️ Fog Computing Network Latency Simulation
+* **Stack:** Java, Edge Computing
+* **Features:** Demonstration of edge-node distributed data processing versus cloud-only architecture to minimize communication latency and bandwidth overhead.
 
 ---
 
