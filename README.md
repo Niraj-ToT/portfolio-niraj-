@@ -6,7 +6,14 @@
 
 > **🚀 Live Website Link:** **[https://niraj-tot.github.io/portfolio-niraj-/](https://niraj-tot.github.io/portfolio-niraj-/)**
 
-Welcome to my interactive technical portfolio and infographic profile! This web app showcases my software engineering background, hands-on automation projects, skill proficiency metrics, and academic milestones with live interactive visualizations.
+Welcome to my interactive technical portfolio and kinetic engineer profile! This web app showcases my software engineering background, hands-on automation projects, skill proficiency metrics, and academic milestones with live interactive visualizations.
+
+### 🌟 New Interactive Features:
+- ⚙️ **The Chrono-Cycle Tourbillon:** A luxury skeleton watch centerpiece featuring a rotating bicycle tyre and wheel tourbillon with realistic spoke lacing, rubber tread patterns, real-time clock synchronization, interactive drag-to-spin physics, and a 40% Cadence Sprint mode.
+- 💻 **NirajOS v2.4 Interactive Shell:** An interactive Linux terminal allowing recruiters to run commands (`skills`, `projects`, `metrics`, `contact`, and `sudo hire niraj` with confetti).
+- 🎛️ **Efficiency ROI Simulator:** A live interactive slider calculating manual vs. automated weekly server audit hours saved with Python.
+- 🌌 **Constellation Mesh & 3D Tilt:** Particle canvas and physics-based card tilt effects.
+- 🔊 **Procedural Audio FX:** Subtle mechanical ticking and ratchet sounds synthesized via the Web Audio API.
 
 ---
 
