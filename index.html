@@ -3,21 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niraj Patil | Kinetic Portfolio & Chrono-Cycle Tourbillon</title>
-    <meta name="description" content="Interactive Portfolio of Niraj Patil - Python Developer, Linux Enthusiast, Application Support Specialist. Featuring the Chrono-Cycle interactive watch, Linux terminal, and performance metrics.">
+    <title>Niraj Patil | Computer Science Engineer & Systems Developer</title>
+    <meta name="description" content="Portfolio of Niraj Patil - Python, C++, Linux & Full-Stack Developer (B.E. CSE, Chandigarh University). Featuring CampusFlow, Linux Log Analyzer, Chrono-Cycle Watch, and interactive project slide deck.">
     <meta name="author" content="Niraj Patil">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://niraj-tot.github.io/portfolio-niraj-/">
-    <meta property="og:title" content="Niraj Patil | Kinetic Portfolio & Chrono-Cycle Tourbillon">
-    <meta property="og:description" content="Python Developer, Linux Enthusiast & Application Support Specialist. Featuring the interactive Chrono-Cycle watch, real-time Linux terminal, and live telemetry.">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://niraj-tot.github.io/portfolio-niraj-/">
-    <meta property="twitter:title" content="Niraj Patil | Kinetic Portfolio & Chrono-Cycle Tourbillon">
-    <meta property="twitter:description" content="Python Developer, Linux Enthusiast & Application Support Specialist. Featuring the interactive Chrono-Cycle watch, real-time Linux terminal, and live telemetry.">
+    <meta property="og:title" content="Niraj Patil | Computer Science Engineer & Systems Developer">
+    <meta property="og:description" content="Python, C++, Linux & Full-Stack Developer. Explore interactive project slides, real-world internships, and the Chrono-Cycle kinetic engine.">
 
     <!-- Fonts & CDNs -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -31,13 +25,14 @@
                 extend: {
                     colors: {
                         cyber: {
-                            black: '#07090e',
-                            dark: '#0c1017',
-                            card: '#131924',
+                            black: '#06080d',
+                            dark: '#0a0e17',
+                            card: '#111726',
                             border: 'rgba(255, 255, 255, 0.08)',
                             primary: '#6366f1',
                             cyan: '#06b6d4',
                             emerald: '#10b981',
+                            amber: '#f59e0b',
                             accent: '#8b5cf6'
                         }
                     },
@@ -47,17 +42,23 @@
                     },
                     animation: {
                         'pulse-glow': 'pulseGlow 2.5s infinite',
-                        'spin-slow': 'spin 20s linear infinite',
-                        'float': 'floating 3s ease-in-out infinite'
+                        'spin-slow': 'spin 25s linear infinite',
+                        'float': 'floating 4s ease-in-out infinite',
+                        'gradient-x': 'gradientShift 8s ease alternate infinite'
                     },
                     keyframes: {
                         pulseGlow: {
-                            '0%, 100%': { opacity: '0.4', transform: 'scale(1)' },
-                            '50%': { opacity: '0.8', transform: 'scale(1.05)' }
+                            '0%, 100%': { opacity: '0.3', transform: 'scale(1)' },
+                            '50%': { opacity: '0.7', transform: 'scale(1.04)' }
                         },
                         floating: {
                             '0%, 100%': { transform: 'translateY(0px)' },
-                            '50%': { transform: 'translateY(-8px)' }
+                            '50%': { transform: 'translateY(-6px)' }
+                        },
+                        gradientShift: {
+                            '0%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                            '100%': { backgroundPosition: '0% 50%' }
                         }
                     }
                 }
@@ -71,52 +72,41 @@
         /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
+            height: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #07090e;
+            background: #06080d;
         }
         ::-webkit-scrollbar-thumb {
             background: #334155;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #6366f1;
+            background: #06b6d4;
         }
 
         /* Glassmorphism */
         .glass-panel {
-            background: rgba(19, 25, 36, 0.7);
+            background: rgba(17, 23, 38, 0.72);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        .glass-panel-light {
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(0, 0, 0, 0.08);
+        .glass-panel-hover {
+            transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
         }
-
-        .gradient-border {
-            position: relative;
-            background: linear-gradient(60deg, #6366f1, #06b6d4, #8b5cf6, #10b981);
-            background-size: 300% 300%;
-            animation: gradientShift 6s ease alternate infinite;
-        }
-
-        @keyframes gradientShift {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
+        .glass-panel-hover:hover {
+            border-color: rgba(6, 182, 212, 0.4);
+            box-shadow: 0 10px 30px -10px rgba(6, 182, 212, 0.25);
         }
 
         .neon-glow-indigo {
-            box-shadow: 0 0 35px -5px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 0 35px -5px rgba(99, 102, 241, 0.35);
         }
 
         .neon-glow-cyan {
-            box-shadow: 0 0 35px -5px rgba(6, 182, 212, 0.4);
+            box-shadow: 0 0 35px -5px rgba(6, 182, 212, 0.35);
         }
 
         /* 3D Tilt Card effect */
@@ -124,6 +114,12 @@
             transform-style: preserve-3d;
             perspective: 1000px;
             transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease;
+        }
+
+        /* Random slide tilt cards */
+        .slide-card {
+            transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease, opacity 0.35s ease;
+            transform-origin: center center;
         }
 
         /* Background Particle Canvas */
@@ -136,9 +132,18 @@
             pointer-events: none;
             z-index: 0;
         }
+
+        /* Custom horizontal hide scrollbar for clean carousel */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
     </style>
 </head>
-<body class="bg-[#07090e] text-slate-100 font-sans selection:bg-indigo-500 selection:text-white relative overflow-x-hidden min-h-screen">
+<body class="bg-[#06080d] text-slate-100 font-sans selection:bg-cyan-500 selection:text-black relative overflow-x-hidden min-h-screen">
 
     <!-- Interactive Background Particles -->
     <canvas id="bgCanvas"></canvas>
@@ -149,34 +154,32 @@
             
             <!-- Brand -->
             <a href="#hero" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center font-black text-white text-lg shadow-lg shadow-indigo-500/30 group-hover:rotate-12 transition-transform duration-300">
-                    NP
+                <div class="relative">
+                    <img src="assets/profile.jpg" alt="Niraj Patil" class="w-10 h-10 rounded-xl object-cover border border-cyan-400/40 shadow-md shadow-cyan-500/20 group-hover:scale-105 transition-transform">
+                    <span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 bg-emerald-500 border-2 border-[#06080d] rounded-full"></span>
                 </div>
                 <div>
                     <span class="font-bold tracking-tight text-white flex items-center gap-2">
                         NIRAJ PATIL
-                        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 animate-pulse">
-                            ● 24/7 Available
+                        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                            B.E. CSE
                         </span>
                     </span>
-                    <span class="block text-xs text-slate-400 font-mono -mt-0.5">Python & Linux Core</span>
+                    <span class="block text-xs text-slate-400 font-mono -mt-0.5">Python • C++ • Linux • Full-Stack</span>
                 </div>
             </a>
 
             <!-- Nav Links -->
-            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
                 <a href="#hero" class="hover:text-cyan-400 transition-colors">Overview</a>
-                <a href="#watch-section" class="hover:text-cyan-400 transition-colors flex items-center gap-1.5 text-indigo-400 font-semibold">
-                    <span class="relative flex h-2 w-2">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
-                    </span>
-                    Chrono-Cycle Watch
+                <a href="#slides-section" class="hover:text-cyan-400 transition-colors flex items-center gap-1.5 text-cyan-400 font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                    Projects &amp; Slides
                 </a>
-                <a href="#skills" class="hover:text-cyan-400 transition-colors">Competencies</a>
-                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects & Impact</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">C++ &amp; Tech Stack</a>
+                <a href="#internships" class="hover:text-cyan-400 transition-colors">Internship Fieldwork</a>
                 <a href="#terminal" class="hover:text-cyan-400 transition-colors">NirajOS CLI</a>
-                <a href="#education" class="hover:text-cyan-400 transition-colors">Education</a>
+                <a href="#education" class="hover:text-cyan-400 transition-colors">Education &amp; Certs</a>
             </nav>
 
             <!-- Action Controls -->
@@ -184,12 +187,12 @@
                 <!-- Sound Toggle -->
                 <button id="soundToggleBtn" title="Toggle Mechanical Audio FX" class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-cyan-400 border border-white/10 transition-colors text-xs flex items-center gap-1.5">
                     <span id="soundIcon">🔇</span>
-                    <span class="hidden sm:inline text-[11px] font-mono">Sound: OFF</span>
+                    <span class="hidden sm:inline text-[11px] font-mono">Sound</span>
                 </button>
 
-                <!-- Hire / Contact Button -->
-                <a href="#contact" class="px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 text-white font-semibold text-xs uppercase tracking-wider shadow-lg shadow-indigo-600/30 hover:shadow-cyan-500/40 transition-all flex items-center gap-2">
-                    <span>Contact / Hire</span>
+                <!-- Contact Button -->
+                <a href="#contact" class="px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 via-cyan-600 to-emerald-600 hover:opacity-95 text-white font-semibold text-xs uppercase tracking-wider shadow-lg shadow-cyan-600/25 transition-all flex items-center gap-2">
+                    <span>Connect / Hire</span>
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                 </a>
             </div>
@@ -199,58 +202,77 @@
     <main class="relative z-10 space-y-24 pb-28">
 
         <!-- ======================================================== -->
-        <!-- HERO SECTION                                             -->
+        <!-- HERO SECTION WITH INTEGRATED BACKGROUND CHRONO-WATCH     -->
         <!-- ======================================================== -->
-        <section id="hero" class="pt-16 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <section id="hero" class="relative pt-12 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
+            
+            <!-- Ambient Glow Behind Hero -->
+            <div class="absolute top-1/4 right-1/4 w-[450px] h-[450px] bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-10 left-10 w-[350px] h-[350px] bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 
-                <!-- Left Column (Bio & Pitch) -->
-                <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-mono">
-                        <span class="w-2 h-2 rounded-full bg-indigo-500 animate-ping"></span>
-                        High-Precision Automation &amp; Reliability Engineering
+                <!-- Left Column (Bio, Core Skills, Impact) -->
+                <div class="lg:col-span-7 space-y-6 z-10">
+                    
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-mono">
+                            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                            B.E. Computer Science &amp; Engineering • Chandigarh Univ
+                        </span>
+                        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                            Immediate Joiner (0 Days)
+                        </span>
                     </div>
 
                     <h1 class="text-4xl sm:text-6xl font-black tracking-tight text-white leading-tight">
-                        Turning System Chaos into <br>
-                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-cyan-400 to-emerald-400">
-                            Clockwork Precision.
+                        Precision Engineering from <br>
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-indigo-400 to-emerald-400">
+                            C++ &amp; Python to Full-Stack.
                         </span>
                     </h1>
 
-                    <p class="text-lg text-slate-300 font-light leading-relaxed max-w-2xl">
-                        I am <strong class="text-white font-semibold">Niraj Patil</strong>, a Python Developer and Linux Application Support Specialist. I engineer automated infrastructure workflows, parse high-velocity log streams, and maintain bulletproof 24/7 SLA uptime.
+                    <p class="text-base sm:text-lg text-slate-300 font-light leading-relaxed max-w-2xl">
+                        I am <strong class="text-white font-semibold">Niraj Patil</strong>, a Computer Science Engineer specializing in <span class="text-cyan-400 font-medium">C++ Algorithms</span>, <span class="text-indigo-400 font-medium">Python Automation</span>, and <span class="text-emerald-400 font-medium">Full-Stack Web Systems</span>. Experienced in streamlining infrastructure logs by 40%, building production student portals (CampusFlow), and delivering community digital solutions.
                     </p>
 
-                    <!-- Quick Metrics Chips -->
+                    <!-- Core Competency Chips -->
+                    <div class="flex flex-wrap gap-2 pt-1 font-mono text-xs">
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-cyan-300">C++ (STL / Graph Algorithms)</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-indigo-300">Python (Regex / Log Daemons)</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-emerald-300">React + Node + PostgreSQL</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-violet-300">Linux / Ubuntu Ops</span>
+                    </div>
+
+                    <!-- Quick Metrics Row -->
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
                         <div class="glass-panel p-3.5 rounded-xl border border-white/5 text-center">
                             <span class="text-2xl font-black text-cyan-400 block">40%</span>
-                            <span class="text-[11px] text-slate-400 font-medium uppercase tracking-wider">Audit Time Cut</span>
+                            <span class="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Log Audit Cut</span>
                         </div>
                         <div class="glass-panel p-3.5 rounded-xl border border-white/5 text-center">
-                            <span class="text-2xl font-black text-indigo-400 block">99.98%</span>
-                            <span class="text-[11px] text-slate-400 font-medium uppercase tracking-wider">SLA Adherence</span>
+                            <span class="text-2xl font-black text-indigo-400 block">CampusFlow</span>
+                            <span class="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Full-Stack Capstone</span>
                         </div>
                         <div class="glass-panel p-3.5 rounded-xl border border-white/5 text-center">
-                            <span class="text-2xl font-black text-emerald-400 block">24 / 7</span>
-                            <span class="text-[11px] text-slate-400 font-medium uppercase tracking-wider">Shift Ready</span>
+                            <span class="text-2xl font-black text-emerald-400 block">4 Weeks</span>
+                            <span class="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Social Fieldwork</span>
                         </div>
                         <div class="glass-panel p-3.5 rounded-xl border border-white/5 text-center">
-                            <span class="text-2xl font-black text-violet-400 block">PAN-IN</span>
-                            <span class="text-[11px] text-slate-400 font-medium uppercase tracking-wider">Relocation</span>
+                            <span class="text-2xl font-black text-amber-400 block">31+</span>
+                            <span class="text-[10px] text-slate-400 font-medium uppercase tracking-wider">LinkedIn Certs</span>
                         </div>
                     </div>
 
                     <!-- CTA Buttons -->
                     <div class="flex flex-wrap items-center gap-4 pt-4">
-                        <a href="#watch-section" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 text-white font-bold text-sm shadow-xl shadow-indigo-600/25 flex items-center gap-2 group transition-all">
-                            <span>Inspect Chrono-Cycle Watch</span>
-                            <span class="group-hover:translate-x-1 transition-transform">⚙️</span>
+                        <a href="#slides-section" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 via-indigo-600 to-emerald-600 hover:opacity-95 text-white font-bold text-sm shadow-xl shadow-cyan-500/20 flex items-center gap-2 group transition-all">
+                            <span>Explore Projects &amp; Slides</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
                         </a>
                         <a href="#terminal" class="px-6 py-3.5 rounded-xl glass-panel hover:bg-slate-800 text-slate-200 font-semibold text-sm border border-white/10 flex items-center gap-2 transition-all">
                             <span class="text-emerald-400 font-mono">$</span>
-                            <span>Open NirajOS CLI</span>
+                            <span>Launch NirajOS CLI</span>
                         </a>
                         <a href="mailto:nikk9462@gmail.com" class="p-3.5 rounded-xl glass-panel hover:bg-slate-800 text-slate-300 hover:text-white border border-white/10 transition-colors" title="Send Email">
                             ✉️
@@ -258,199 +280,352 @@
                     </div>
                 </div>
 
-                <!-- Right Column (Interactive Holographic Terminal Teaser / System Radar) -->
-                <div class="lg:col-span-5">
-                    <div class="glass-panel rounded-3xl p-6 border border-white/10 relative overflow-hidden shadow-2xl neon-glow-indigo tilt-card" id="heroCard">
-                        <div class="flex items-center justify-between border-b border-white/5 pb-4 mb-4">
-                            <div class="flex items-center gap-2">
-                                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
-                                <span class="w-3 h-3 rounded-full bg-amber-500"></span>
-                                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
-                                <span class="text-xs font-mono text-slate-400 ml-2">sys_telemetry.service - active</span>
-                            </div>
-                            <span class="text-[11px] font-mono text-cyan-400">Ubuntu 24.04 LTS</span>
-                        </div>
-
-                        <!-- Live Mini Telemetry -->
-                        <div class="space-y-4 font-mono text-xs">
-                            <div class="bg-black/50 p-3 rounded-xl border border-white/5">
-                                <div class="flex justify-between text-slate-400 mb-1">
-                                    <span>Python Engine (Daemon)</span>
-                                    <span class="text-emerald-400">RUNNING (PID 4092)</span>
-                                </div>
-                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
-                                    <div class="bg-emerald-400 h-full rounded-full w-4/5 animate-pulse"></div>
-                                </div>
-                            </div>
-
-                            <div class="bg-black/50 p-3 rounded-xl border border-white/5">
-                                <div class="flex justify-between text-slate-400 mb-1">
-                                    <span>Log Analyzer Regex Pipeline</span>
-                                    <span class="text-cyan-400">40% GAIN APPLIED</span>
-                                </div>
-                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
-                                    <div class="bg-cyan-400 h-full rounded-full w-full"></div>
-                                </div>
-                            </div>
-
-                            <div class="bg-black/50 p-3 rounded-xl border border-white/5">
-                                <div class="flex justify-between text-slate-400 mb-1">
-                                    <span>MySQL Query Latency</span>
-                                    <span class="text-indigo-400">&lt; 1.2ms (Indexed)</span>
-                                </div>
-                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
-                                    <div class="bg-indigo-400 h-full rounded-full w-11/12"></div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-5 p-4 rounded-2xl bg-gradient-to-r from-indigo-950/40 to-cyan-950/40 border border-indigo-500/20 flex items-center justify-between">
-                            <div>
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-indigo-400">Deployment Status</span>
-                                <p class="text-sm font-semibold text-white">Immediate Joiner (0 Days)</p>
-                            </div>
-                            <div class="text-right">
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-cyan-400">Current Base</span>
-                                <p class="text-sm font-semibold text-white">Mohali, India</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ======================================================== -->
-        <!-- THE CENTERPIECE: CHRONO-CYCLE TOURBILLON WATCH WIDGET    -->
-        <!-- ======================================================== -->
-        <section id="watch-section" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-mono">
-                    <span>⚡ EXCLUSIVE MECHANICAL WIDGET</span>
-                </div>
-                <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
-                    The <span class="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-indigo-400 to-violet-400">Chrono-Cycle</span> Tourbillon
-                </h2>
-                <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
-                    A custom-engineered kinetic timepiece synthesizing <strong>real-time clock synchronization</strong> with a <strong>spinning bicycle wheel tourbillon</strong>. Click and drag the tyre to feel rotational physics, or trigger the 40% Automation Sprint!
-                </p>
-            </div>
-
-            <!-- Main Watch Showcase Panel -->
-            <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-white/10 shadow-2xl relative overflow-hidden">
-                
-                <!-- Ambient Glow Effect behind Watch -->
-                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Right Column: INTEGRATED CHRONO-CYCLE TOURBILLON WATCH (NO SEPARATE EMPTY SECTION) -->
+                <div class="lg:col-span-5 relative flex flex-col items-center justify-center">
                     
-                    <!-- Left: Kinetic Telemetry & Controls -->
-                    <div class="lg:col-span-4 space-y-6 order-2 lg:order-1">
+                    <!-- Watch Wrapper with HUD Overlays -->
+                    <div class="relative w-full max-w-[400px] aspect-square flex items-center justify-center">
                         
-                        <!-- Watch Telemetry Readout Box -->
-                        <div class="bg-black/40 rounded-2xl p-5 border border-white/10 space-y-4 font-mono">
-                            <div class="flex items-center justify-between border-b border-white/10 pb-3">
-                                <span class="text-xs uppercase text-slate-400">CHRONO STATUS</span>
-                                <span id="chronoModeLabel" class="text-xs px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 font-bold">1X CLOCK SYNC</span>
-                            </div>
-
-                            <div class="grid grid-cols-2 gap-4 text-center">
-                                <div class="bg-slate-900/80 p-3 rounded-xl border border-white/5">
-                                    <span class="text-[10px] text-slate-500 uppercase block">CADENCE SPEED</span>
-                                    <span id="speedValue" class="text-xl font-black text-cyan-400">24.5</span>
-                                    <span class="text-[10px] text-slate-400 block">km / h</span>
-                                </div>
-                                <div class="bg-slate-900/80 p-3 rounded-xl border border-white/5">
-                                    <span class="text-[10px] text-slate-500 uppercase block">WHEEL RPM</span>
-                                    <span id="rpmValue" class="text-xl font-black text-indigo-400">62</span>
-                                    <span class="text-[10px] text-slate-400 block">rev / min</span>
-                                </div>
-                            </div>
-
-                            <div class="bg-slate-900/80 p-3 rounded-xl border border-white/5 text-center">
-                                <span class="text-[10px] text-slate-500 uppercase block">WALL CLOCK TIME (IST)</span>
-                                <span id="digitalTimeValue" class="text-xl font-black text-emerald-400 tracking-wider">12:00:00 AM</span>
-                            </div>
-                        </div>
-
-                        <!-- Interactive Action Controls -->
-                        <div class="space-y-3">
-                            <button id="turboSprintBtn" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-cyan-500/25 flex items-center justify-center gap-2 transition-all">
-                                <span>🚴 Trigger 40% Cadence Sprint</span>
-                            </button>
-
-                            <button id="syncClockBtn" class="w-full py-3 px-4 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-slate-200 font-semibold text-xs border border-white/10 flex items-center justify-center gap-2 transition-all">
-                                <span>⏱️ Lock to Real-Time Clock</span>
-                            </button>
-                        </div>
-
-                        <p class="text-xs text-slate-400 italic text-center">
-                            Tip: You can grab and <strong>drag the bicycle tyre</strong> with your cursor or finger to spin it manually!
-                        </p>
+                        <!-- Watch Canvas with Kinetic Bicycle Tyre (Self-Contained 60FPS) -->
+                        <canvas id="watchCanvas" class="w-full h-full cursor-grab active:cursor-grabbing rounded-full shadow-2xl relative z-10" width="800" height="800"></canvas>
+                        
+                        <!-- Ambient Concentric Orbit Rings -->
+                        <div class="absolute inset-0 rounded-full border border-cyan-500/20 pointer-events-none scale-105 animate-pulse-glow"></div>
+                        <div class="absolute inset-0 rounded-full border border-indigo-500/10 pointer-events-none scale-110"></div>
                     </div>
 
-                    <!-- Center: The Canvas Watch Device -->
-                    <div class="lg:col-span-5 flex flex-col items-center justify-center order-1 lg:order-2">
-                        <div class="relative w-full max-w-[420px] aspect-square flex items-center justify-center">
-                            
-                            <!-- The High-DPI Watch Canvas -->
-                            <canvas id="watchCanvas" class="w-full h-full cursor-grab active:cursor-grabbing rounded-full shadow-2xl relative z-10" width="800" height="800"></canvas>
-                            
-                            <!-- Outer Ambient Ring -->
-                            <div class="absolute inset-0 rounded-full border-2 border-cyan-500/20 pointer-events-none scale-105 animate-pulse-glow"></div>
+                    <!-- Interactive Kinetic Watch Mini-Control HUD -->
+                    <div class="mt-4 w-full max-w-[400px] glass-panel p-3.5 rounded-2xl border border-white/10 flex items-center justify-between font-mono text-xs z-10">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></span>
+                            <div>
+                                <span class="text-[10px] text-slate-400 block uppercase">Chrono-Cycle</span>
+                                <span id="speedValue" class="font-bold text-white">24.5 km/h</span> • <span id="rpmValue" class="text-cyan-400">62 RPM</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-2">
+                            <button id="turboSprintBtn" class="px-2.5 py-1.5 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/30 text-[11px] font-bold transition-all" title="Sprint Acceleration">
+                                🚴 Sprint
+                            </button>
+                            <button id="syncClockBtn" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-[11px] border border-white/10 transition-all" title="Sync Real Time">
+                                ⏱️ Sync
+                            </button>
                         </div>
                     </div>
 
-                    <!-- Right: Philosophical Metaphor & Specs -->
-                    <div class="lg:col-span-3 space-y-5 order-3">
-                        <div class="p-5 rounded-2xl bg-slate-900/60 border border-white/10 space-y-3">
-                            <div class="flex items-center gap-2 text-cyan-400 font-bold text-xs font-mono">
-                                <span>⚙️ THE METAPHOR</span>
-                            </div>
-                            <h3 class="text-lg font-bold text-white leading-snug">Time & Perpetual Motion</h3>
-                            <p class="text-xs text-slate-300 leading-relaxed">
-                                The watch dial represents <strong>24/7 uptime &amp; strict SLA monitoring</strong>. The bicycle wheel tourbillon represents <strong>frictionless automation</strong>—continuous forward momentum that saves 40% of manual effort.
-                            </p>
-                        </div>
-
-                        <div class="p-5 rounded-2xl bg-slate-900/60 border border-white/10 space-y-3 font-mono text-xs">
-                            <span class="text-indigo-400 font-bold block uppercase">Engineering Specs</span>
-                            <ul class="space-y-2 text-slate-300">
-                                <li class="flex items-center justify-between">
-                                    <span class="text-slate-500">Tire Tread:</span>
-                                    <span>All-Terrain Grooved</span>
-                                </li>
-                                <li class="flex items-center justify-between">
-                                    <span class="text-slate-500">Spoke Array:</span>
-                                    <span>24-Spoke Radial Alloy</span>
-                                </li>
-                                <li class="flex items-center justify-between">
-                                    <span class="text-slate-500">Rotor Brake:</span>
-                                    <span>Ventilated Disc</span>
-                                </li>
-                                <li class="flex items-center justify-between">
-                                    <span class="text-slate-500">Escapement:</span>
-                                    <span>60 FPS RequestAnimation</span>
-                                </li>
-                            </ul>
-                        </div>
+                    <div class="text-[11px] text-slate-500 font-mono mt-1 text-center">
+                        <span id="digitalTimeValue" class="text-slate-400 font-semibold">12:00:00 AM</span> • Drag tyre above to manually spin with inertia
                     </div>
 
                 </div>
+
             </div>
         </section>
 
         <!-- ======================================================== -->
-        <!-- CORE SKILLS & TECHNICAL COMPETENCIES                     -->
+        <!-- INTERACTIVE KINETIC SLIDE DECK: PROJECTS & INTERNSHIPS   -->
         <!-- ======================================================== -->
-        <section id="skills" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24 space-y-10">
+        <section id="slides-section" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-8">
+            
+            <!-- Section Header & Filter Controls -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-6">
+                <div class="space-y-2">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-mono">
+                        <span>⚡ RANDOMIZED KINETIC SLIDE DECK</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">
+                        Featured Projects &amp; Field Internships
+                    </h2>
+                    <p class="text-slate-400 text-sm max-w-2xl">
+                        Swipe or use the arrows to slide through verified engineering builds and grassroots social initiatives. Each card dynamically adopts a kinetic tilt as you scroll and slide!
+                    </p>
+                </div>
+
+                <!-- Slide Navigation & Randomizer Buttons -->
+                <div class="flex items-center gap-3">
+                    <button id="randomizeEffectBtn" class="px-3.5 py-2 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-cyan-400 border border-cyan-500/30 text-xs font-mono font-bold flex items-center gap-1.5 transition-all">
+                        <span>🎲 Randomize Tilt</span>
+                    </button>
+                    <button id="prevSlideBtn" class="p-2.5 rounded-xl glass-panel hover:bg-slate-800 text-white border border-white/10 transition-all hover:scale-105" title="Previous Slide">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                    </button>
+                    <button id="nextSlideBtn" class="p-2.5 rounded-xl glass-panel hover:bg-slate-800 text-white border border-white/10 transition-all hover:scale-105" title="Next Slide">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap gap-2 text-xs font-mono" id="slideFilterBar">
+                <button class="slide-filter-btn active px-3.5 py-1.5 rounded-lg bg-cyan-600 text-white font-semibold" data-filter="all">All Works (6)</button>
+                <button class="slide-filter-btn px-3.5 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800" data-filter="flagship">Flagship Software</button>
+                <button class="slide-filter-btn px-3.5 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800" data-filter="internship">Internships &amp; Social</button>
+                <button class="slide-filter-btn px-3.5 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800" data-filter="cpp">C++ &amp; Systems</button>
+            </div>
+
+            <!-- SLIDE CAROUSEL CONTAINER (Horizontal Scroll & Slide Deck with Random Angle Transform) -->
+            <div id="slideTrack" class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory py-6 px-1">
+                
+                <!-- 1. CampusFlow Student Management System (Full-Stack Capstone) -->
+                <div class="slide-card flex-shrink-0 w-full sm:w-[500px] md:w-[560px] snap-center glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden" data-type="flagship">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">🎓</span>
+                            <div>
+                                <span class="text-[10px] font-mono uppercase text-cyan-400 font-bold block">CAPSTONE PROJECT</span>
+                                <h3 class="text-xl font-extrabold text-white">CampusFlow: Student Management System</h3>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-cyan-500/10 text-cyan-300 border border-cyan-500/30">React • Node • PostgreSQL</span>
+                    </div>
+
+                    <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                        A full-stack academic administration portal engineered with <strong>React, Vite, Express.js, and PostgreSQL</strong>. Centralizes complete student record lifecycles, attendance tracking (Present, Absent, Late), and a modular grading system with automated percentage calculation.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 mb-5 font-mono text-xs">
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Attendance Engine</span>
+                            <span class="text-cyan-400 font-bold">Multi-Status Real-Time</span>
+                        </div>
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Database Architecture</span>
+                            <span class="text-indigo-400 font-bold">Relational PostgreSQL</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5 text-xs font-mono">
+                        <span class="text-slate-400">UID: 24BET10098 • CSE</span>
+                        <span class="text-emerald-400 font-semibold">REST API Validated</span>
+                    </div>
+                </div>
+
+                <!-- 2. 4-Week Social Internship (Khujgaon Village & Shri Ganesh NGO) -->
+                <div class="slide-card flex-shrink-0 w-full sm:w-[500px] md:w-[560px] snap-center glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden" data-type="internship">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">🤝</span>
+                            <div>
+                                <span class="text-[10px] font-mono uppercase text-emerald-400 font-bold block">FIELDWORK INTERNSHIP</span>
+                                <h3 class="text-xl font-extrabold text-white">Rural Digital Governance &amp; Social Welfare</h3>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">4 Weeks • Sangli</span>
+                    </div>
+
+                    <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                        Conducted an intensive 4-week field internship in Khujgaon (Sangli, Maharashtra) in collaboration with <strong>Shri Ganesh NGO &amp; Gram Panchayat</strong>. Facilitated Ayushman Bharat health card registrations, held digital literacy workshops for rural youth, and surveyed village infrastructure.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 mb-5 font-mono text-xs">
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Healthcare Drive</span>
+                            <span class="text-emerald-400 font-bold">Ayushman Bharat Cards</span>
+                        </div>
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Community Focus</span>
+                            <span class="text-cyan-400 font-bold">Digital Inclusion &amp; Surveys</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5 text-xs font-mono">
+                        <span class="text-slate-400">Dept: B.E. Computer Science</span>
+                        <span class="text-cyan-400 font-semibold">Certified by Gram Panchayat</span>
+                    </div>
+                </div>
+
+                <!-- 3. The Linux Log Analyzer & Anomaly Detector -->
+                <div class="slide-card flex-shrink-0 w-full sm:w-[500px] md:w-[560px] snap-center glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden" data-type="flagship">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">🔍</span>
+                            <div>
+                                <span class="text-[10px] font-mono uppercase text-cyan-400 font-bold block">AUTOMATION PIPELINE</span>
+                                <h3 class="text-xl font-extrabold text-white">The Linux Log Analyzer &amp; Anomaly Detector</h3>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-indigo-500/10 text-indigo-300 border border-indigo-500/30">Python • Bash • Ubuntu</span>
+                    </div>
+
+                    <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                        Replaced manual server audit routines with an autonomous real-time pattern-matching daemon. Inspects high-velocity auth and kernel logs, flags security anomalies via optimized Regex, and cuts weekly manual audit effort from 10 hours to 6 hours (**40% efficiency boost**).
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 mb-5 font-mono text-xs">
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Effort Reduction</span>
+                            <span class="text-cyan-400 font-bold">40% Less Audit Time</span>
+                        </div>
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Pipeline Engine</span>
+                            <span class="text-emerald-400 font-bold">Sub-Second Regex Matching</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5 text-xs font-mono">
+                        <span class="text-slate-400">ROI: 208+ Hours Saved/Year</span>
+                        <span class="text-indigo-400 font-semibold">Proactive Alerting</span>
+                    </div>
+                </div>
+
+                <!-- 4. C++ DSA & Graph Pathfinding Suite -->
+                <div class="slide-card flex-shrink-0 w-full sm:w-[500px] md:w-[560px] snap-center glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden" data-type="cpp">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">⚡</span>
+                            <div>
+                                <span class="text-[10px] font-mono uppercase text-cyan-400 font-bold block">CORE ALGORITHMS</span>
+                                <h3 class="text-xl font-extrabold text-white">C++ Graph &amp; DSA Optimization Suite</h3>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-cyan-500/10 text-cyan-300 border border-cyan-500/30">C++ • STL • Graphs</span>
+                    </div>
+
+                    <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                        High-performance algorithmic implementations in <strong>C++ (STL)</strong> focusing on weighted graphs, shortest paths (Dijkstra, Bellman-Ford, Floyd-Warshall), Sollin's algorithm, Topological Sort, and time/space complexity analysis (P vs NP classifications).
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 mb-5 font-mono text-xs">
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Graph Traversal</span>
+                            <span class="text-cyan-400 font-bold">Dijkstra / Bellman-Ford</span>
+                        </div>
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Language Runtime</span>
+                            <span class="text-indigo-400 font-bold">C++ 17 / 20 Modern STL</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5 text-xs font-mono">
+                        <span class="text-slate-400">Complexity: O(E log V)</span>
+                        <span class="text-emerald-400 font-semibold">DAA Rigor</span>
+                    </div>
+                </div>
+
+                <!-- 5. Smart Parking Management System -->
+                <div class="slide-card flex-shrink-0 w-full sm:w-[500px] md:w-[560px] snap-center glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden" data-type="flagship">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">🚗</span>
+                            <div>
+                                <span class="text-[10px] font-mono uppercase text-amber-400 font-bold block">SYSTEM ENGINEERING</span>
+                                <h3 class="text-xl font-extrabold text-white">Smart Parking Management System</h3>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-amber-500/10 text-amber-300 border border-amber-500/30">Java • Spring • MySQL</span>
+                    </div>
+
+                    <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                        Automated multi-level parking allocation engine in <strong>Java and MySQL</strong>. Manages real-time vehicle entry/exit telemetry, dynamic slot reservation, automated duration billing calculation, and administrative analytics dashboards.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 mb-5 font-mono text-xs">
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Slot Optimization</span>
+                            <span class="text-amber-400 font-bold">Dynamic Allocation</span>
+                        </div>
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Backend Stack</span>
+                            <span class="text-cyan-400 font-bold">Modern Java / Maven</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5 text-xs font-mono">
+                        <span class="text-slate-400">Database: Indexed Relational</span>
+                        <span class="text-cyan-400 font-semibold">Real-Time Sensor Model</span>
+                    </div>
+                </div>
+
+                <!-- 6. Library Management System (Python & MySQL) -->
+                <div class="slide-card flex-shrink-0 w-full sm:w-[500px] md:w-[560px] snap-center glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden" data-type="flagship">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">📚</span>
+                            <div>
+                                <span class="text-[10px] font-mono uppercase text-violet-400 font-bold block">DATABASE SYSTEM</span>
+                                <h3 class="text-xl font-extrabold text-white">Library Management System (LMS)</h3>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-violet-500/10 text-violet-300 border border-violet-500/30">Python • MySQL</span>
+                    </div>
+
+                    <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                        Developed a structured inventory and book transaction manager utilizing <strong>Python and MySQL</strong>. Implemented automated book issue/return tracking, overdue fine calculation, and indexed SQL queries for instant member search.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 mb-5 font-mono text-xs">
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Query Speed</span>
+                            <span class="text-violet-400 font-bold">Sub-Millisecond Search</span>
+                        </div>
+                        <div class="bg-black/50 p-3 rounded-xl border border-white/5">
+                            <span class="text-slate-500 text-[10px] block uppercase">Data Integrity</span>
+                            <span class="text-cyan-400 font-bold">ACID Transaction Logs</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5 text-xs font-mono">
+                        <span class="text-slate-400">Award: Coding Competition High School</span>
+                        <span class="text-emerald-400 font-semibold">Complete CRUD</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Slide Dots Indicator -->
+            <div class="flex justify-center items-center gap-2 pt-2" id="slideDots"></div>
+
+            <!-- Integrated Interactive ROI Simulator (From Flagship Project) -->
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl border border-white/10 mt-6 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
+                    <div>
+                        <h4 class="text-lg font-bold text-white flex items-center gap-2">
+                            <span>🎛️ Live Server Audit ROI Calculator (Log Analyzer)</span>
+                        </h4>
+                        <p class="text-xs text-slate-400 font-mono">Calculate real-world weekly and annual engineering hours saved with Niraj's automation</p>
+                    </div>
+                    <span id="sliderValueLabel" class="text-cyan-400 font-mono font-bold text-sm bg-cyan-500/10 px-3 py-1.5 rounded-lg border border-cyan-500/20">
+                        10 Hours / Week
+                    </span>
+                </div>
+
+                <div class="space-y-2">
+                    <input id="auditSlider" type="range" min="5" max="30" value="10" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-cyan-400">
+                    <div class="flex justify-between text-[11px] text-slate-500 font-mono">
+                        <span>5 hrs (Small Stack)</span>
+                        <span>15 hrs (Mid-tier Production)</span>
+                        <span>30 hrs (Enterprise Multi-Cluster)</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 font-mono text-xs">
+                    <div class="p-3.5 rounded-xl bg-black/50 border border-white/5 text-center">
+                        <span class="text-slate-400 text-[10px] block uppercase">Manual Triage</span>
+                        <span id="manualTimeCalc" class="text-base font-bold text-slate-200">10.0 hrs / week</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-black/50 border border-white/5 text-center">
+                        <span class="text-cyan-400 text-[10px] block uppercase">With Python Automation</span>
+                        <span id="automatedTimeCalc" class="text-base font-bold text-cyan-400">6.0 hrs / week</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-gradient-to-r from-emerald-950/60 to-cyan-950/60 border border-emerald-500/30 text-center">
+                        <span class="text-emerald-300 text-[10px] block uppercase">Annual Hours Saved</span>
+                        <span id="annualSavedCalc" class="text-base font-black text-emerald-400">+208 hrs / year</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- TECHNICAL DOMAIN: C++, PYTHON, LINUX & RADAR ARCHITECTURE -->
+        <!-- ======================================================== -->
+        <section id="skills" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             <div class="text-center max-w-2xl mx-auto space-y-3">
-                <span class="text-xs font-mono text-indigo-400 uppercase tracking-wider font-semibold">Technical Architecture</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Competencies &amp; Stack Weight</h2>
+                <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider font-semibold">Core Engineering</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">C++, Python &amp; Systems Stack</h2>
                 <p class="text-slate-400 text-sm">
-                    A balanced synergy between software development and deep Linux system operations.
+                    Bridging foundational algorithmic programming (C++) with production automation (Python/Bash) and scalable web persistence (PostgreSQL/MySQL).
                 </p>
             </div>
 
@@ -461,15 +636,15 @@
                 <div class="glass-panel p-6 sm:p-8 rounded-3xl border border-white/10 shadow-xl tilt-card">
                     <div class="flex items-center justify-between mb-6">
                         <h3 class="text-lg font-bold text-white flex items-center gap-2">
-                            <span>🍩 Technology Stack Weight</span>
+                            <span>🍩 Technical Weight Breakdown</span>
                         </h3>
-                        <span class="text-xs font-mono text-indigo-400 bg-indigo-500/10 px-2 py-1 rounded">Automation Heavy</span>
+                        <span class="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-full border border-cyan-500/20">Systems &amp; Automation</span>
                     </div>
                     <div class="h-64 sm:h-72 relative">
                         <canvas id="techWeightChart"></canvas>
                     </div>
                     <p class="mt-4 text-xs text-slate-400 text-center font-mono">
-                        Heavy focus on Python (35%), SQL Databases (25%), and Linux OS (20%) for robust production tooling.
+                        Python (30%) • C++ &amp; Algorithms (25%) • Linux &amp; Ops (20%) • Databases (15%) • Web &amp; React (10%)
                     </p>
                 </div>
 
@@ -479,265 +654,196 @@
                         <h3 class="text-lg font-bold text-white flex items-center gap-2">
                             <span>🎯 Core Competency Radar</span>
                         </h3>
-                        <span class="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-2 py-1 rounded">Cross-Domain Depth</span>
+                        <span class="text-xs font-mono text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full border border-indigo-500/20">Cross-Domain Depth</span>
                     </div>
                     <div class="h-64 sm:h-72 relative">
                         <canvas id="competencyRadar"></canvas>
                     </div>
                     <p class="mt-4 text-xs text-slate-400 text-center font-mono">
-                        Evaluated across Programming, Linux Server Ops, Incident Logging, and Data Structures.
+                        Evaluated across C++ &amp; Data Structures, Python Automation, Linux Server Ops, and Database Optimization.
                     </p>
                 </div>
             </div>
 
-            <!-- Skill Badges Grid with Interactive Filter -->
-            <div class="glass-panel p-8 rounded-3xl border border-white/10 space-y-6">
+            <!-- Detailed Competency Badges with Filter -->
+            <div class="glass-panel p-7 sm:p-9 rounded-3xl border border-white/10 space-y-6">
                 <div class="flex flex-wrap items-center justify-between gap-4">
-                    <h3 class="text-xl font-bold text-white">Hands-on Tooling Arsenal</h3>
-                    <div class="flex gap-2 text-xs font-mono" id="skillFilterTabs">
-                        <button class="skill-tab active px-3 py-1.5 rounded-lg bg-indigo-600 text-white font-semibold" data-filter="all">All</button>
-                        <button class="skill-tab px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700" data-filter="dev">Development</button>
-                        <button class="skill-tab px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700" data-filter="ops">Linux &amp; Ops</button>
-                        <button class="skill-tab px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700" data-filter="db">Databases</button>
+                    <h3 class="text-xl font-bold text-white">Full Technical Arsenal</h3>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono" id="skillTabGroup">
+                        <button class="skill-tab active px-3 py-1.5 rounded-lg bg-cyan-600 text-white font-semibold" data-category="all">All Skills</button>
+                        <button class="skill-tab px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800" data-category="cpp">C++ &amp; Algorithms</button>
+                        <button class="skill-tab px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800" data-category="python">Python &amp; Scripts</button>
+                        <button class="skill-tab px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800" data-category="linux">Linux &amp; Infra</button>
+                        <button class="skill-tab px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800" data-category="web">Web &amp; DB</button>
                     </div>
                 </div>
 
-                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4" id="skillsGrid">
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4" id="skillsGrid">
+                    
+                    <!-- C++ Skill -->
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-cyan-500/50 transition-all" data-cat="cpp">
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-black text-cyan-400 font-mono">C++</span>
+                            <span class="text-[10px] font-mono text-cyan-400">88% Depth</span>
+                        </div>
+                        <h4 class="font-bold text-white text-sm">C++ &amp; STL</h4>
+                        <p class="text-xs text-slate-400">Pointers, Memory, OOP, Vectors, Maps, Graph Implementations</p>
+                    </div>
+
+                    <!-- DSA -->
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-cyan-500/50 transition-all" data-cat="cpp">
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl">⚡</span>
+                            <span class="text-[10px] font-mono text-cyan-400">85% Depth</span>
+                        </div>
+                        <h4 class="font-bold text-white text-sm">Data Structures</h4>
+                        <p class="text-xs text-slate-400">BFS/DFS, Dijkstra, Bellman-Ford, Floyd-Warshall, Dynamic Programming</p>
+                    </div>
+
                     <!-- Python -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-indigo-500/50 transition-all" data-category="dev">
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-indigo-500/50 transition-all" data-cat="python">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🐍</span>
-                            <span class="text-[10px] font-mono text-emerald-400">90% Depth</span>
+                            <span class="text-[10px] font-mono text-indigo-400">92% Depth</span>
                         </div>
                         <h4 class="font-bold text-white text-sm">Python 3</h4>
-                        <p class="text-xs text-slate-400">Automation, Regex Parsing, Scripting, REST APIs</p>
+                        <p class="text-xs text-slate-400">Regex Engines, Automation Daemons, Stream Processing, REST APIs</p>
                     </div>
 
                     <!-- Linux -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-cyan-500/50 transition-all" data-category="ops">
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-emerald-500/50 transition-all" data-cat="linux">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🐧</span>
-                            <span class="text-[10px] font-mono text-cyan-400">90% Depth</span>
+                            <span class="text-[10px] font-mono text-emerald-400">90% Depth</span>
                         </div>
                         <h4 class="font-bold text-white text-sm">Linux / Ubuntu</h4>
-                        <p class="text-xs text-slate-400">Log Streams, Cron, Bash, Permissions, Daemons</p>
+                        <p class="text-xs text-slate-400">Bash Scripts, Cron Automation, Systemd Services, Log Rotation, SSH</p>
+                    </div>
+
+                    <!-- PostgreSQL -->
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-cyan-500/50 transition-all" data-cat="web">
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl">🐘</span>
+                            <span class="text-[10px] font-mono text-cyan-400">86% Depth</span>
+                        </div>
+                        <h4 class="font-bold text-white text-sm">PostgreSQL</h4>
+                        <p class="text-xs text-slate-400">Relational Schemas, Constraints, Foreign Keys, Query Indexing</p>
                     </div>
 
                     <!-- MySQL -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-indigo-500/50 transition-all" data-category="db">
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-indigo-500/50 transition-all" data-cat="web">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🗄️</span>
-                            <span class="text-[10px] font-mono text-indigo-400">85% Depth</span>
+                            <span class="text-[10px] font-mono text-indigo-400">88% Depth</span>
                         </div>
-                        <h4 class="font-bold text-white text-sm">MySQL / SQL</h4>
-                        <p class="text-xs text-slate-400">Indexing, Schema Optimization, Complex Queries</p>
+                        <h4 class="font-bold text-white text-sm">MySQL</h4>
+                        <p class="text-xs text-slate-400">Transactions, Query Optimization, Joins, SLA Tracking Store</p>
                     </div>
 
-                    <!-- Bash / Shell -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-cyan-500/50 transition-all" data-category="ops">
+                    <!-- React & Vite -->
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-cyan-500/50 transition-all" data-cat="web">
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl">⚡</span>
-                            <span class="text-[10px] font-mono text-cyan-400">88% Depth</span>
+                            <span class="text-2xl">⚛️</span>
+                            <span class="text-[10px] font-mono text-cyan-400">82% Depth</span>
                         </div>
-                        <h4 class="font-bold text-white text-sm">Shell Scripting</h4>
-                        <p class="text-xs text-slate-400">Automated Pipelines, System Health Checkers</p>
+                        <h4 class="font-bold text-white text-sm">React &amp; Vite</h4>
+                        <p class="text-xs text-slate-400">Component State, Hooks, SPA Routing, Tailwind UI, CampusFlow Portal</p>
                     </div>
 
-                    <!-- SLA Support -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-violet-500/50 transition-all" data-category="ops">
+                    <!-- Node.js & Express -->
+                    <div class="skill-item p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-emerald-500/50 transition-all" data-cat="web">
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl">🛡️</span>
-                            <span class="text-[10px] font-mono text-violet-400">85% Depth</span>
+                            <span class="text-2xl">🟢</span>
+                            <span class="text-[10px] font-mono text-emerald-400">84% Depth</span>
                         </div>
-                        <h4 class="font-bold text-white text-sm">SLA Incident Mgt</h4>
-                        <p class="text-xs text-slate-400">Root-Cause Analysis, Ticket Triage, Escalation</p>
+                        <h4 class="font-bold text-white text-sm">Node.js &amp; Express</h4>
+                        <p class="text-xs text-slate-400">RESTful Endpoints, Middleware, Error Handlers, Activity Loggers</p>
                     </div>
 
-                    <!-- Java -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-indigo-500/50 transition-all" data-category="dev">
-                        <div class="flex items-center justify-between">
-                            <span class="text-2xl">☕</span>
-                            <span class="text-[10px] font-mono text-indigo-400">75% Depth</span>
-                        </div>
-                        <h4 class="font-bold text-white text-sm">Java</h4>
-                        <p class="text-xs text-slate-400">Object-Oriented Concepts, Fog Simulation</p>
-                    </div>
-
-                    <!-- Git / GitHub -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-cyan-500/50 transition-all" data-category="dev">
-                        <div class="flex items-center justify-between">
-                            <span class="text-2xl">🐙</span>
-                            <span class="text-[10px] font-mono text-cyan-400">85% Depth</span>
-                        </div>
-                        <h4 class="font-bold text-white text-sm">Git &amp; CI/CD</h4>
-                        <p class="text-xs text-slate-400">Version Control, Branching, GitHub Actions</p>
-                    </div>
-
-                    <!-- Web Tech -->
-                    <div class="skill-card p-4 rounded-2xl bg-black/40 border border-white/5 space-y-2 hover:border-emerald-500/50 transition-all" data-category="dev">
-                        <div class="flex items-center justify-between">
-                            <span class="text-2xl">🌐</span>
-                            <span class="text-[10px] font-mono text-emerald-400">80% Depth</span>
-                        </div>
-                        <h4 class="font-bold text-white text-sm">Web / Full Stack</h4>
-                        <p class="text-xs text-slate-400">HTML5, Tailwind CSS, JavaScript, Internshala AI</p>
-                    </div>
                 </div>
             </div>
         </section>
 
         <!-- ======================================================== -->
-        <!-- FEATURED PROJECTS & INTERACTIVE EFFICIENCY SIMULATOR     -->
+        <!-- INTERNSHIP FIELDWORK & SOCIAL IMPACT                    -->
         <!-- ======================================================== -->
-        <section id="projects" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24 space-y-12">
+        <section id="internships" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
-            <div class="text-center max-w-2xl mx-auto space-y-3">
-                <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider font-semibold">Real-World Engineering</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Featured Projects &amp; Quantitative Impact</h2>
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-mono text-emerald-400 uppercase tracking-wider font-semibold">Real-World Experience</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Social Internship &amp; Digital Governance</h2>
                 <p class="text-slate-400 text-sm">
-                    Demonstrating real-world efficiency gains, incident automation, and distributed computing.
+                    Bridging technical skills with community impact in Khujgaon (Sangli District, Maharashtra) under Chandigarh University &amp; Shri Ganesh NGO.
                 </p>
             </div>
 
-            <!-- Flagship Project: The Log Analyzer (With Interactive Slider Simulator) -->
-            <div class="gradient-border p-1 rounded-3xl shadow-2xl">
-                <div class="bg-[#0c1017] p-8 sm:p-12 rounded-[22px] space-y-8">
-                    
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                        <div class="lg:col-span-7 space-y-5">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 text-xs font-mono">
-                                <span>FLAGSHIP AUTOMATION PIPELINE</span>
-                            </div>
-
-                            <h3 class="text-2xl sm:text-4xl font-extrabold text-white">
-                                The Linux Log Analyzer &amp; Anomaly Detector
-                            </h3>
-
-                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                                Transitioned infrastructure monitoring from reactive manual log parsing to an autonomous proactive detection engine. Powered by <strong>Python, Regex, and Bash</strong>, this pipeline streams server log events, flags critical auth &amp; kernel anomalies in real time, and sends automated summaries.
-                            </p>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                                <div class="bg-black/50 p-4 rounded-xl border border-white/5 space-y-1">
-                                    <span class="text-xs font-mono text-slate-400 uppercase">Impact Metric</span>
-                                    <p class="text-2xl font-black text-emerald-400">40% Time Saved</p>
-                                    <p class="text-xs text-slate-400">Weekly manual audit reduced from 10 hrs to 6 hrs.</p>
-                                </div>
-                                <div class="bg-black/50 p-4 rounded-xl border border-white/5 space-y-1">
-                                    <span class="text-xs font-mono text-slate-400 uppercase">Detection Speed</span>
-                                    <p class="text-2xl font-black text-cyan-400">Real-Time</p>
-                                    <p class="text-xs text-slate-400">Sub-second regex pattern matching on live streams.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Right: Interactive Efficiency Simulator Widget -->
-                        <div class="lg:col-span-5 bg-black/60 p-6 rounded-2xl border border-white/10 space-y-5">
-                            <div class="flex justify-between items-center border-b border-white/10 pb-3">
-                                <h4 class="font-bold text-white text-sm flex items-center gap-2">
-                                    <span>🎛️ Live ROI &amp; Hours Saved Simulator</span>
-                                </h4>
-                                <span class="text-[11px] font-mono text-indigo-400">Interactive</span>
-                            </div>
-
-                            <!-- Slider -->
-                            <div class="space-y-2">
-                                <div class="flex justify-between text-xs font-mono">
-                                    <span class="text-slate-400">Weekly Server Log Audit Volume:</span>
-                                    <span id="sliderValueLabel" class="text-cyan-400 font-bold">10 Hours / Week</span>
-                                </div>
-                                <input id="auditSlider" type="range" min="5" max="30" value="10" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-cyan-400">
-                                <div class="flex justify-between text-[10px] text-slate-500 font-mono">
-                                    <span>5h (Small Stack)</span>
-                                    <span>30h (Enterprise Cluster)</span>
-                                </div>
-                            </div>
-
-                            <!-- Live Calculator Results -->
-                            <div class="space-y-3 pt-2 font-mono text-xs">
-                                <div class="flex justify-between items-center p-3 rounded-xl bg-slate-900/80 border border-white/5">
-                                    <span class="text-slate-400">Manual Triage:</span>
-                                    <span id="manualTimeCalc" class="text-slate-300 font-bold">10.0 hrs/wk</span>
-                                </div>
-                                <div class="flex justify-between items-center p-3 rounded-xl bg-slate-900/80 border border-white/5">
-                                    <span class="text-slate-400">With Niraj's Python Engine:</span>
-                                    <span id="automatedTimeCalc" class="text-cyan-400 font-bold">6.0 hrs/wk</span>
-                                </div>
-                                <div class="flex justify-between items-center p-3 rounded-xl bg-gradient-to-r from-emerald-950/60 to-cyan-950/60 border border-emerald-500/20">
-                                    <span class="text-emerald-300 font-bold">Annual Hours Reclaimed:</span>
-                                    <span id="annualSavedCalc" class="text-emerald-400 text-sm font-black">+208 hrs / year</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Impact Chart Canvas -->
-                    <div class="pt-4 border-t border-white/10">
-                        <h4 class="text-sm font-bold text-slate-300 mb-3 text-center">Audit Time Comparison: Manual vs. Automated (Hours/Week)</h4>
-                        <div class="h-56 max-w-xl mx-auto">
-                            <canvas id="impactChart"></canvas>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Additional Projects Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- 4-Week Timeline Card -->
+            <div class="glass-panel p-8 sm:p-12 rounded-3xl border border-white/10 space-y-8">
                 
-                <!-- Project 2: SLA Incident Tracker -->
-                <div class="glass-panel p-8 rounded-3xl border border-white/10 shadow-xl space-y-4 hover:border-indigo-500/40 transition-all tilt-card">
-                    <div class="flex items-center justify-between">
-                        <span class="text-3xl">⏱️</span>
-                        <span class="text-xs font-mono text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full border border-indigo-500/20">
-                            Python • MySQL • Shell
-                        </span>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    
+                    <!-- Week 1 -->
+                    <div class="p-5 rounded-2xl bg-black/40 border border-white/5 space-y-3 hover:border-emerald-500/30 transition-all">
+                        <span class="px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-400 font-mono text-xs font-bold">Week 1</span>
+                        <h4 class="font-bold text-white text-base">Village Governance &amp; Demographics</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Interacted with Gram Panchayat members, mapped village demographics, and analyzed institutional frameworks and grassroots needs.
+                        </p>
                     </div>
 
-                    <h3 class="text-xl font-bold text-white">SLA Incident Tracker &amp; Triage System</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Engineered a ticket lifecycle management tool to monitor issue resolution timelines against stringent SLAs. Features indexed MySQL queries for sub-millisecond status lookups and automated escalation alerts via Bash.
-                    </p>
-
-                    <div class="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-mono">
-                        <span class="text-slate-400">Query Optimization:</span>
-                        <span class="text-indigo-400 font-bold">Zero-Latency Indexed Tables</span>
+                    <!-- Week 2 -->
+                    <div class="p-5 rounded-2xl bg-black/40 border border-white/5 space-y-3 hover:border-cyan-500/30 transition-all">
+                        <span class="px-2.5 py-1 rounded bg-cyan-500/10 text-cyan-400 font-mono text-xs font-bold">Week 2</span>
+                        <h4 class="font-bold text-white text-base">Infrastructure &amp; Welfare Schemes</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Evaluated agricultural methods, water infrastructure, and surveyed how public welfare programs impact local farming livelihoods.
+                        </p>
                     </div>
+
+                    <!-- Week 3 -->
+                    <div class="p-5 rounded-2xl bg-black/40 border border-white/5 space-y-3 hover:border-indigo-500/30 transition-all">
+                        <span class="px-2.5 py-1 rounded bg-indigo-500/10 text-indigo-400 font-mono text-xs font-bold">Week 3</span>
+                        <h4 class="font-bold text-white text-base">NGO Role &amp; Social Audits</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Engaged with women-led Self-Help Groups (SHGs), observed social audit protocols, and assisted with participatory community planning.
+                        </p>
+                    </div>
+
+                    <!-- Week 4 -->
+                    <div class="p-5 rounded-2xl bg-black/40 border border-white/5 space-y-3 hover:border-violet-500/30 transition-all">
+                        <span class="px-2.5 py-1 rounded bg-violet-500/10 text-violet-400 font-mono text-xs font-bold">Week 4</span>
+                        <h4 class="font-bold text-white text-base">Digital Literacy &amp; Health Drives</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Conducted door-to-door Ayushman Bharat awareness, led youth digital literacy sessions, and documented stories through photography.
+                        </p>
+                    </div>
+
                 </div>
 
-                <!-- Project 3: Fog Computing Simulation -->
-                <div class="glass-panel p-8 rounded-3xl border border-white/10 shadow-xl space-y-4 hover:border-cyan-500/40 transition-all tilt-card">
-                    <div class="flex items-center justify-between">
-                        <span class="text-3xl">☁️</span>
-                        <span class="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-full border border-cyan-500/20">
-                            Java • Edge Architecture
-                        </span>
+                <!-- Summary Callout -->
+                <div class="p-5 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-cyan-950/40 to-slate-900 border border-emerald-500/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="space-y-1">
+                        <span class="text-xs font-mono text-emerald-400 uppercase font-bold">Social Internship Certification</span>
+                        <p class="text-sm font-semibold text-white">Shri Ganesh Foundation &amp; Gram Panchayat Khujgaon (Ref: ID2463JUN2)</p>
                     </div>
-
-                    <h3 class="text-xl font-bold text-white">Fog Computing Network Latency Simulation</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Architected an architectural simulation demonstrating edge-node computing versus cloud-only processing. Dramatically lowered round-trip communication latency and conserved bandwidth for mission-critical client streams.
-                    </p>
-
-                    <div class="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-mono">
-                        <span class="text-slate-400">Architecture Gain:</span>
-                        <span class="text-cyan-400 font-bold">Latency Reduced via Edge Routing</span>
-                    </div>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-emerald-500/20 text-emerald-300 font-mono text-xs font-bold border border-emerald-500/30">
+                        ★★★★★ Final Score
+                    </span>
                 </div>
 
             </div>
         </section>
 
         <!-- ======================================================== -->
-        <!-- INTERACTIVE LINUX TERMINAL ("NirajOS CLI")                -->
+        <!-- INTERACTIVE LINUX TERMINAL ("NirajOS CLI v2.5")          -->
         <!-- ======================================================== -->
-        <section id="terminal" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24 space-y-6">
+        <section id="terminal" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-6">
             
             <div class="text-center max-w-2xl mx-auto space-y-3">
-                <span class="text-xs font-mono text-emerald-400 uppercase tracking-wider font-semibold">Interactive Command Line</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">NirajOS v2.4 Interactive Shell</h2>
+                <span class="text-xs font-mono text-emerald-400 uppercase tracking-wider font-semibold">Interactive Shell</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">NirajOS v2.5 Terminal</h2>
                 <p class="text-slate-400 text-sm">
-                    Test my profile straight from the command line. Type commands or click quick-run chips below!
+                    Query projects, C++ skills, internships, and trigger candidate onboarding directly from the console!
                 </p>
             </div>
 
@@ -752,26 +858,27 @@
                         <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
                         <span class="text-xs text-slate-400 ml-2">niraj@cloud-engine:~ (bash)</span>
                     </div>
-                    <div class="text-[11px] text-slate-500">Type 'help' or 'sudo hire niraj'</div>
+                    <div class="text-[11px] text-slate-500">Type 'help', 'cpp', or 'sudo hire niraj'</div>
                 </div>
 
                 <!-- Terminal Output Body -->
-                <div id="terminalBody" class="p-6 bg-black/80 min-h-[320px] max-h-[460px] overflow-y-auto space-y-3 text-slate-200">
+                <div id="terminalBody" class="p-6 bg-black/85 min-h-[300px] max-h-[440px] overflow-y-auto space-y-3 text-slate-200">
                     <div class="text-cyan-400">
-                        Welcome to NirajOS (Ubuntu 24.04 x86_64). High-performance automation daemon active.
+                        NirajOS v2.5 (x86_64-linux-gnu). All daemons active: C++, Python, PostgreSQL, Linux Core.
                     </div>
                     <div class="text-slate-400 text-xs">
-                        Type <span class="text-emerald-400 font-bold">'help'</span> to see available commands, or click the quick command chips below.
+                        Type <span class="text-emerald-400 font-bold">'help'</span> or click the command chips below to inspect my portfolio.
                     </div>
                 </div>
 
                 <!-- Command Quick Chips -->
-                <div class="p-3 bg-slate-900/60 border-t border-white/5 flex flex-wrap gap-2 text-xs">
+                <div class="p-3 bg-slate-900/70 border-t border-white/5 flex flex-wrap gap-2 text-xs">
                     <span class="text-slate-400 text-[11px] self-center mr-1">Quick Run:</span>
+                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 font-mono transition-colors" data-cmd="campusflow">campusflow</button>
+                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 font-mono transition-colors" data-cmd="cpp">cpp</button>
+                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 font-mono transition-colors" data-cmd="internship">internship</button>
                     <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 font-mono transition-colors" data-cmd="skills">skills</button>
-                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 font-mono transition-colors" data-cmd="projects">projects</button>
                     <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 font-mono transition-colors" data-cmd="metrics">metrics</button>
-                    <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 font-mono transition-colors" data-cmd="contact">contact</button>
                     <button class="term-chip px-2.5 py-1 rounded bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 border border-emerald-500/30 font-mono transition-colors" data-cmd="sudo hire niraj">sudo hire niraj</button>
                     <button class="term-chip px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-400 font-mono transition-colors" data-cmd="clear">clear</button>
                 </div>
@@ -781,22 +888,22 @@
                     <span class="text-emerald-400 font-bold flex items-center gap-1">
                         niraj@engine:~$
                     </span>
-                    <input id="termInput" type="text" placeholder="type command (e.g. 'help', 'skills', 'sudo hire niraj')..." class="w-full bg-transparent text-white focus:outline-none font-mono text-sm" autocomplete="off" spellcheck="false">
+                    <input id="termInput" type="text" placeholder="type 'help', 'campusflow', 'cpp', or 'sudo hire niraj'..." class="w-full bg-transparent text-white focus:outline-none font-mono text-sm" autocomplete="off" spellcheck="false">
                 </div>
 
             </div>
         </section>
 
         <!-- ======================================================== -->
-        <!-- EDUCATION & CONTINUOUS LEARNING                          -->
+        <!-- EDUCATION & 31+ PROFESSIONAL CERTIFICATIONS              -->
         <!-- ======================================================== -->
-        <section id="education" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24 space-y-10">
+        <section id="education" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
             <div class="text-center max-w-2xl mx-auto space-y-3">
-                <span class="text-xs font-mono text-indigo-400 uppercase tracking-wider font-semibold">Academic Foundation</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Education &amp; Continuous Learning</h2>
+                <span class="text-xs font-mono text-indigo-400 uppercase tracking-wider font-semibold">Continuous Growth</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Education &amp; 31+ Professional Certifications</h2>
                 <p class="text-slate-400 text-sm">
-                    Academic trajectory from foundational sciences to Bachelor of Engineering at Chandigarh University.
+                    Academic pedigree from Chandigarh University combined with verified industry training in Agile, Design Thinking, and Prototyping.
                 </p>
             </div>
 
@@ -805,50 +912,52 @@
                 <!-- Academic Performance Chart -->
                 <div class="glass-panel p-6 sm:p-8 rounded-3xl border border-white/10 shadow-xl tilt-card">
                     <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
-                        <span>📊 Academic Milestone Trajectory</span>
+                        <span>📊 Academic Progression</span>
                     </h3>
                     <div class="h-64 relative">
                         <canvas id="academicChart"></canvas>
                     </div>
                     <p class="mt-4 text-xs text-slate-400 text-center font-mono">
-                        Class X (82%) • Class XII (55.7%) • B.E. Degree Journey at Chandigarh University.
+                        Class X (82%) • Class XII (55.7%) • B.E. Computer Science (Chandigarh University)
                     </p>
                 </div>
 
-                <!-- Certifications & Upskilling -->
+                <!-- Certifications Highlights -->
                 <div class="space-y-4">
+                    
                     <div class="glass-panel p-5 rounded-2xl border border-white/10 flex items-start gap-4 hover:border-cyan-500/40 transition-colors">
                         <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-2xl flex-shrink-0">
-                            🤖
+                            📜
                         </div>
                         <div class="space-y-1">
-                            <h4 class="font-bold text-white text-base">Full Stack with AI</h4>
-                            <p class="text-xs text-cyan-400 font-mono">Internshala Certified Course (In Progress)</p>
-                            <p class="text-xs text-slate-400">Engineering modern AI integrations, REST API workflows, and reactive frontend architectures.</p>
+                            <h4 class="font-bold text-white text-base">31+ LinkedIn Learning Certifications</h4>
+                            <p class="text-xs text-cyan-400 font-mono">Design Thinking, Agile Methodologies &amp; Leadership</p>
+                            <p class="text-xs text-slate-400">Verified credentials in Rapid Prototyping, Agile Foundations, Creative Ideation, and Solving Complex Business Problems.</p>
                         </div>
                     </div>
 
                     <div class="glass-panel p-5 rounded-2xl border border-white/10 flex items-start gap-4 hover:border-indigo-500/40 transition-colors">
                         <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-2xl flex-shrink-0">
-                            🐍
+                            🤖
                         </div>
                         <div class="space-y-1">
-                            <h4 class="font-bold text-white text-base">Python Programming Proficiency</h4>
-                            <p class="text-xs text-indigo-400 font-mono">HackerRank &amp; Coursera Verified</p>
-                            <p class="text-xs text-slate-400">Data structures, object-oriented design, regex string manipulation, and system process scripting.</p>
+                            <h4 class="font-bold text-white text-base">Full Stack with AI Course</h4>
+                            <p class="text-xs text-indigo-400 font-mono">Internshala Certified</p>
+                            <p class="text-xs text-slate-400">Modern full-stack web development with AI model workflows, React architecture, and backend service integration.</p>
                         </div>
                     </div>
 
                     <div class="glass-panel p-5 rounded-2xl border border-white/10 flex items-start gap-4 hover:border-emerald-500/40 transition-colors">
                         <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-2xl flex-shrink-0">
-                            🐧
+                            🏆
                         </div>
                         <div class="space-y-1">
-                            <h4 class="font-bold text-white text-base">Linux Server Operations &amp; Administration</h4>
-                            <p class="text-xs text-emerald-400 font-mono">Infrastructure Management Study</p>
-                            <p class="text-xs text-slate-400">Server monitoring, network port inspection, systemctl services, log rotations, and shell scripting.</p>
+                            <h4 class="font-bold text-white text-base">High School Coding Competition Winner</h4>
+                            <p class="text-xs text-emerald-400 font-mono">Kasegaon High School • Awarded for Leadership</p>
+                            <p class="text-xs text-slate-400">First place in regional programming challenge; awarded for leadership and analytical problem solving.</p>
                         </div>
                     </div>
+
                 </div>
 
             </div>
@@ -857,39 +966,41 @@
         <!-- ======================================================== -->
         <!-- CONTACT & CALL TO ACTION                                 -->
         <!-- ======================================================== -->
-        <section id="contact" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24">
-            <div class="gradient-border p-1 rounded-3xl shadow-2xl">
-                <div class="bg-[#0c1017] p-8 sm:p-14 rounded-[22px] text-center space-y-6">
-                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-mono">
-                        <span>● ACTIVE CANDIDATE SEARCH</span>
-                    </span>
+        <section id="contact" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20">
+            <div class="glass-panel p-8 sm:p-14 rounded-3xl border border-white/10 text-center space-y-6 shadow-2xl relative overflow-hidden">
+                
+                <!-- Ambient Glow -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
-                    <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
-                        Ready to Accelerate Your Team's Cadence.
-                    </h2>
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-mono">
+                    <span>● ACTIVE FOR IMMEDIATE ONBOARDING</span>
+                </span>
 
-                    <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-                        Whether you need automated Python backends, high-reliability Linux incident triage, or a proactive support engineer ready for 24/7 rotational shifts anywhere in India—let's build together.
-                    </p>
+                <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
+                    Let's Build Robust Software Together.
+                </h2>
 
-                    <!-- Contact Badges -->
-                    <div class="flex flex-wrap justify-center gap-4 pt-4">
-                        <a href="mailto:nikk9462@gmail.com" class="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white border border-white/10 font-mono text-sm flex items-center gap-2 hover:border-cyan-500/50 transition-all">
-                            <span>✉️ nikk9462@gmail.com</span>
-                        </a>
-                        <a href="tel:+919373271891" class="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white border border-white/10 font-mono text-sm flex items-center gap-2 hover:border-indigo-500/50 transition-all">
-                            <span>📞 +91 9373271891</span>
-                        </a>
-                        <div class="px-6 py-3.5 rounded-xl bg-slate-900 text-slate-300 border border-white/10 font-mono text-sm flex items-center gap-2">
-                            <span>📍 Mohali, India (Open to Relocate)</span>
-                        </div>
+                <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+                    Available for Software Engineer, Python/C++ Developer, and Application Support roles. Ready for 24/7 rotational shifts and open to relocate across India.
+                </p>
+
+                <!-- Direct Badges -->
+                <div class="flex flex-wrap justify-center gap-4 pt-4 font-mono text-sm">
+                    <a href="mailto:nikk9462@gmail.com" class="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white border border-white/10 flex items-center gap-2 hover:border-cyan-500/50 transition-all">
+                        <span>✉️ nikk9462@gmail.com</span>
+                    </a>
+                    <a href="tel:+919373271891" class="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white border border-white/10 flex items-center gap-2 hover:border-indigo-500/50 transition-all">
+                        <span>📞 +91 9373271891</span>
+                    </a>
+                    <div class="px-6 py-3.5 rounded-xl bg-slate-900 text-slate-300 border border-white/10 flex items-center gap-2">
+                        <span>📍 Mohali, India (PAN India Ready)</span>
                     </div>
+                </div>
 
-                    <div class="pt-6">
-                        <button onclick="triggerHireConfetti()" class="px-8 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-cyan-500 to-emerald-500 hover:opacity-95 text-white font-extrabold text-sm uppercase tracking-wider shadow-2xl shadow-cyan-500/30 transition-all transform hover:scale-105">
-                            🎉 Confirm Hire / Connect Now
-                        </button>
-                    </div>
+                <div class="pt-6">
+                    <button onclick="triggerHireConfetti()" class="px-8 py-4 rounded-2xl bg-gradient-to-r from-cyan-500 via-indigo-600 to-emerald-500 hover:opacity-95 text-white font-extrabold text-sm uppercase tracking-wider shadow-2xl shadow-cyan-500/30 transition-all transform hover:scale-105">
+                        🎉 Send Offer / Connect with Niraj
+                    </button>
                 </div>
             </div>
         </section>
@@ -905,11 +1016,11 @@
             <span>•</span>
             <a href="#hero" class="hover:text-cyan-400 transition-colors">Back to Top ↑</a>
         </div>
-        <p>© 2026 Niraj Patil. Engineered with Precision Clockwork, Canvas Physics &amp; Python Drive.</p>
+        <p>© 2026 Niraj Patil (UID: 24BET10098). B.E. Computer Science, Chandigarh University.</p>
     </footer>
 
     <!-- ======================================================== -->
-    <!-- JAVASCRIPT: WATCH PHYSICS, CHARTS, TERMINAL & AUDIO      -->
+    <!-- JAVASCRIPT: WATCH PHYSICS, RANDOMIZED SLIDES & TERMINAL  -->
     <!-- ======================================================== -->
     <script>
         // -----------------------------------------------------------
@@ -931,7 +1042,7 @@
                 const gain = audioCtx.createGain();
                 osc.type = 'triangle';
                 osc.frequency.setValueAtTime(frequency, audioCtx.currentTime);
-                gain.gain.setValueAtTime(0.04, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.03, audioCtx.currentTime);
                 gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
                 osc.connect(gain);
                 gain.connect(audioCtx.destination);
@@ -956,48 +1067,37 @@
         });
 
         // -----------------------------------------------------------
-        // 2. THE CHRONO-CYCLE TOURBILLON WATCH (CANVAS 60FPS ENGINE)
+        // 2. CHRONO-CYCLE TOURBILLON WATCH (CANVAS 60FPS ENGINE)
         // -----------------------------------------------------------
         const watchCanvas = document.getElementById('watchCanvas');
         const ctx = watchCanvas.getContext('2d');
 
-        // Watch State & Physics
         let wheelAngle = 0;
-        let wheelVelocity = 0.015; // default smooth idle rotation
-        let isTurbo = false;
+        let wheelVelocity = 0.015;
         let isClockLocked = true;
         let isDragging = false;
         let lastDragAngle = 0;
         let lastTickSecond = -1;
 
-        // Interactive Telemetry DOM
         const speedValueEl = document.getElementById('speedValue');
         const rpmValueEl = document.getElementById('rpmValue');
         const digitalTimeValueEl = document.getElementById('digitalTimeValue');
-        const chronoModeLabelEl = document.getElementById('chronoModeLabel');
         const turboSprintBtn = document.getElementById('turboSprintBtn');
         const syncClockBtn = document.getElementById('syncClockBtn');
 
         turboSprintBtn.addEventListener('click', () => {
             initAudio();
-            isTurbo = true;
             isClockLocked = false;
-            wheelVelocity = 0.28; // high-velocity sprint
-            chronoModeLabelEl.textContent = '40% SPRINT ACTIVE';
-            chronoModeLabelEl.className = 'text-xs px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold';
+            wheelVelocity = 0.28;
             playClickSound();
         });
 
         syncClockBtn.addEventListener('click', () => {
             initAudio();
-            isTurbo = false;
             isClockLocked = true;
-            chronoModeLabelEl.textContent = '1X CLOCK SYNC';
-            chronoModeLabelEl.className = 'text-xs px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 font-bold';
             playClickSound();
         });
 
-        // Drag to Spin Handlers
         function getCanvasAngle(e) {
             const rect = watchCanvas.getBoundingClientRect();
             const clientX = e.touches ? e.touches[0].clientX : e.clientX;
@@ -1012,30 +1112,24 @@
             isDragging = true;
             isClockLocked = false;
             lastDragAngle = getCanvasAngle(e);
-            chronoModeLabelEl.textContent = 'MANUAL SPIN';
-            chronoModeLabelEl.className = 'text-xs px-2 py-0.5 rounded bg-violet-500/20 text-violet-300 font-bold';
         });
 
         window.addEventListener('mousemove', (e) => {
             if (!isDragging) return;
             const currentAngle = getCanvasAngle(e);
             let delta = currentAngle - lastDragAngle;
-            // Normalize angular wrap
             if (delta > Math.PI) delta -= Math.PI * 2;
             if (delta < -Math.PI) delta += Math.PI * 2;
             wheelAngle += delta;
             wheelVelocity = delta * 1.5;
             lastDragAngle = currentAngle;
-            if (Math.abs(wheelVelocity) > 0.05) {
-                playTickSound(600 + Math.random() * 400, 0.02);
-            }
+            if (Math.abs(wheelVelocity) > 0.05) playTickSound(600 + Math.random() * 400, 0.02);
         });
 
         window.addEventListener('mouseup', () => {
             if (isDragging) isDragging = false;
         });
 
-        // Touch support for mobile
         watchCanvas.addEventListener('touchstart', (e) => {
             initAudio();
             isDragging = true;
@@ -1058,7 +1152,6 @@
             if (isDragging) isDragging = false;
         });
 
-        // MAIN WATCH RENDERING LOOP
         function drawWatch() {
             const width = watchCanvas.width;
             const height = watchCanvas.height;
@@ -1067,53 +1160,39 @@
 
             ctx.clearRect(0, 0, width, height);
 
-            // Get Current Real Time
             const now = new Date();
             const hours = now.getHours();
             const minutes = now.getMinutes();
             const seconds = now.getSeconds();
             const millis = now.getMilliseconds();
 
-            // Format Digital Clock (IST / Local)
-            const timeStr = now.toLocaleTimeString();
-            digitalTimeValueEl.textContent = timeStr;
+            digitalTimeValueEl.textContent = now.toLocaleTimeString();
 
-            // Audio Tick on each new second in clock lock mode
             if (seconds !== lastTickSecond) {
                 lastTickSecond = seconds;
                 if (isClockLocked) playTickSound(1000, 0.03);
             }
 
-            // Wheel Physics Update
             if (isClockLocked) {
-                // Synchronized with continuous second sweep
                 const continuousSeconds = seconds + millis / 1000;
-                wheelAngle = (continuousSeconds / 60) * Math.PI * 2 * 2; // smooth cadence
+                wheelAngle = (continuousSeconds / 60) * Math.PI * 2 * 2;
                 wheelVelocity = 0.018;
             } else if (!isDragging) {
                 wheelAngle += wheelVelocity;
-                // Friction damping
                 wheelVelocity *= 0.985;
                 if (Math.abs(wheelVelocity) < 0.005) {
                     wheelVelocity = 0.015;
                     isClockLocked = true;
-                    chronoModeLabelEl.textContent = '1X CLOCK SYNC';
-                    chronoModeLabelEl.className = 'text-xs px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 font-bold';
                 }
             }
 
-            // Update Telemetry Displays
             const computedRpm = Math.max(12, Math.round(Math.abs(wheelVelocity) * 580));
             const computedKmh = (computedRpm * 0.38).toFixed(1);
-            rpmValueEl.textContent = computedRpm;
-            speedValueEl.textContent = computedKmh;
+            rpmValueEl.textContent = `${computedRpm} RPM`;
+            speedValueEl.textContent = `${computedKmh} km/h`;
 
-            // -------------------------------------------------------
-            // 2A. DRAW OUTER WATCH CASE & BEZEL
-            // -------------------------------------------------------
+            // 1. Outer Bezel
             const outerRadius = 370;
-
-            // Stainless Steel Outer Bezel
             const bezelGrad = ctx.createRadialGradient(cx, cy, outerRadius - 30, cx, cy, outerRadius);
             bezelGrad.addColorStop(0, '#1e293b');
             bezelGrad.addColorStop(0.5, '#475569');
@@ -1123,11 +1202,11 @@
             ctx.arc(cx, cy, outerRadius, 0, Math.PI * 2);
             ctx.fillStyle = bezelGrad;
             ctx.shadowColor = 'rgba(6, 182, 212, 0.25)';
-            ctx.shadowBlur = 35;
+            ctx.shadowBlur = 30;
             ctx.fill();
             ctx.shadowBlur = 0;
 
-            // Bezel Screws (12 luxury chronometer bolts)
+            // 12 Bezel Screws
             for (let i = 0; i < 12; i++) {
                 const angle = (i / 12) * Math.PI * 2;
                 const sx = cx + Math.cos(angle) * (outerRadius - 15);
@@ -1151,69 +1230,43 @@
             ctx.lineWidth = 3;
             ctx.stroke();
 
-            // Minute Marks & Numerals on Bezel Track
             for (let i = 0; i < 60; i++) {
                 const angle = (i / 60) * Math.PI * 2 - Math.PI / 2;
                 const isFive = i % 5 === 0;
                 const len = isFive ? 14 : 7;
-                const r1 = innerBezelRadius;
-                const r2 = innerBezelRadius - len;
-
                 ctx.beginPath();
-                ctx.moveTo(cx + Math.cos(angle) * r1, cy + Math.sin(angle) * r1);
-                ctx.lineTo(cx + Math.cos(angle) * r2, cy + Math.sin(angle) * r2);
+                ctx.moveTo(cx + Math.cos(angle) * innerBezelRadius, cy + Math.sin(angle) * innerBezelRadius);
+                ctx.lineTo(cx + Math.cos(angle) * (innerBezelRadius - len), cy + Math.sin(angle) * (innerBezelRadius - len));
                 ctx.strokeStyle = isFive ? '#06b6d4' : '#475569';
                 ctx.lineWidth = isFive ? 3 : 1.5;
                 ctx.stroke();
-
-                if (isFive) {
-                    const textR = innerBezelRadius - 24;
-                    const tx = cx + Math.cos(angle) * textR;
-                    const ty = cy + Math.sin(angle) * textR;
-                    ctx.save();
-                    ctx.translate(tx, ty);
-                    ctx.fillStyle = '#94a3b8';
-                    ctx.font = 'bold 12px "JetBrains Mono", monospace';
-                    ctx.textAlign = 'center';
-                    ctx.textBaseline = 'middle';
-                    const num = i === 0 ? '60' : (i < 10 ? '0' + i : '' + i);
-                    ctx.fillText(num, 0, 0);
-                    ctx.restore();
-                }
             }
 
-            // -------------------------------------------------------
-            // 2B. DRAW THE BICYCLE TYRE & WHEEL (ROTATING COMPONENT)
-            // -------------------------------------------------------
+            // 2. ROTATING BICYCLE TYRE & WHEEL
             ctx.save();
             ctx.translate(cx, cy);
-            ctx.rotate(wheelAngle); // ROTATES WITH WHEEL ANGLE
+            ctx.rotate(wheelAngle);
 
             const tyreOuterRadius = 305;
             const tyreInnerRadius = 265;
             const rimRadius = 250;
             const hubRadius = 55;
 
-            // 1. Black Rubber Tyre Ring
+            // Rubber Tyre
             ctx.beginPath();
             ctx.arc(0, 0, tyreOuterRadius, 0, Math.PI * 2);
             ctx.arc(0, 0, tyreInnerRadius, 0, Math.PI * 2, true);
             ctx.fillStyle = '#111827';
             ctx.fill();
-
-            // Tyre Sidewall Rim
             ctx.strokeStyle = '#374151';
             ctx.lineWidth = 3;
             ctx.stroke();
 
-            // 2. Realistic Bicycle Tyre Tread Grooves (Knobby all-weather treads)
-            const numTreads = 48;
-            for (let i = 0; i < numTreads; i++) {
-                const tAngle = (i / numTreads) * Math.PI * 2;
+            // 48 Knobby Tire Tread Chevrons
+            for (let i = 0; i < 48; i++) {
+                const tAngle = (i / 48) * Math.PI * 2;
                 ctx.save();
                 ctx.rotate(tAngle);
-
-                // Chevron Tread Pattern
                 ctx.beginPath();
                 ctx.moveTo(tyreInnerRadius + 5, -4);
                 ctx.lineTo(tyreOuterRadius - 6, 0);
@@ -1222,20 +1275,19 @@
                 ctx.lineWidth = 3;
                 ctx.lineCap = 'round';
                 ctx.stroke();
-
                 ctx.restore();
             }
 
-            // Tyre Decals / Branding around circumference
+            // Tyre Decals
             ctx.save();
             ctx.fillStyle = '#06b6d4';
             ctx.font = 'bold 11px "JetBrains Mono", monospace';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
-            ctx.fillText('NIRAJ PATIL • SPEED 700x28C • AUTOMATION 40%', 0, -tyreInnerRadius - 8);
+            ctx.fillText('NIRAJ PATIL • SPEED 700x28C • 40% AUTOMATION', 0, -tyreInnerRadius - 8);
             ctx.restore();
 
-            // 3. Metallic Bicycle Alloy Rim
+            // Metallic Rim
             ctx.beginPath();
             ctx.arc(0, 0, tyreInnerRadius, 0, Math.PI * 2);
             ctx.arc(0, 0, rimRadius, 0, Math.PI * 2, true);
@@ -1245,18 +1297,8 @@
             rimGrad.addColorStop(1, '#475569');
             ctx.fillStyle = rimGrad;
             ctx.fill();
-            ctx.strokeStyle = '#1e293b';
-            ctx.lineWidth = 2;
-            ctx.stroke();
 
-            // Presta Valve Stem
-            ctx.save();
-            ctx.rotate(0.5);
-            ctx.fillStyle = '#fbbf24';
-            ctx.fillRect(rimRadius - 20, -3, 20, 6);
-            ctx.restore();
-
-            // 4. Ventilated Disc Brake Rotor (Skeleton Layer)
+            // Ventilated Disc Rotor
             const rotorRadius = 110;
             ctx.beginPath();
             ctx.arc(0, 0, rotorRadius, 0, Math.PI * 2);
@@ -1264,23 +1306,18 @@
             ctx.lineWidth = 14;
             ctx.stroke();
 
-            // Rotor ventilation holes
             for (let r = 0; r < 16; r++) {
                 const rAngle = (r / 16) * Math.PI * 2;
-                const rx = Math.cos(rAngle) * rotorRadius;
-                const ry = Math.sin(rAngle) * rotorRadius;
                 ctx.beginPath();
-                ctx.arc(rx, ry, 3.5, 0, Math.PI * 2);
+                ctx.arc(Math.cos(rAngle) * rotorRadius, Math.sin(rAngle) * rotorRadius, 3.5, 0, Math.PI * 2);
                 ctx.fillStyle = '#090d16';
                 ctx.fill();
             }
 
-            // 5. Tensioned Bicycle Spokes (24 wire spokes in authentic cross lacing)
-            const numSpokes = 24;
-            for (let i = 0; i < numSpokes; i++) {
-                const spokeAngle = (i / numSpokes) * Math.PI * 2;
-                const offset = (i % 2 === 0 ? 0.15 : -0.15); // cross lacing offset
-
+            // 24 Wire Spokes (Cross-Laced)
+            for (let i = 0; i < 24; i++) {
+                const spokeAngle = (i / 24) * Math.PI * 2;
+                const offset = (i % 2 === 0 ? 0.15 : -0.15);
                 const hx = Math.cos(spokeAngle) * hubRadius;
                 const hy = Math.sin(spokeAngle) * hubRadius;
                 const rx = Math.cos(spokeAngle + offset) * rimRadius;
@@ -1289,21 +1326,20 @@
                 ctx.beginPath();
                 ctx.moveTo(hx, hy);
                 ctx.lineTo(rx, ry);
-                ctx.strokeStyle = i % 4 === 0 ? 'rgba(6, 182, 212, 0.8)' : 'rgba(203, 213, 225, 0.6)';
+                ctx.strokeStyle = i % 4 === 0 ? 'rgba(6, 182, 212, 0.85)' : 'rgba(203, 213, 225, 0.6)';
                 ctx.lineWidth = 1.8;
                 ctx.stroke();
 
-                // Spoke nipple at rim
                 ctx.beginPath();
                 ctx.arc(rx, ry, 2.5, 0, Math.PI * 2);
                 ctx.fillStyle = '#f8fafc';
                 ctx.fill();
             }
 
-            // 6. Central Bicycle Wheel Hub
+            // Central Blue Hub
             const hubGrad = ctx.createRadialGradient(0, 0, 5, 0, 0, hubRadius);
             hubGrad.addColorStop(0, '#38bdf8');
-            hubGrad.addColorStop(0.4, '#0284c7');
+            hubGrad.addColorStop(0.5, '#0284c7');
             hubGrad.addColorStop(1, '#0c4a6e');
 
             ctx.beginPath();
@@ -1317,21 +1353,9 @@
             ctx.lineWidth = 3;
             ctx.stroke();
 
-            // Hub center axle nut
-            ctx.beginPath();
-            ctx.arc(0, 0, 18, 0, Math.PI * 2);
-            ctx.fillStyle = '#0f172a';
-            ctx.fill();
-            ctx.strokeStyle = '#38bdf8';
-            ctx.lineWidth = 2;
-            ctx.stroke();
+            ctx.restore(); // END ROTATION
 
-            ctx.restore(); // END WHEEL ROTATION
-
-            // -------------------------------------------------------
-            // 2C. DRAW STATIC WATCH DIAL ELEMENTS & LUMINESCENT INDICES
-            // -------------------------------------------------------
-            // Glowing Tritium Hour Markers (12, 3, 6, 9 and batons)
+            // 3. Dial Indices (Static 1-12)
             for (let h = 1; h <= 12; h++) {
                 const hAngle = (h / 12) * Math.PI * 2 - Math.PI / 2;
                 const isCardinal = h % 3 === 0;
@@ -1344,7 +1368,6 @@
                 ctx.rotate(hAngle + Math.PI / 2);
 
                 if (isCardinal) {
-                    // Distinctive badge for 12, 3, 6, 9
                     ctx.beginPath();
                     ctx.rect(-7, -12, 14, 24);
                     ctx.fillStyle = '#06b6d4';
@@ -1352,42 +1375,32 @@
                     ctx.shadowBlur = 15;
                     ctx.fill();
                     ctx.shadowBlur = 0;
-                    ctx.strokeStyle = '#ffffff';
-                    ctx.lineWidth = 1.5;
-                    ctx.stroke();
                 } else {
                     ctx.beginPath();
                     ctx.rect(-3.5, -8, 7, 16);
                     ctx.fillStyle = '#818cf8';
                     ctx.fill();
                 }
-
                 ctx.restore();
             }
 
-            // Dial Logo / Monogram
+            // Monogram Text
             ctx.save();
             ctx.fillStyle = '#f8fafc';
             ctx.font = 'bold 15px "JetBrains Mono", monospace';
             ctx.textAlign = 'center';
-            ctx.shadowColor = '#6366f1';
-            ctx.shadowBlur = 10;
             ctx.fillText('NIRAJ PATIL', cx, cy - 85);
             ctx.font = '500 10px "JetBrains Mono", monospace';
             ctx.fillStyle = '#06b6d4';
             ctx.fillText('CHRONO-CYCLE TOURBILLON', cx, cy - 70);
-            ctx.fillStyle = '#94a3b8';
-            ctx.fillText('24/7 SLA SYNCHRONIZED', cx, cy + 95);
             ctx.restore();
 
-            // -------------------------------------------------------
-            // 2D. DRAW PRECISION REAL-TIME WATCH HANDS
-            // -------------------------------------------------------
+            // 4. Real-Time Hands
             const hourAngle = ((hours % 12) + minutes / 60 + seconds / 3600) * (Math.PI / 6) - Math.PI / 2;
             const minuteAngle = (minutes + seconds / 60) * (Math.PI / 30) - Math.PI / 2;
             const secondAngle = (seconds + millis / 1000) * (Math.PI / 30) - Math.PI / 2;
 
-            // 1. Hour Hand (Faceted Luminescent Sword)
+            // Hour Hand
             ctx.save();
             ctx.translate(cx, cy);
             ctx.rotate(hourAngle);
@@ -1400,16 +1413,9 @@
             ctx.shadowColor = 'rgba(0,0,0,0.6)';
             ctx.shadowBlur = 12;
             ctx.fill();
-            // Luminous core
-            ctx.beginPath();
-            ctx.moveTo(10, -2);
-            ctx.lineTo(120, 0);
-            ctx.lineTo(10, 2);
-            ctx.fillStyle = '#06b6d4';
-            ctx.fill();
             ctx.restore();
 
-            // 2. Minute Hand (Longer Sword)
+            // Minute Hand
             ctx.save();
             ctx.translate(cx, cy);
             ctx.rotate(minuteAngle);
@@ -1422,21 +1428,12 @@
             ctx.shadowColor = 'rgba(0,0,0,0.7)';
             ctx.shadowBlur = 15;
             ctx.fill();
-            // Luminous core
-            ctx.beginPath();
-            ctx.moveTo(15, -2);
-            ctx.lineTo(180, 0);
-            ctx.lineTo(15, 2);
-            ctx.fillStyle = '#38bdf8';
-            ctx.fill();
             ctx.restore();
 
-            // 3. Second Hand (Electric Cyan Needle with Counterweight Ring)
+            // Second Hand
             ctx.save();
             ctx.translate(cx, cy);
             ctx.rotate(secondAngle);
-
-            // Needle
             ctx.beginPath();
             ctx.moveTo(-45, 0);
             ctx.lineTo(215, 0);
@@ -1445,56 +1442,147 @@
             ctx.shadowColor = '#06b6d4';
             ctx.shadowBlur = 15;
             ctx.stroke();
-
-            // Arrow Tip
             ctx.beginPath();
             ctx.arc(215, 0, 4, 0, Math.PI * 2);
             ctx.fillStyle = '#38bdf8';
             ctx.fill();
-
-            // Counterweight ring
             ctx.beginPath();
             ctx.arc(-22, 0, 7, 0, Math.PI * 2);
             ctx.strokeStyle = '#06b6d4';
             ctx.lineWidth = 2.5;
             ctx.stroke();
-
             ctx.restore();
 
-            // Center Pin Cover (Jewel Cap)
+            // Pin Cap
             ctx.beginPath();
             ctx.arc(cx, cy, 8, 0, Math.PI * 2);
             ctx.fillStyle = '#f8fafc';
             ctx.fill();
-            ctx.beginPath();
-            ctx.arc(cx, cy, 4, 0, Math.PI * 2);
-            ctx.fillStyle = '#06b6d4';
-            ctx.fill();
 
-            // -------------------------------------------------------
-            // 2E. SAPPHIRE CRYSTAL GLARE / REFLECTION
-            // -------------------------------------------------------
+            // Sapphire Glare
             const glassGlare = ctx.createLinearGradient(0, 0, width, height);
             glassGlare.addColorStop(0, 'rgba(255, 255, 255, 0.12)');
             glassGlare.addColorStop(0.35, 'rgba(255, 255, 255, 0.03)');
             glassGlare.addColorStop(0.4, 'transparent');
             glassGlare.addColorStop(0.7, 'rgba(255, 255, 255, 0.04)');
             glassGlare.addColorStop(1, 'rgba(255, 255, 255, 0.0)');
-
             ctx.beginPath();
             ctx.arc(cx, cy, innerBezelRadius, 0, Math.PI * 2);
             ctx.fillStyle = glassGlare;
             ctx.fill();
 
-            // Loop Next Frame
             requestAnimationFrame(drawWatch);
         }
-
-        // Start watch rendering
         requestAnimationFrame(drawWatch);
 
         // -----------------------------------------------------------
-        // 3. BACKGROUND CONSTELLATION PARTICLES (CANVAS)
+        // 3. RANDOMIZED KINETIC SLIDE CAROUSEL & SCROLL REVEAL
+        // -----------------------------------------------------------
+        const slideTrack = document.getElementById('slideTrack');
+        const prevSlideBtn = document.getElementById('prevSlideBtn');
+        const nextSlideBtn = document.getElementById('nextSlideBtn');
+        const randomizeEffectBtn = document.getElementById('randomizeEffectBtn');
+        const slideCards = document.querySelectorAll('.slide-card');
+        const slideDotsContainer = document.getElementById('slideDots');
+        const slideFilterBtns = document.querySelectorAll('.slide-filter-btn');
+
+        // Generate dots
+        slideCards.forEach((_, idx) => {
+            const dot = document.createElement('button');
+            dot.className = `w-2.5 h-2.5 rounded-full transition-all ${idx === 0 ? 'bg-cyan-400 w-6' : 'bg-slate-700'}`;
+            dot.addEventListener('click', () => {
+                slideCards[idx].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                applyRandomTiltEffects();
+            });
+            slideDotsContainer.appendChild(dot);
+        });
+
+        function updateDots() {
+            const scrollLeft = slideTrack.scrollLeft;
+            const cardWidth = slideCards[0].offsetWidth + 24;
+            const activeIdx = Math.round(scrollLeft / cardWidth);
+            const dots = slideDotsContainer.children;
+            for (let i = 0; i < dots.length; i++) {
+                if (i === activeIdx) {
+                    dots[i].className = 'w-6 h-2.5 rounded-full bg-cyan-400 transition-all';
+                } else {
+                    dots[i].className = 'w-2.5 h-2.5 rounded-full bg-slate-700 transition-all';
+                }
+            }
+        }
+
+        slideTrack.addEventListener('scroll', updateDots);
+
+        // Apply Random Tilt Angles & Elevation to Cards
+        function applyRandomTiltEffects() {
+            slideCards.forEach(card => {
+                // Random angle between -3.5deg and +3.5deg
+                const randomRotate = (Math.random() * 6 - 3).toFixed(2);
+                const randomY = (Math.random() * 8 - 4).toFixed(1);
+                card.style.transform = `rotateZ(${randomRotate}deg) translateY(${randomY}px)`;
+            });
+        }
+        applyRandomTiltEffects();
+
+        randomizeEffectBtn.addEventListener('click', () => {
+            applyRandomTiltEffects();
+            playClickSound();
+        });
+
+        prevSlideBtn.addEventListener('click', () => {
+            slideTrack.scrollBy({ left: -450, behavior: 'smooth' });
+            applyRandomTiltEffects();
+            playClickSound();
+        });
+
+        nextSlideBtn.addEventListener('click', () => {
+            slideTrack.scrollBy({ left: 450, behavior: 'smooth' });
+            applyRandomTiltEffects();
+            playClickSound();
+        });
+
+        // Category Filter
+        slideFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                slideFilterBtns.forEach(b => b.className = 'slide-filter-btn px-3.5 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800');
+                btn.className = 'slide-filter-btn active px-3.5 py-1.5 rounded-lg bg-cyan-600 text-white font-semibold';
+                const filter = btn.getAttribute('data-filter');
+
+                slideCards.forEach(card => {
+                    const cardType = card.getAttribute('data-type');
+                    if (filter === 'all' || cardType === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+                applyRandomTiltEffects();
+            });
+        });
+
+        // -----------------------------------------------------------
+        // 4. INTERACTIVE ROI EFFICIENCY SIMULATOR
+        // -----------------------------------------------------------
+        const auditSlider = document.getElementById('auditSlider');
+        const sliderValueLabel = document.getElementById('sliderValueLabel');
+        const manualTimeCalc = document.getElementById('manualTimeCalc');
+        const automatedTimeCalc = document.getElementById('automatedTimeCalc');
+        const annualSavedCalc = document.getElementById('annualSavedCalc');
+
+        auditSlider.addEventListener('input', (e) => {
+            const manualHours = parseFloat(e.target.value);
+            const automatedHours = (manualHours * 0.6).toFixed(1);
+            const savedPerWeek = (manualHours - automatedHours).toFixed(1);
+            const annualSaved = Math.round(savedPerWeek * 52);
+
+            sliderValueLabel.textContent = `${manualHours} Hours / Week`;
+            manualTimeCalc.textContent = `${manualHours.toFixed(1)} hrs / week`;
+            automatedTimeCalc.textContent = `${automatedHours} hrs / week`;
+            annualSavedCalc.textContent = `+${annualSaved} hrs / year`;
+        });
+
+        // -----------------------------------------------------------
+        // 5. BACKGROUND CONSTELLATION PARTICLES (CANVAS)
         // -----------------------------------------------------------
         const bgCanvas = document.getElementById('bgCanvas');
         const bgCtx = bgCanvas.getContext('2d');
@@ -1507,9 +1595,7 @@
         });
 
         const particles = [];
-        const particleCount = 45;
-
-        for (let i = 0; i < particleCount; i++) {
+        for (let i = 0; i < 45; i++) {
             particles.push({
                 x: Math.random() * bgWidth,
                 y: Math.random() * bgHeight,
@@ -1528,7 +1614,6 @@
 
         function animateBgParticles() {
             bgCtx.clearRect(0, 0, bgWidth, bgHeight);
-
             for (let i = 0; i < particles.length; i++) {
                 const p = particles[i];
                 p.x += p.vx;
@@ -1539,7 +1624,6 @@
                 if (p.y < 0) p.y = bgHeight;
                 if (p.y > bgHeight) p.y = 0;
 
-                // Mouse interaction repulsion/attraction
                 const dx = mouseX - p.x;
                 const dy = mouseY - p.y;
                 const dist = Math.sqrt(dx * dx + dy * dy);
@@ -1550,10 +1634,9 @@
 
                 bgCtx.beginPath();
                 bgCtx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-                bgCtx.fillStyle = `rgba(99, 102, 241, ${p.alpha})`;
+                bgCtx.fillStyle = `rgba(6, 182, 212, ${p.alpha})`;
                 bgCtx.fill();
 
-                // Draw connecting lines to nearby particles
                 for (let j = i + 1; j < particles.length; j++) {
                     const p2 = particles[j];
                     const dist2 = Math.hypot(p.x - p2.x, p.y - p2.y);
@@ -1561,81 +1644,61 @@
                         bgCtx.beginPath();
                         bgCtx.moveTo(p.x, p.y);
                         bgCtx.lineTo(p2.x, p2.y);
-                        bgCtx.strokeStyle = `rgba(6, 182, 212, ${0.15 * (1 - dist2 / 110)})`;
+                        bgCtx.strokeStyle = `rgba(99, 102, 241, ${0.15 * (1 - dist2 / 110)})`;
                         bgCtx.lineWidth = 0.8;
                         bgCtx.stroke();
                     }
                 }
             }
-
             requestAnimationFrame(animateBgParticles);
         }
         requestAnimationFrame(animateBgParticles);
 
         // -----------------------------------------------------------
-        // 4. INTERACTIVE LOG ANALYZER EFFICIENCY SIMULATOR
-        // -----------------------------------------------------------
-        const auditSlider = document.getElementById('auditSlider');
-        const sliderValueLabel = document.getElementById('sliderValueLabel');
-        const manualTimeCalc = document.getElementById('manualTimeCalc');
-        const automatedTimeCalc = document.getElementById('automatedTimeCalc');
-        const annualSavedCalc = document.getElementById('annualSavedCalc');
-
-        auditSlider.addEventListener('input', (e) => {
-            const manualHours = parseFloat(e.target.value);
-            const automatedHours = (manualHours * 0.6).toFixed(1);
-            const savedPerWeek = (manualHours - automatedHours).toFixed(1);
-            const annualSaved = Math.round(savedPerWeek * 52);
-
-            sliderValueLabel.textContent = `${manualHours} Hours / Week`;
-            manualTimeCalc.textContent = `${manualHours.toFixed(1)} hrs/wk`;
-            automatedTimeCalc.textContent = `${automatedHours} hrs/wk`;
-            annualSavedCalc.textContent = `+${annualSaved} hrs / year`;
-
-            // Update Impact Chart Data dynamically
-            if (window.impactChartInstance) {
-                window.impactChartInstance.data.datasets[0].data = [manualHours, parseFloat(automatedHours)];
-                window.impactChartInstance.update();
-            }
-        });
-
-        // -----------------------------------------------------------
-        // 5. INTERACTIVE LINUX TERMINAL ("NirajOS CLI")
+        // 6. INTERACTIVE LINUX TERMINAL ("NirajOS CLI v2.5")
         // -----------------------------------------------------------
         const termInput = document.getElementById('termInput');
         const terminalBody = document.getElementById('terminalBody');
 
         const commands = {
             help: `Available commands:
-  - <span class="text-cyan-400">skills</span>: Detailed technical proficiencies
-  - <span class="text-cyan-400">projects</span>: Flagship engineering projects
-  - <span class="text-cyan-400">metrics</span>: Quantitative performance impact
-  - <span class="text-cyan-400">contact</span>: Direct email, phone, and relocation availability
-  - <span class="text-emerald-400 font-bold">sudo hire niraj</span>: Trigger immediate candidate onboarding
+  - <span class="text-cyan-400">campusflow</span>: Full-Stack Capstone Architecture (React + PostgreSQL)
+  - <span class="text-cyan-400">cpp</span>: C++ Data Structures & Graph Theory
+  - <span class="text-cyan-400">internship</span>: Khujgaon Village 4-Week Social Fieldwork details
+  - <span class="text-cyan-400">skills</span>: Complete technical stack breakdown
+  - <span class="text-cyan-400">metrics</span>: 40% log audit cut & SLA metrics
+  - <span class="text-emerald-400 font-bold">sudo hire niraj</span>: Onboard candidate immediately with confetti
   - <span class="text-slate-400">clear</span>: Clear terminal screen`,
 
-            skills: `Technical Core:
-  [Python] Automation, Log Parsing, Regex Engine, REST APIs (90%)
-  [Linux] Ubuntu Server, Daemons, Cron, Syslog, Bash Automation (90%)
-  [Databases] MySQL Query Optimization, Schema Indexing (85%)
-  [Support] SLA Incident Management, Problem Resolution, 24/7 Rotational Shifts`,
+            campusflow: `CAMPUSFLOW (Student Management System):
+  - Frontend: React + Vite + Responsive Tailwind UI
+  - Backend: Node.js + Express.js REST APIs
+  - Database: PostgreSQL (Relational schemas, foreign keys, attendance logs)
+  - Modules: Multi-status attendance (Present/Absent/Late), assessment grading, automated percentages.`,
 
-            projects: `Key Deliverables:
-  1. The Log Analyzer: 40% reduction in manual server audit time via Python regex.
-  2. SLA Incident Tracker: High-performance MySQL ticket triage system.
-  3. Fog Computing Simulation: Java edge-node latency optimization.`,
+            cpp: `C++ & ALGORITHMIC DEPTH:
+  - Language: C++17 / C++20 with Modern STL (vector, map, priority_queue)
+  - Graph Theory: Dijkstra's Algorithm, Bellman-Ford, Floyd-Warshall, Topological Sort
+  - Complexity: Asymptotic analysis, O(E log V) shortest path pathfinding
+  - Course: Design and Analysis of Algorithms (DAA, Chandigarh Univ)`,
 
-            metrics: `Telemetry & SLAs:
-  - Weekly Effort Reduction: 40% (10 hrs -> 6 hrs)
-  - SLA Adherence: 99.98%
-  - Notice Period: Immediate (0 Days)
-  - Mobility: PAN India Relocation Ready`,
+            internship: `SOCIAL INTERNSHIP (Khujgaon Village & Shri Ganesh NGO):
+  - Duration: 4-Week Comprehensive Fieldwork (Sangli District, Maharashtra)
+  - Deliverables: Ayushman Bharat health card awareness, digital inclusion workshops
+  - Research: Participatory Rural Appraisal, SHG support, grassroots survey audits
+  - Evaluation: Certified ★★★★★ Final Score`,
 
-            contact: `Direct Communication Channels:
-  - Email: nikk9462@gmail.com
-  - Phone: +91 9373271891
-  - Location: Mohali, India
-  - GitHub: https://github.com/Niraj-ToT`,
+            skills: `ENGINEERING STACK:
+  [C++] STL, Graph Algorithms, OOP, Complexity (88%)
+  [Python] Automation, Regex Stream Engine, REST APIs (92%)
+  [Web] React, Node.js, Express, PostgreSQL, MySQL (86%)
+  [Linux] Bash, Cron, Systemd, Ubuntu Infrastructure (90%)`,
+
+            metrics: `KEY TELEMETRY:
+  - Log Audit Effort: 40% reduction (10h -> 6h/week)
+  - SLA Consistency: 99.98%
+  - Certified Courses: 31+ LinkedIn Learning modules
+  - Notice Period: Immediate (0 Days) | PAN India Ready`,
 
             clear: 'CLEAR'
         };
@@ -1660,9 +1723,8 @@
             if (cmd === 'sudo hire niraj') {
                 triggerHireConfetti();
                 printToTerminal(`<span class="text-emerald-400 font-bold">🎉 [SUCCESS]: ROOT PRIVILEGES GRANTED!</span><br>
-Offer Letter Pipeline Initialized.<br>
-Candidate Niraj Patil is marked: <span class="text-cyan-400 font-bold">HIRED &amp; DEPLOYED</span>.<br>
-Redirecting to: nikk9462@gmail.com / +91 9373271891.`);
+Candidate Niraj Patil (B.E. CSE) is marked: <span class="text-cyan-400 font-bold">HIRED &amp; DEPLOYED</span>.<br>
+Connecting via: nikk9462@gmail.com / +91 9373271891.`);
                 return;
             }
 
@@ -1682,51 +1744,48 @@ Redirecting to: nikk9462@gmail.com / +91 9373271891.`);
             }
         });
 
-        // Quick run chips
         document.querySelectorAll('.term-chip').forEach(btn => {
             btn.addEventListener('click', () => {
-                const cmd = btn.getAttribute('data-cmd');
-                executeCommand(cmd);
+                executeCommand(btn.getAttribute('data-cmd'));
                 playClickSound();
             });
         });
 
-        // Confetti celebration helper
         function triggerHireConfetti() {
             if (typeof confetti === 'function') {
                 confetti({
-                    particleCount: 120,
-                    spread: 80,
+                    particleCount: 140,
+                    spread: 85,
                     origin: { y: 0.6 }
                 });
             }
         }
 
         // -----------------------------------------------------------
-        // 6. SKILL FILTER TABS
+        // 7. SKILL FILTER TABS
         // -----------------------------------------------------------
         const skillTabs = document.querySelectorAll('.skill-tab');
-        const skillCards = document.querySelectorAll('.skill-card');
+        const skillItems = document.querySelectorAll('.skill-item');
 
         skillTabs.forEach(tab => {
             tab.addEventListener('click', () => {
-                skillTabs.forEach(t => t.className = 'skill-tab px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700');
-                tab.className = 'skill-tab active px-3 py-1.5 rounded-lg bg-indigo-600 text-white font-semibold';
-                const filter = tab.getAttribute('data-filter');
+                skillTabs.forEach(t => t.className = 'skill-tab px-3 py-1.5 rounded-lg bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800');
+                tab.className = 'skill-tab active px-3 py-1.5 rounded-lg bg-cyan-600 text-white font-semibold';
+                const cat = tab.getAttribute('data-category');
 
-                skillCards.forEach(card => {
-                    const cat = card.getAttribute('data-category');
-                    if (filter === 'all' || cat === filter) {
-                        card.style.display = 'block';
+                skillItems.forEach(item => {
+                    const itemCat = item.getAttribute('data-cat');
+                    if (cat === 'all' || itemCat === cat) {
+                        item.style.display = 'block';
                     } else {
-                        card.style.display = 'none';
+                        item.style.display = 'none';
                     }
                 });
             });
         });
 
         // -----------------------------------------------------------
-        // 7. CHART.JS VISUALIZATIONS (UPGRADED DARK STYLING)
+        // 8. CHART.JS VISUALIZATIONS
         // -----------------------------------------------------------
         const tooltipConfig = {
             backgroundColor: '#0c1017',
@@ -1734,24 +1793,17 @@ Redirecting to: nikk9462@gmail.com / +91 9373271891.`);
             bodyColor: '#e2e8f0',
             borderColor: 'rgba(255,255,255,0.1)',
             borderWidth: 1,
-            padding: 10,
-            callbacks: {
-                title: function(tooltipItems) {
-                    const item = tooltipItems[0];
-                    let label = item.chart.data.labels[item.dataIndex];
-                    return Array.isArray(label) ? label.join(' ') : label;
-                }
-            }
+            padding: 10
         };
 
-        // 1. Tech Weight Chart (Doughnut)
+        // 1. Tech Weight Chart (Doughnut with C++ included)
         new Chart(document.getElementById('techWeightChart'), {
             type: 'doughnut',
             data: {
-                labels: ['Python Automation', 'SQL Databases', 'Linux OS', 'Web Development', 'Other Ops'],
+                labels: ['Python Automation', 'C++ & Algorithms', 'Linux & Ops', 'Databases (Postgres/MySQL)', 'Web & React'],
                 datasets: [{
-                    data: [35, 25, 20, 15, 5],
-                    backgroundColor: ['#6366f1', '#06b6d4', '#8b5cf6', '#10b981', '#475569'],
+                    data: [30, 25, 20, 15, 10],
+                    backgroundColor: ['#6366f1', '#06b6d4', '#10b981', '#f59e0b', '#8b5cf6'],
                     borderColor: '#0c1017',
                     borderWidth: 3,
                     hoverOffset: 12
@@ -1773,10 +1825,10 @@ Redirecting to: nikk9462@gmail.com / +91 9373271891.`);
         new Chart(document.getElementById('competencyRadar'), {
             type: 'radar',
             data: {
-                labels: ['Programming', 'Data Structures', ['Database', 'Optimization'], ['Server', 'Operations'], ['Incident', 'Logging'], 'Full Stack'],
+                labels: [['C++ & Graph', 'Algorithms'], ['Python', 'Automation'], ['Linux Server', 'Operations'], ['Database', 'Optimization'], ['Full-Stack', 'Web'], ['Agile &', 'Design Thinking']],
                 datasets: [{
                     label: 'Proficiency Level (%)',
-                    data: [90, 80, 85, 90, 85, 75],
+                    data: [88, 92, 90, 88, 85, 90],
                     fill: true,
                     backgroundColor: 'rgba(6, 182, 212, 0.25)',
                     borderColor: '#06b6d4',
@@ -1804,46 +1856,14 @@ Redirecting to: nikk9462@gmail.com / +91 9373271891.`);
             }
         });
 
-        // 3. Impact Bar Chart (Before vs After)
-        window.impactChartInstance = new Chart(document.getElementById('impactChart'), {
-            type: 'bar',
-            data: {
-                labels: [['Manual', 'Audit'], ['Automated', 'Audit']],
-                datasets: [{
-                    label: 'Weekly Effort (Hours)',
-                    data: [10, 6],
-                    backgroundColor: ['#475569', '#06b6d4'],
-                    borderRadius: 8
-                }]
-            },
-            options: {
-                maintainAspectRatio: false,
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        ticks: { color: '#94a3b8' },
-                        grid: { color: 'rgba(255, 255, 255, 0.06)' }
-                    },
-                    x: {
-                        ticks: { color: '#cbd5e1' },
-                        grid: { display: false }
-                    }
-                },
-                plugins: {
-                    legend: { display: false },
-                    tooltip: tooltipConfig
-                }
-            }
-        });
-
-        // 4. Academic Milestones Chart
+        // 3. Academic Milestones Chart
         new Chart(document.getElementById('academicChart'), {
             type: 'bar',
             data: {
-                labels: ['Class X (82%)', ['Class XII', '(55.7%)'], ['B.E. Degree', '(Chandigarh Univ)']],
+                labels: ['Class X (82%)', ['Class XII', '(55.7%)'], ['B.E. Computer Science', '(Chandigarh Univ)']],
                 datasets: [{
                     label: 'Academic Score (%)',
-                    data: [82, 55.7, 68],
+                    data: [82, 55.7, 70],
                     backgroundColor: ['#6366f1', '#8b5cf6', '#06b6d4'],
                     borderRadius: 10
                 }]
@@ -1871,15 +1891,15 @@ Redirecting to: nikk9462@gmail.com / +91 9373271891.`);
         });
 
         // -----------------------------------------------------------
-        // 8. 3D TILT EFFECT ON CARDS
+        // 9. 3D TILT EFFECT ON CARDS
         // -----------------------------------------------------------
         document.querySelectorAll('.tilt-card').forEach(card => {
             card.addEventListener('mousemove', (e) => {
                 const rect = card.getBoundingClientRect();
                 const x = e.clientX - rect.left - rect.width / 2;
                 const y = e.clientY - rect.top - rect.height / 2;
-                const rotateX = (-y / rect.height) * 12;
-                const rotateY = (x / rect.width) * 12;
+                const rotateX = (-y / rect.height) * 10;
+                const rotateY = (x / rect.width) * 10;
                 card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
             });
 

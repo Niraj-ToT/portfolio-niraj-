@@ -20,11 +20,12 @@ Welcome to my interactive technical portfolio and kinetic engineer profile! This
 ## 👨‍💻 About Me
 
 - **Name:** Niraj Patil
-- **Role:** Python Developer | Linux Enthusiast | Application Support Specialist
+- **Role:** Computer Science Engineer (B.E. CSE) | C++, Python, Linux & Full-Stack Developer
+- **University:** Chandigarh University (UID: 24BET10098)
 - **Location:** Mohali, India
 - **Email:** [nikk9462@gmail.com](mailto:nikk9462@gmail.com)
 - **Phone:** +91 9373271891
-- **Availability:** 24/7 Deployment Ready | Rotational Shifts & PAN India Relocation
+- **Availability:** Immediate Joiner (0 Days) | 24/7 Deployment Ready | PAN India Relocation
 
 ---
 
@@ -32,36 +33,49 @@ Welcome to my interactive technical portfolio and kinetic engineer profile! This
 
 | Metric | Focus Area | Description |
 | :--- | :--- | :--- |
+| **CampusFlow** | Full-Stack Capstone | Student Management System (React, Vite, Node, Express, PostgreSQL) |
 | **40% Efficiency Gain** | Linux Log Monitoring | Proactive real-time Ubuntu log anomaly detection via Python & Regex |
-| **SLA Focused** | Incident Resolution | High adherence to strict SLA timelines and root-cause analysis |
-| **24/7 Deployment** | Operations Readiness | Committed to production support, monitoring, and agile troubleshooting |
+| **4-Week Fieldwork** | Social Internship | Khujgaon Village & Shri Ganesh NGO: Ayushman Bharat & Digital Inclusion |
+| **31+ Certifications** | Industry Training | LinkedIn Learning certified in Agile, Scrum, Design Thinking & Prototyping |
+| **C++ & Algorithms** | Systems & DAA | Shortest path graph algorithms (Dijkstra, Bellman-Ford) & complexity analysis |
 
 ---
 
 ## 🛠️ Technology Stack & Competencies
 
-- **Languages & Scripting:** Python (Automation, Data Analysis), Bash / Shell Scripting, Java
-- **Operating Systems & Infrastructure:** Linux (Ubuntu, Server Operations, Log Analysis)
-- **Databases:** MySQL, SQL query optimization & indexing
-- **Web & Visualizations:** HTML5, Tailwind CSS, Chart.js, JavaScript
-- **DevOps & Tools:** Git, GitHub, Log Stream Parsers, Cron Automation
+- **Core Languages:** C++ (STL, OOP, Graph Algorithms), Python 3 (Automation, Regex, Scripting), Java (Spring Boot)
+- **Web & Full-Stack:** React, Vite, Node.js, Express.js, RESTful APIs, HTML5, Tailwind CSS
+- **Databases:** PostgreSQL (Relational Schemas, Constraints), MySQL (Indexed Queries, Transactions)
+- **Operating Systems & Infra:** Linux (Ubuntu, Systemd, Cron, Bash Automation, Log Rotations, SSH)
+- **Methodologies:** Agile Leadership, Scrum, Design Thinking, Rapid Prototyping
 
 ---
 
-## 📂 Featured Projects
+## 📂 Featured Projects & Internships
 
-### 1. 🔍 Automation Impact: The Log Analyzer
+### 1. 🎓 CampusFlow: Student Management System (Capstone Project)
+* **Stack:** React, Vite, Node.js, Express.js, PostgreSQL, REST APIs
+* **Features:** Centralized student record lifecycle, multi-status attendance tracking (Present, Absent, Late), dynamic assessment grading with automated mark validation and percentage calculations.
+
+### 2. 🤝 4-Week Social & Digital Governance Internship
+* **Partner:** Khujgaon Gram Panchayat & Shri Ganesh NGO (Sangli, Maharashtra)
+* **Deliverables:** Facilitated Ayushman Bharat health card awareness and registrations, conducted digital literacy sessions for rural youth, and performed socio-economic community surveys. Certified with ★★★★★ rating.
+
+### 3. 🔍 The Linux Log Analyzer & Anomaly Detector
 * **Stack:** Python, Regex, Bash Scripting, Linux (Ubuntu)
-* **Impact:** Reduced manual weekly infrastructure audit effort from 10 hours to 6 hours (a **40% efficiency boost**).
-* **Features:** Real-time anomaly detection in syslog/auth log streams, alerting, and automated executive summary reports.
+* **Impact:** Reduced manual weekly infrastructure audit effort from 10 hours to 6 hours (a **40% efficiency boost**, saving 208+ hours/year).
 
-### 2. ⏱️ SLA Incident Tracker
-* **Stack:** Python, MySQL, Shell Scripting
-* **Description:** Engineered a ticket and incident management tool to log issues and measure resolution times against stringent SLAs with indexed MySQL queries for fast lookup.
+### 4. ⚡ C++ Graph & Algorithmic Optimization Suite (DSA Tracker)
+* **Stack:** C++ (Modern STL), Graph Theory, Tree Traversals
+* **Algorithms:** Shortest pathfinding (Dijkstra, Bellman-Ford, Floyd-Warshall), Topological Sort, and algorithmic complexity benchmarking.
 
-### 3. ☁️ Fog Computing Simulation
-* **Stack:** Java, Edge Computing Architecture
-* **Description:** Simulated edge node processing to alleviate bandwidth bottlenecks and reduce end-to-end network latency compared to cloud-only processing.
+### 5. 🚗 Smart Parking Management System
+* **Stack:** Java, Spring Boot, MySQL, REST APIs
+* **Features:** Dynamic slot allocation, real-time vehicle entry/exit tracking, automated parking fee calculations.
+
+### 6. 📚 Library Management System (LMS)
+* **Stack:** Python, MySQL
+* **Features:** Complete book inventory cataloging, member issue/return transactions, and sub-millisecond indexed SQL search.
 
 ---
 
