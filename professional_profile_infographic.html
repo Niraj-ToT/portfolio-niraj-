@@ -95,13 +95,14 @@
 
         /* High-Contrast Bento Panels (Brainwave + Sports Car) */
         .race-card {
-            background: rgba(14, 16, 26, 0.88);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
+            background: rgba(14, 16, 26, 0.90);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.18);
             position: relative;
             overflow: hidden;
-            transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+            will-change: transform, opacity;
+            transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
         }
 
         .race-card:hover {
@@ -162,7 +163,7 @@
     <canvas id="fluidCanvas"></canvas>
 
     <!-- Dynamic Multi-Color Scroll Progress Bar (GitHub: scrolling-animation) -->
-    <div id="scrollProgressBar" class="fixed top-0 left-0 h-1.5 z-[100] bg-gradient-to-r from-red-600 via-amber-400 via-emerald-400 via-cyan-400 to-violet-600 transition-all duration-75 pointer-events-none" style="width: 0%;"></div>
+    <div id="scrollProgressBar" class="fixed top-0 left-0 h-1.5 z-[100] bg-gradient-to-r from-red-600 via-amber-400 via-emerald-400 via-cyan-400 to-violet-600 pointer-events-none origin-left" style="width: 100%; transform: scaleX(0); will-change: transform;"></div>
 
     <!-- Top Speed Navigation Bar (Pure Clean Typography - No Box, No Image) -->
     <header class="sticky top-0 z-50 bg-[#07080c]/90 backdrop-blur-md border-b border-white/20 transition-all">
@@ -241,7 +242,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 
                 <!-- Left Column (Bio & Academic Credentials) -->
-                <div class="lg:col-span-7 space-y-6" data-aos="fade-right" data-aos-duration="900">
+                <div class="lg:col-span-7 space-y-6" data-aos="fade-right" data-aos-duration="400">
                     
                     <div class="flex flex-wrap items-center gap-3">
                         <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600 text-white text-xs font-mono font-extrabold shadow-md shadow-red-600/30">
@@ -268,7 +269,7 @@
                     </p>
 
                     <!-- Core Weaponry Badges (Ultra High Contrast Brainwave Bracketed Style) -->
-                    <div class="flex flex-wrap gap-2.5 pt-1 font-mono text-xs" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex flex-wrap gap-2.5 pt-1 font-mono text-xs" data-aos="fade-up" data-aos-delay="20">
                         <span class="px-3.5 py-1.5 rounded-lg bg-black text-yellow-400 border-2 border-yellow-400 font-extrabold">[ C++ STL / Dijkstra ]</span>
                         <span class="px-3.5 py-1.5 rounded-lg bg-black text-red-400 border-2 border-red-500 font-extrabold">[ Node.js &amp; Express APIs ]</span>
                         <span class="px-3.5 py-1.5 rounded-lg bg-black text-cyan-300 border-2 border-cyan-400 font-extrabold">[ MongoDB &amp; PostgreSQL ]</span>
@@ -277,19 +278,19 @@
 
                     <!-- Telemetry Metric Cards (Clean Stats - Staggered Reveal) -->
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3">
-                        <div class="race-card p-4 rounded-2xl aero-border-red text-center" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="race-card p-4 rounded-2xl aero-border-red text-center" data-aos="zoom-in" data-aos-delay="20">
                             <span class="text-2xl font-black text-red-500 block font-mono">PINLO</span>
                             <span class="text-xs text-white font-black uppercase tracking-wider">Software Intern</span>
                         </div>
-                        <div class="race-card p-4 rounded-2xl aero-border-yellow text-center" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="race-card p-4 rounded-2xl aero-border-yellow text-center" data-aos="zoom-in" data-aos-delay="40">
                             <span class="text-2xl font-black text-yellow-400 block font-mono">KHUJGAON</span>
                             <span class="text-xs text-white font-black uppercase tracking-wider">Social Intern</span>
                         </div>
-                        <div class="race-card p-4 rounded-2xl aero-border-red text-center" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="race-card p-4 rounded-2xl aero-border-red text-center" data-aos="zoom-in" data-aos-delay="60">
                             <span class="text-2xl font-black text-red-500 block font-mono">C++ DSA</span>
                             <span class="text-xs text-yellow-400 font-black uppercase tracking-wider">Graph Theory</span>
                         </div>
-                        <div class="race-card p-4 rounded-2xl aero-border-yellow text-center" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="race-card p-4 rounded-2xl aero-border-yellow text-center" data-aos="zoom-in" data-aos-delay="80">
                             <span class="text-2xl font-black text-yellow-400 block font-mono">FULL-STACK</span>
                             <span class="text-xs text-white font-black uppercase tracking-wider">Node &amp; React</span>
                         </div>
@@ -309,7 +310,7 @@
                 </div>
 
                 <!-- Right Column: Supercar Dashboard & University Pedigree Card -->
-                <div class="lg:col-span-5 space-y-5" data-aos="fade-left" data-aos-duration="900" data-aos-delay="150">
+                <div class="lg:col-span-5 space-y-5" data-aos="fade-left" data-aos-duration="400" data-aos-delay="30">
                     
                     <div class="race-card p-6 rounded-3xl border-2 border-red-500/50 shadow-2xl space-y-4">
                         <div class="flex items-center justify-between border-b border-white/20 pb-4">
@@ -360,7 +361,7 @@
         <!-- ======================================================== -->
         <section id="internships" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-12">
             
-            <div class="text-center max-w-3xl mx-auto space-y-3" data-aos="fade-up" data-aos-duration="800">
+            <div class="text-center max-w-3xl mx-auto space-y-3" data-aos="fade-up" data-aos-duration="350">
                 <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-600 text-white font-mono text-xs font-black uppercase tracking-wider">
                     <span class="w-2 h-2 rounded-full bg-yellow-400 animate-ping"></span>
                     Verified Practical Experience
@@ -374,7 +375,7 @@
             </div>
 
             <!-- INTERNSHIP 1: PINLO SOFTWARE ENGINEER INTERNSHIP -->
-            <div class="race-card p-8 sm:p-12 rounded-3xl border-2 border-red-500 shadow-2xl relative overflow-hidden" data-aos="fade-up" data-aos-duration="900">
+            <div class="race-card p-8 sm:p-12 rounded-3xl border-2 border-red-500 shadow-2xl relative overflow-hidden" data-aos="fade-up" data-aos-duration="400">
                 <div class="absolute top-0 left-0 right-0 h-1.5 stripe-racing"></div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -483,7 +484,7 @@
             </div>
 
             <!-- INTERNSHIP 2: KHUJGAON SOCIAL & COMMUNITY DEVELOPMENT INTERNSHIP -->
-            <div class="race-card p-8 sm:p-12 rounded-3xl border-2 border-yellow-400 shadow-2xl relative overflow-hidden" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150">
+            <div class="race-card p-8 sm:p-12 rounded-3xl border-2 border-yellow-400 shadow-2xl relative overflow-hidden" data-aos="fade-up" data-aos-duration="400" data-aos-delay="30">
                 <div class="absolute top-0 left-0 right-0 h-1.5 stripe-racing"></div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -598,7 +599,7 @@
         <!-- ======================================================== -->
         <section id="projects" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/20 pb-6" data-aos="fade-up" data-aos-duration="800">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/20 pb-6" data-aos="fade-up" data-aos-duration="350">
                 <div>
                     <span class="text-xs font-mono text-yellow-400 uppercase tracking-wider font-black">// Engineering Track Record</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">
@@ -614,7 +615,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 
                 <!-- 1. CampusFlow -->
-                <div class="race-card p-7 rounded-3xl aero-border-red flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="100">
+                <div class="race-card p-7 rounded-3xl aero-border-red flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="20">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🎓</span>
@@ -639,7 +640,7 @@
                 </div>
 
                 <!-- 2. C++ Graph Optimization Suite -->
-                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="200">
+                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="40">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">⚡</span>
@@ -664,7 +665,7 @@
                 </div>
 
                 <!-- 3. Smart Parking Management System -->
-                <div class="race-card p-7 rounded-3xl aero-border-cyan flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="300">
+                <div class="race-card p-7 rounded-3xl aero-border-cyan flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="60">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🚗</span>
@@ -689,7 +690,7 @@
                 </div>
 
                 <!-- 4. Library Management System -->
-                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="100">
+                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="20">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">📚</span>
@@ -714,7 +715,7 @@
                 </div>
 
                 <!-- 5. Fog Computing Network Latency Simulation -->
-                <div class="race-card p-7 rounded-3xl aero-border-red flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="200">
+                <div class="race-card p-7 rounded-3xl aero-border-red flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="40">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">☁️</span>
@@ -739,7 +740,7 @@
                 </div>
 
                 <!-- 6. DSA Problem Solver & Practice Suite -->
-                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="300">
+                <div class="race-card p-7 rounded-3xl aero-border-yellow flex flex-col justify-between space-y-4" data-aos="zoom-in-up" data-aos-delay="60">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-2xl">🎯</span>
@@ -771,7 +772,7 @@
         <!-- ======================================================== -->
         <section id="skills" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
-            <div class="text-center max-w-2xl mx-auto space-y-2" data-aos="fade-up" data-aos-duration="800">
+            <div class="text-center max-w-2xl mx-auto space-y-2" data-aos="fade-up" data-aos-duration="350">
                 <span class="text-xs font-mono text-red-500 uppercase tracking-wider font-black">// Full Technical Stack</span>
                 <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">C++, Full-Stack &amp; Database Stack</h2>
             </div>
@@ -780,7 +781,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 
                 <!-- Stack Weight (Doughnut) -->
-                <div class="race-card p-6 sm:p-8 rounded-3xl" data-aos="fade-right" data-aos-duration="900">
+                <div class="race-card p-6 sm:p-8 rounded-3xl" data-aos="fade-right" data-aos-duration="400">
                     <div class="flex items-center justify-between mb-6">
                         <h3 class="text-lg font-black text-white flex items-center gap-2">
                             <span>🏎️ Technology Weight Distribution</span>
@@ -793,7 +794,7 @@
                 </div>
 
                 <!-- Competency Radar -->
-                <div class="race-card p-6 sm:p-8 rounded-3xl" data-aos="fade-left" data-aos-duration="900">
+                <div class="race-card p-6 sm:p-8 rounded-3xl" data-aos="fade-left" data-aos-duration="400">
                     <div class="flex items-center justify-between mb-6">
                         <h3 class="text-lg font-black text-white flex items-center gap-2">
                             <span>⚡ Engineering Competency Matrix</span>
@@ -809,22 +810,22 @@
 
             <!-- Detailed Competency Pills (High Contrast Brainwave Style) -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 font-mono text-xs">
-                <div class="race-card p-5 rounded-2xl aero-border-red space-y-2" data-aos="flip-up" data-aos-delay="100">
+                <div class="race-card p-5 rounded-2xl aero-border-red space-y-2" data-aos="flip-up" data-aos-delay="20">
                     <span class="text-red-400 font-extrabold uppercase text-xs block">// Systems &amp; Algorithms</span>
                     <h4 class="text-white font-extrabold text-sm">C++ &amp; Data Structures</h4>
                     <p class="text-white/90 text-xs font-medium">Vectors, Maps, Heaps, Dijkstra, Bellman-Ford, Floyd-Warshall, Memory Safety.</p>
                 </div>
-                <div class="race-card p-5 rounded-2xl aero-border-yellow space-y-2" data-aos="flip-up" data-aos-delay="200">
+                <div class="race-card p-5 rounded-2xl aero-border-yellow space-y-2" data-aos="flip-up" data-aos-delay="40">
                     <span class="text-yellow-400 font-extrabold uppercase text-xs block">// Backend &amp; APIs</span>
                     <h4 class="text-white font-extrabold text-sm">Node.js &amp; Express.js</h4>
                     <p class="text-white/90 text-xs font-medium">RESTful Architecture, Middleware, Error Handling, Lead Tracker, JWT Auth.</p>
                 </div>
-                <div class="race-card p-5 rounded-2xl aero-border-cyan space-y-2" data-aos="flip-up" data-aos-delay="300">
+                <div class="race-card p-5 rounded-2xl aero-border-cyan space-y-2" data-aos="flip-up" data-aos-delay="60">
                     <span class="text-cyan-400 font-extrabold uppercase text-xs block">// Data Persistence</span>
                     <h4 class="text-white font-extrabold text-sm">MongoDB &amp; PostgreSQL</h4>
                     <p class="text-white/90 text-xs font-medium">Mongoose Schemas, Relational Normalization, Indexing, MySQL Transactions.</p>
                 </div>
-                <div class="race-card p-5 rounded-2xl aero-border-yellow space-y-2" data-aos="flip-up" data-aos-delay="400">
+                <div class="race-card p-5 rounded-2xl aero-border-yellow space-y-2" data-aos="flip-up" data-aos-delay="80">
                     <span class="text-yellow-400 font-extrabold uppercase text-xs block">// Modern UI &amp; Web</span>
                     <h4 class="text-white font-extrabold text-sm">React &amp; Vite</h4>
                     <p class="text-white/90 text-xs font-medium">Component Architecture, State Hooks, Tailwind CSS, Responsive Design.</p>
@@ -835,7 +836,7 @@
         <!-- ======================================================== -->
         <!-- 5. INTERACTIVE TERMINAL ("NirajOS CLI")                   -->
         <!-- ======================================================== -->
-        <section id="terminal" class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto scroll-mt-20 space-y-6" data-aos="zoom-in" data-aos-duration="900">
+        <section id="terminal" class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto scroll-mt-20 space-y-6" data-aos="zoom-in" data-aos-duration="400">
             
             <div class="text-center space-y-2">
                 <span class="text-xs font-mono text-yellow-400 uppercase tracking-wider font-black">// Direct Shell Access</span>
@@ -894,14 +895,14 @@
         <!-- ======================================================== -->
         <section id="education" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20 space-y-10">
             
-            <div class="text-center max-w-2xl mx-auto space-y-2" data-aos="fade-up" data-aos-duration="800">
+            <div class="text-center max-w-2xl mx-auto space-y-2" data-aos="fade-up" data-aos-duration="350">
                 <span class="text-xs font-mono text-red-500 uppercase tracking-wider font-black">// Academic Pedigree</span>
                 <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">Chandigarh University &amp; Credentials</h2>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
                 
-                <div class="race-card p-6 sm:p-8 rounded-3xl space-y-4" data-aos="fade-right" data-aos-duration="900">
+                <div class="race-card p-6 sm:p-8 rounded-3xl space-y-4" data-aos="fade-right" data-aos-duration="400">
                     <div class="flex items-center justify-between border-b border-white/20 pb-4">
                         <div>
                             <span class="text-xs font-mono text-yellow-400 uppercase font-black">// Degree Program</span>
@@ -930,7 +931,7 @@
                     </div>
                 </div>
 
-                <div class="space-y-4" data-aos="fade-left" data-aos-duration="900">
+                <div class="space-y-4" data-aos="fade-left" data-aos-duration="400">
                     <div class="race-card p-5 rounded-2xl aero-border-yellow flex items-start gap-4">
                         <span class="text-2xl">📜</span>
                         <div class="space-y-1">
@@ -957,7 +958,7 @@
         <!-- 7. CONTACT & CANDIDATE ONBOARDING                        -->
         <!-- ======================================================== -->
         <section id="contact" class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-20">
-            <div class="race-card p-8 sm:p-14 rounded-3xl border-2 border-red-500 text-center space-y-6 shadow-2xl relative overflow-hidden" data-aos="zoom-in-up" data-aos-duration="900">
+            <div class="race-card p-8 sm:p-14 rounded-3xl border-2 border-red-500 text-center space-y-6 shadow-2xl relative overflow-hidden" data-aos="zoom-in-up" data-aos-duration="400">
                 
                 <!-- Speed Stripes Top -->
                 <div class="absolute top-0 left-0 right-0 h-1.5 stripe-racing"></div>
@@ -1023,20 +1024,24 @@
         // -----------------------------------------------------------
         if (typeof AOS !== 'undefined') {
             AOS.init({
-                duration: 800,
-                easing: 'ease-out-cubic',
+                duration: 380,
+                easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
                 once: false,
                 mirror: true,
-                offset: 70
+                offset: 30,
+                debounceDelay: 15,
+                throttleDelay: 35
             });
         }
 
-        // Initialize Lenis Momentum Smooth Scroll
+        // Fast & Responsive Lenis Momentum Scroll
         if (typeof Lenis !== 'undefined') {
             const lenis = new Lenis({
-                duration: 1.2,
+                duration: 0.5,
                 easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-                smoothWheel: true
+                smoothWheel: true,
+                wheelMultiplier: 1.2,
+                touchMultiplier: 1.4
             });
 
             function raf(time) {
@@ -1050,13 +1055,15 @@
             });
         }
 
-        // Multi-Color Scroll Progress Bar
+        // Multi-Color Scroll Progress Bar - Ultra Fast GPU Transform
+        const progressBar = document.getElementById('scrollProgressBar');
         window.addEventListener('scroll', () => {
             const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-            const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
-            const bar = document.getElementById('scrollProgressBar');
-            if (bar) bar.style.width = progress + '%';
-        });
+            const progress = totalHeight > 0 ? window.scrollY / totalHeight : 0;
+            if (progressBar) {
+                progressBar.style.transform = 'scaleX(' + Math.min(progress, 1) + ')';
+            }
+        }, { passive: true });
 
         // -----------------------------------------------------------
         // 2. INTERACTIVE TERMINAL ("NirajOS CLI")
