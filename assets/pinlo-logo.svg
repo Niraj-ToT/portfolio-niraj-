@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" width="160" height="48" fill="none">
+  <!-- Red Circle with Lightning / Pin mark -->
+  <circle cx="24" cy="24" r="22" fill="#E53935" />
+  <path d="M26 12L17 24H24L22 36L31 24H24L26 12Z" fill="#FFFFFF" />
+  <!-- Pinlo text -->
+  <text x="54" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="800" fill="#0F172A">Pinlo</text>
+</svg>
